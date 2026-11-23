@@ -1,0 +1,545 @@
+{
+  "date_str": "2026-11-06",
+  "data": [
+    [
+      {
+        "id": "1705896929719447619",
+        "url": "https://twitter.com/FootyScran/status/1705896929719447619",
+        "price": 5.3,
+        "rating": 18.13,
+        "year": 2023,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "Walsall F.C.",
+        "club_legacy": "Walsall FC",
+        "country": "ENG",
+        "images": [
+          "/static/F6yQNulW4AATPJb.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c452a4304a52e46464573935d77ae4aa.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c452a4304a52e46464573935d77ae4aa.webp",
+          "str": "https://scrandle.com/media/o/str/c452a4304a52e46464573935d77ae4aa.webp",
+          "dex": "https://scrandle.com/media/o/dex/c452a4304a52e46464573935d77ae4aa.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 773.0559262215272
+      },
+      {
+        "id": "1844048563573248266",
+        "url": "https://x.com/FootyScran/status/1844048563573248266",
+        "price": 5.0,
+        "rating": 15.88,
+        "year": 2024,
+        "title": "Cheese dog",
+        "subtitle": "",
+        "club": "Shrewsbury Town F.C.",
+        "club_legacy": "Shrewsbury Town",
+        "country": "ENG",
+        "images": [
+          "/static/GZdgZMIXQAAG8aj.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8e07f231f118ff9998bbac336d32b6a9.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8e07f231f118ff9998bbac336d32b6a9.webp",
+          "str": "https://scrandle.com/media/o/str/8e07f231f118ff9998bbac336d32b6a9.webp",
+          "dex": "https://scrandle.com/media/o/dex/8e07f231f118ff9998bbac336d32b6a9.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 757.9710486008896
+      }
+    ],
+    [
+      {
+        "id": "1642200544780451841",
+        "url": "https://twitter.com/FootyScran/status/1642200544780451841",
+        "price": 6.0,
+        "rating": 7.78,
+        "year": 2023,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "Cheltenham Town F.C.",
+        "club_legacy": "Cheltenham Town",
+        "country": "ENG",
+        "images": [
+          "/static/FspEsMRXsAESWhZ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/fbffd97a24df764441d9b4e660656e53.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/fbffd97a24df764441d9b4e660656e53.webp",
+          "str": "https://scrandle.com/media/o/str/fbffd97a24df764441d9b4e660656e53.webp",
+          "dex": "https://scrandle.com/media/o/dex/fbffd97a24df764441d9b4e660656e53.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 710.1822774957758
+      },
+      {
+        "id": "1655604822001762306",
+        "url": "https://twitter.com/FootyScran/status/1655604822001762306",
+        "price": 4.5,
+        "rating": 13.5,
+        "year": 2023,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "Everton F.C.",
+        "club_legacy": "Everton",
+        "country": "ENG",
+        "images": [
+          "/static/FvnjzzmWIAAPQ_J.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/49162ebeb9376174caea4613afb3c8e9.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/49162ebeb9376174caea4613afb3c8e9.webp",
+          "str": "https://scrandle.com/media/o/str/49162ebeb9376174caea4613afb3c8e9.webp",
+          "dex": "https://scrandle.com/media/o/dex/49162ebeb9376174caea4613afb3c8e9.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 748.0834360139941
+      }
+    ],
+    [
+      {
+        "id": "1559209050700652547",
+        "url": "https://x.com/FootyScran/status/1559209050700652547",
+        "price": 5.0,
+        "rating": 38.02,
+        "year": 2022,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "Tranmere Rovers F.C.",
+        "club_legacy": "Tranmere Rovers",
+        "country": "ENG",
+        "images": [
+          "/static/FaNsXSMXwAEXYTk.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0178f9aa7af43d2dd1785f525f1107a0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0178f9aa7af43d2dd1785f525f1107a0.webp",
+          "str": "https://scrandle.com/media/o/str/0178f9aa7af43d2dd1785f525f1107a0.webp",
+          "dex": "https://scrandle.com/media/o/dex/0178f9aa7af43d2dd1785f525f1107a0.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 817.2717342175224
+      },
+      {
+        "id": "1555235110630395906",
+        "url": "https://x.com/FootyScran/status/1555235110630395906",
+        "price": 1.6,
+        "rating": 24.11,
+        "year": 2022,
+        "title": "Cheesy chips",
+        "subtitle": "",
+        "club": "Willington AFC",
+        "club_legacy": "Willington AFC",
+        "country": "ENG",
+        "images": [
+          "/static/FZVOFmtXkAcaO5X.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bdea9857219de87e774c51a40887b3c3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bdea9857219de87e774c51a40887b3c3.webp",
+          "str": "https://scrandle.com/media/o/str/bdea9857219de87e774c51a40887b3c3.webp",
+          "dex": "https://scrandle.com/media/o/dex/bdea9857219de87e774c51a40887b3c3.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 854.4079191296282
+      }
+    ],
+    [
+      {
+        "id": "1596550519484743681",
+        "url": "https://twitter.com/FootyScran/status/1596550519484743681",
+        "price": 3.5,
+        "rating": 32.06,
+        "year": 2022,
+        "title": "Cheesy chips",
+        "subtitle": "",
+        "club": "Cambridge United F.C.",
+        "club_legacy": "Cambridge United",
+        "country": "ENG",
+        "images": [
+          "/static/FigWO2zWIAIS2D8.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3489f942bcc18a07294e17d886a195c3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3489f942bcc18a07294e17d886a195c3.webp",
+          "str": "https://scrandle.com/media/o/str/3489f942bcc18a07294e17d886a195c3.webp",
+          "dex": "https://scrandle.com/media/o/dex/3489f942bcc18a07294e17d886a195c3.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 755.3268022280292
+      },
+      {
+        "id": "1930998733132447889",
+        "url": "https://x.com/SportScran/status/1930998733132447889",
+        "price": 4.2,
+        "rating": 10.19,
+        "year": 2025,
+        "title": "Cheesy chips",
+        "subtitle": "",
+        "club": "Dundalk F.C.",
+        "club_legacy": "Oriel Park Dundalk FC",
+        "country": "IRL",
+        "images": [
+          "/static/GsxJHLrX0AARFkB.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1fb032da430e61e4ddc4c92e06595786.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1fb032da430e61e4ddc4c92e06595786.webp",
+          "str": "https://scrandle.com/media/o/str/1fb032da430e61e4ddc4c92e06595786.webp",
+          "dex": "https://scrandle.com/media/o/dex/1fb032da430e61e4ddc4c92e06595786.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 668.0021850687979
+      }
+    ],
+    [
+      {
+        "id": "1570474258559827968",
+        "url": "https://x.com/FootyScran/status/1570474258559827968",
+        "price": 5.0,
+        "rating": 41.2,
+        "year": 2022,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "Millwall F.C.",
+        "club_legacy": "Millwall",
+        "country": "ENG",
+        "images": [
+          "/static/FctyAr0WAAExYjE.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/15da691171c74ea9c35ce164baa96c0b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/15da691171c74ea9c35ce164baa96c0b.webp",
+          "str": "https://scrandle.com/media/o/str/15da691171c74ea9c35ce164baa96c0b.webp",
+          "dex": "https://scrandle.com/media/o/dex/15da691171c74ea9c35ce164baa96c0b.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 773.6201569143243
+      },
+      {
+        "id": "1706086764350157132",
+        "url": "https://twitter.com/FootyScran/status/1706086764350157132",
+        "price": 4.9,
+        "rating": 24.45,
+        "year": 2023,
+        "title": "Baguette",
+        "subtitle": "With pulled pork, sausage, salad and melted cheese",
+        "club": "S\u00e3o Paulo FC",
+        "club_legacy": "S\u00e3o Paulo FC",
+        "country": "BRA",
+        "images": [
+          "/static/F6083adXoAAXFeF.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6ca563ebd35fe14a0a7e29fb0b768481.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6ca563ebd35fe14a0a7e29fb0b768481.webp",
+          "str": "https://scrandle.com/media/o/str/6ca563ebd35fe14a0a7e29fb0b768481.webp",
+          "dex": "https://scrandle.com/media/o/dex/6ca563ebd35fe14a0a7e29fb0b768481.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 845.7138960100015
+      }
+    ],
+    [
+      {
+        "id": "1628109173832417292",
+        "url": "https://twitter.com/FootyScran/status/1628109173832417292",
+        "price": 4.2,
+        "rating": 13.92,
+        "year": 2023,
+        "title": "Burger",
+        "subtitle": "",
+        "club": "Rotherham United F.C.",
+        "club_legacy": "Rotherham",
+        "country": "ENG",
+        "images": [
+          "/static/Fpg0qU2WAAwUsio.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/262ba50e0017e871933e58e4c6a18702.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/262ba50e0017e871933e58e4c6a18702.webp",
+          "str": "https://scrandle.com/media/o/str/262ba50e0017e871933e58e4c6a18702.webp",
+          "dex": "https://scrandle.com/media/o/dex/262ba50e0017e871933e58e4c6a18702.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 737.4037566868088
+      },
+      {
+        "id": "100725",
+        "url": "",
+        "price": 35.0,
+        "rating": 23.16,
+        "year": 2026,
+        "title": "Cucumber burger with wedges",
+        "subtitle": "Included with ticket",
+        "club": "The BBC Proms",
+        "club_legacy": "The BBC Proms",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c0a50b6c4412afdfa34d9f7361ffdaa3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c0a50b6c4412afdfa34d9f7361ffdaa3.webp",
+          "str": "https://scrandle.com/media/o/str/c0a50b6c4412afdfa34d9f7361ffdaa3.webp",
+          "dex": "https://scrandle.com/media/o/dex/c0a50b6c4412afdfa34d9f7361ffdaa3.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 832.9763772522571
+      }
+    ],
+    [
+      {
+        "id": "1927786474495214078",
+        "url": "https://x.com/SportScran/status/1927786474495214078",
+        "price": 2.0,
+        "rating": 24.66,
+        "year": 2025,
+        "title": "Cheesey chips",
+        "subtitle": "",
+        "club": "Hadleigh United",
+        "club_legacy": "Hadleigh United",
+        "country": "ENG",
+        "images": [
+          "/static/GsDflJeXAAEF-is.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3382e7c1740f0c376598d6d836f2a060.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3382e7c1740f0c376598d6d836f2a060.webp",
+          "str": "https://scrandle.com/media/o/str/3382e7c1740f0c376598d6d836f2a060.webp",
+          "dex": "https://scrandle.com/media/o/dex/3382e7c1740f0c376598d6d836f2a060.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 715.0127772570706
+      },
+      {
+        "id": "1622616269949218816",
+        "url": "https://twitter.com/FootyScran/status/1622616269949218816",
+        "price": 5.9,
+        "rating": 25.22,
+        "year": 2023,
+        "title": "Signature burger",
+        "subtitle": "",
+        "club": "Rangers F.C.",
+        "club_legacy": "Rangers FC",
+        "country": "SCO",
+        "images": [
+          "/static/FoSw5VNWIAUc7qh.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9d247b4d79623a367ad29696daa532a9.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9d247b4d79623a367ad29696daa532a9.webp",
+          "str": "https://scrandle.com/media/o/str/9d247b4d79623a367ad29696daa532a9.webp",
+          "dex": "https://scrandle.com/media/o/dex/9d247b4d79623a367ad29696daa532a9.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 801.9685476371471
+      }
+    ],
+    [
+      {
+        "id": "1874869443639291907",
+        "url": "https://x.com/SportScran/status/1874869443639291907",
+        "price": 3.5,
+        "rating": 23.45,
+        "year": 2025,
+        "title": "Cheesy chips",
+        "subtitle": "",
+        "club": "Barnsley F.C.",
+        "club_legacy": "Barnsley FC",
+        "country": "ENG",
+        "images": [
+          "/static/GgTf0lTWUAAzT26.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/51db03b7e2b02a24f95813ebb6b71a43.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/51db03b7e2b02a24f95813ebb6b71a43.webp",
+          "str": "https://scrandle.com/media/o/str/51db03b7e2b02a24f95813ebb6b71a43.webp",
+          "dex": "https://scrandle.com/media/o/dex/51db03b7e2b02a24f95813ebb6b71a43.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 710.2525050003051
+      },
+      {
+        "id": "1719782783562784819",
+        "url": "https://twitter.com/FootyScran/status/1719782783562784819",
+        "price": 4.5,
+        "rating": 40.66,
+        "year": 2023,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "Crewe Alexandra",
+        "club_legacy": "Crewe Alexandra",
+        "country": "ENG",
+        "images": [
+          "/static/F93lUrhWYAE4iRD.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a1b2473fc2ada02497024b9877083620.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a1b2473fc2ada02497024b9877083620.webp",
+          "str": "https://scrandle.com/media/o/str/a1b2473fc2ada02497024b9877083620.webp",
+          "dex": "https://scrandle.com/media/o/dex/a1b2473fc2ada02497024b9877083620.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 817.4985285066515
+      }
+    ],
+    [
+      {
+        "id": "1870916548279640238",
+        "url": "https://x.com/SportScran/status/1870916548279640238",
+        "price": 2.0,
+        "rating": 13.86,
+        "year": 2024,
+        "title": "Cheesy chips",
+        "subtitle": "",
+        "club": "Pennsylvania Quakers",
+        "club_legacy": "Pennsylvania Quakers",
+        "country": "USA",
+        "images": [
+          "/static/GfbUry_W8AAwbqx.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c78f5a698b3d0c12246f8ca7468ce3ce.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c78f5a698b3d0c12246f8ca7468ce3ce.webp",
+          "str": "https://scrandle.com/media/o/str/c78f5a698b3d0c12246f8ca7468ce3ce.webp",
+          "dex": "https://scrandle.com/media/o/dex/c78f5a698b3d0c12246f8ca7468ce3ce.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 749.7908695257462
+      },
+      {
+        "id": "100797",
+        "url": "https://x.com/FootyScran/status/2093744474274869397/photo/1",
+        "price": 5.0,
+        "rating": 56.52,
+        "year": 2026,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "Barking F.C.",
+        "club_legacy": "Barking FC",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a8f49745ffefdeb2dd7678b376170620.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a8f49745ffefdeb2dd7678b376170620.webp",
+          "str": "https://scrandle.com/media/o/str/a8f49745ffefdeb2dd7678b376170620.webp",
+          "dex": "https://scrandle.com/media/o/dex/a8f49745ffefdeb2dd7678b376170620.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 916.6406161482552
+      }
+    ],
+    [
+      {
+        "id": "1899825384981500326",
+        "url": "https://x.com/SportScran/status/1899825384981500326",
+        "price": 6.5,
+        "rating": 23.87,
+        "year": 2025,
+        "title": "Cheesy chips",
+        "subtitle": "",
+        "club": "King's Lynn Town F.C.",
+        "club_legacy": "Kings Lynn",
+        "country": "ENG",
+        "images": [
+          "/static/Gl2JHgsWUAApRt6.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5921a6b6dbe6991ae4b8a85d005efc02.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5921a6b6dbe6991ae4b8a85d005efc02.webp",
+          "str": "https://scrandle.com/media/o/str/5921a6b6dbe6991ae4b8a85d005efc02.webp",
+          "dex": "https://scrandle.com/media/o/dex/5921a6b6dbe6991ae4b8a85d005efc02.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 686.7199926835822
+      },
+      {
+        "id": "1457714212776681474",
+        "url": "https://x.com/FootyScran/status/1457714212776681474",
+        "price": 4.0,
+        "rating": 16.27,
+        "year": 2021,
+        "title": "Cheesy chips",
+        "subtitle": "Beer not included",
+        "club": "Birmingham City F.C.",
+        "club_legacy": "Birmingham City",
+        "country": "ENG",
+        "images": [
+          "/static/FDrXWWcWEAIkwUV.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/deb110f30f2744f3bd31dc32c1f96561.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/deb110f30f2744f3bd31dc32c1f96561.webp",
+          "str": "https://scrandle.com/media/o/str/deb110f30f2744f3bd31dc32c1f96561.webp",
+          "dex": "https://scrandle.com/media/o/dex/deb110f30f2744f3bd31dc32c1f96561.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 739.2678622340865
+      }
+    ]
+  ]
+}

@@ -1,0 +1,507 @@
+{
+  "date_str": "2025-12-05",
+  "data": [
+    [
+      {
+        "id": "100112",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2025,
+        "title": "Chicken Of The Woods",
+        "subtitle": "Laetiporus sulphureus",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1019.2402139763947
+      },
+      {
+        "id": "100105",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2025,
+        "title": "Devil's Bolete",
+        "subtitle": "Rubroboletus satanas",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/v.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/v.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 980.7597860236053
+      }
+    ],
+    [
+      {
+        "id": "100099",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2025,
+        "title": "Destroying Angel",
+        "subtitle": "Amanita virosa",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/vbvb.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/vbvb.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 983.0995427365459
+      },
+      {
+        "id": "100114",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2025,
+        "title": "Deer Shield",
+        "subtitle": "Pluteus cervinus",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/g.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/g.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1016.9004572634541
+      }
+    ],
+    [
+      {
+        "id": "100100",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2025,
+        "title": "Fool's Funnel",
+        "subtitle": "Clitocybe rivulosa",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/fghjfh.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/fghjfh.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1020.2004179077935
+      },
+      {
+        "id": "100111",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2025,
+        "title": "Splendid Waxcap",
+        "subtitle": "Hygrocybe splendidissima",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/h.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/h.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "left",
+        "elo": 979.7995820922065
+      }
+    ],
+    [
+      {
+        "id": "100097",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2025,
+        "title": "Fly Agaric",
+        "subtitle": "Amanita muscaria",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/fnmgdfg.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/fnmgdfg.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 979.651798561151
+      },
+      {
+        "id": "100107",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2025,
+        "title": "Orange Peel Fungus",
+        "subtitle": "Aleuria aurantia",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/q.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/q.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1020.348201438849
+      }
+    ],
+    [
+      {
+        "id": "100108",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2025,
+        "title": "The Blusher",
+        "subtitle": "Amanita rubescens",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/s.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/s.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 998.0902262484636
+      },
+      {
+        "id": "100102",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2025,
+        "title": "Poison Pie",
+        "subtitle": "Heboloma crustuliniforme",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/hsh.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/hsh.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1001.9097737515364
+      }
+    ],
+    [
+      {
+        "id": "100110",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2025,
+        "title": "Coral Tooth",
+        "subtitle": "Hericium coralloides",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/r.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/r.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1003.4867542041004
+      },
+      {
+        "id": "100098",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2025,
+        "title": "Deathcap",
+        "subtitle": "Amanita phalloides",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/aaaaaa.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/aaaaaa.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 996.5132457958996
+      }
+    ],
+    [
+      {
+        "id": "100109",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2025,
+        "title": "Chanterelle",
+        "subtitle": "Cantharellus cibarius",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/u.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/u.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1015.0032981836763
+      },
+      {
+        "id": "100101",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2025,
+        "title": "False Morel",
+        "subtitle": "Gyromitra esculenta",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/gsdfg.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/gsdfg.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 984.9967018163237
+      }
+    ],
+    [
+      {
+        "id": "100103",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2025,
+        "title": "The Sickener",
+        "subtitle": "Russula emetica",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/nbg.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/nbg.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 993.1403928186378
+      },
+      {
+        "id": "100116",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2025,
+        "title": "Almond Mushroom",
+        "subtitle": "Agaricus subrufescens",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1006.8596071813622
+      }
+    ],
+    [
+      {
+        "id": "100104",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2025,
+        "title": "Bearded Milkcap",
+        "subtitle": "Lactarius pubescens",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/n.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/n.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1002.4054462934947
+      },
+      {
+        "id": "100115",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2025,
+        "title": "Scarlet Elfcup",
+        "subtitle": "Sarcoscypha austriaca",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/z.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/z.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 997.5945537065053
+      }
+    ],
+    [
+      {
+        "id": "100106",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2025,
+        "title": "Funeral Bell",
+        "subtitle": "Galerina marginata",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/o.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/o.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 991.2236804291599
+      },
+      {
+        "id": "100113",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2025,
+        "title": "Morel",
+        "subtitle": "Morchella esculenta",
+        "club": "The Woods",
+        "club_legacy": "The Woods",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/y.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/y.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1008.7763195708401
+      }
+    ]
+  ],
+  "gimmick": "shrooms",
+  "post_game_message": "**Disclaimer:** You must never eat wild mushrooms under any circumstances."
+}

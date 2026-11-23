@@ -1,0 +1,506 @@
+{
+  "date_str": "2026-05-01",
+  "data": [
+    [
+      {
+        "id": "100392",
+        "url": "",
+        "price": null,
+        "rating": 22.0,
+        "year": 2026,
+        "title": "\"I love pickles!\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c2443e0314c765773c9dcb15e009900c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c2443e0314c765773c9dcb15e009900c.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1013.7766523693866
+      },
+      {
+        "id": "100393",
+        "url": "",
+        "price": null,
+        "rating": 13.0,
+        "year": 2026,
+        "title": "\"I hate pickles!\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/38a01dc25a02e03e8aba73808b7dee42.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/38a01dc25a02e03e8aba73808b7dee42.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 986.2233476306134
+      }
+    ],
+    [
+      {
+        "id": "100394",
+        "url": "",
+        "price": null,
+        "rating": 40.0,
+        "year": 2026,
+        "title": "\"I have tried oat milk\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cb96b8f1801a4b5e1aa3abf692385e20.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cb96b8f1801a4b5e1aa3abf692385e20.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 992.488566282814
+      },
+      {
+        "id": "100395",
+        "url": "",
+        "price": null,
+        "rating": 44.0,
+        "year": 2026,
+        "title": "\"I have tried almond milk\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/87b7d9063edd5ef6905ef9549afd5d31.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/87b7d9063edd5ef6905ef9549afd5d31.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1007.511433717186
+      }
+    ],
+    [
+      {
+        "id": "100396",
+        "url": "",
+        "price": null,
+        "rating": 19.0,
+        "year": 2026,
+        "title": "\"Chinese is my fave foreign cuisine!\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ae60840ea76874e4cdfcd4412ee04ddf.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ae60840ea76874e4cdfcd4412ee04ddf.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1008.9414130131248
+      },
+      {
+        "id": "100397",
+        "url": "",
+        "price": null,
+        "rating": 17.0,
+        "year": 2026,
+        "title": "\"Indian is my fave foreign cuisine!\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a17e716cfee51cbe7af4284068f4f8e4.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a17e716cfee51cbe7af4284068f4f8e4.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 991.0585869868752
+      }
+    ],
+    [
+      {
+        "id": "100398",
+        "url": "",
+        "price": null,
+        "rating": 50.0,
+        "year": 2026,
+        "title": "\"I'd rather have a pudding than a starter\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9874f6fd4cd0498f2562d6958a1df8d7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9874f6fd4cd0498f2562d6958a1df8d7.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1002.7124171904196
+      },
+      {
+        "id": "100399",
+        "url": "",
+        "price": null,
+        "rating": 43.0,
+        "year": 2026,
+        "title": "\"I'd rather have a starter than a pudding\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f7ff9836abffca195cc1e2852ecb091a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f7ff9836abffca195cc1e2852ecb091a.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 997.2875828095804
+      }
+    ],
+    [
+      {
+        "id": "100400",
+        "url": "",
+        "price": null,
+        "rating": 62.0,
+        "year": 2026,
+        "title": "\"I would never eat crickets\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5bea9ce634447fc0c917136d4e171753.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5bea9ce634447fc0c917136d4e171753.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 978.7874676631216
+      },
+      {
+        "id": "100401",
+        "url": "",
+        "price": null,
+        "rating": 70.0,
+        "year": 2026,
+        "title": "\"I would never eat dog meat\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ced5add12e565d9cce093b1d59e107e7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ced5add12e565d9cce093b1d59e107e7.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1021.2125323368784
+      }
+    ],
+    [
+      {
+        "id": "100402",
+        "url": "",
+        "price": null,
+        "rating": 71.0,
+        "year": 2026,
+        "title": "\"I have never tried boba tea\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/935ffa429a6bdbc74c743a1cacb5bd2b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/935ffa429a6bdbc74c743a1cacb5bd2b.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1011.0268123138034
+      },
+      {
+        "id": "100403",
+        "url": "",
+        "price": null,
+        "rating": 40.0,
+        "year": 2026,
+        "title": "\"I have never used an air fryer\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9dff153bd5c24300cc196d474b57b4d4.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9dff153bd5c24300cc196d474b57b4d4.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 988.9731876861966
+      }
+    ],
+    [
+      {
+        "id": "100404",
+        "url": "",
+        "price": null,
+        "rating": 48.0,
+        "year": 2026,
+        "title": "\"I consider croissants/pastries to be bread\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/960fd064dd38b6f06505c62b845b97ad.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/960fd064dd38b6f06505c62b845b97ad.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1016.7550646742661
+      },
+      {
+        "id": "100405",
+        "url": "",
+        "price": null,
+        "rating": 42.0,
+        "year": 2026,
+        "title": "\"I have eaten octopus\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6dd27002bd4edddb275bb697cbacb86d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6dd27002bd4edddb275bb697cbacb86d.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 983.2449353257339
+      }
+    ],
+    [
+      {
+        "id": "100406",
+        "url": "",
+        "price": null,
+        "rating": 19.0,
+        "year": 2026,
+        "title": "\"I prefer sparkling water to still water\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b1b7d76ac90e8b499da240d114f39058.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b1b7d76ac90e8b499da240d114f39058.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1000.9292543021032
+      },
+      {
+        "id": "100407",
+        "url": "",
+        "price": null,
+        "rating": 14.0,
+        "year": 2026,
+        "title": "\"I keep my bread in the fridge\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/004aae9ab3ae22eef049e2dbfaeadb4b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/004aae9ab3ae22eef049e2dbfaeadb4b.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 999.0707456978968
+      }
+    ],
+    [
+      {
+        "id": "100408",
+        "url": "",
+        "price": null,
+        "rating": 4.0,
+        "year": 2026,
+        "title": "\"I consider soup to be a drink\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3093f6e69078525fa04ed7781b755b69.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3093f6e69078525fa04ed7781b755b69.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1022.1647667755253
+      },
+      {
+        "id": "100409",
+        "url": "",
+        "price": null,
+        "rating": 2.0,
+        "year": 2026,
+        "title": "\"I have tried potato milk\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/65e0ff2e180b50d31765a1fc9f1f769f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/65e0ff2e180b50d31765a1fc9f1f769f.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 977.8352332244747
+      }
+    ],
+    [
+      {
+        "id": "100410",
+        "url": "",
+        "price": null,
+        "rating": 70.0,
+        "year": 2026,
+        "title": "\"I think the world is getting worse\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f7a8388b639771fb95ce24a9b549fddc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f7a8388b639771fb95ce24a9b549fddc.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1022.0556179074698
+      },
+      {
+        "id": "100411",
+        "url": "",
+        "price": null,
+        "rating": 73.0,
+        "year": 2026,
+        "title": "\"I have never had food stolen or attacked by a seagull\"",
+        "subtitle": "",
+        "club": "YouGov polling data",
+        "club_legacy": "YouGov polling data",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1263f907d64fccd618818dc3f07d36bc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1263f907d64fccd618818dc3f07d36bc.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 977.9443820925302
+      }
+    ]
+  ],
+  "post_game_message": "Survey data taken from YouGov. Images from Unsplash."
+}

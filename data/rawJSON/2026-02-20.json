@@ -1,0 +1,505 @@
+{
+  "date_str": "2026-02-20",
+  "data": [
+    [
+      {
+        "id": "100216",
+        "url": "",
+        "price": null,
+        "rating": 48.41,
+        "year": 1986,
+        "title": "Terry's Pyramint",
+        "subtitle": "A pyramid of dark chocolate surrounding mint creme",
+        "club": "Terry's",
+        "club_legacy": "Terry's",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/71f76fb326027661be5b985fbc23f86d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/71f76fb326027661be5b985fbc23f86d.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 998.9817966553204
+      },
+      {
+        "id": "100225",
+        "url": "",
+        "price": null,
+        "rating": 51.59,
+        "year": 2001,
+        "title": "Bendicks Mingles",
+        "subtitle": "Trapezoidal chocolates with mint",
+        "club": "Bendicks",
+        "club_legacy": "Bendicks",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7323ed09921583f158601f0b8238a8a3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7323ed09921583f158601f0b8238a8a3.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1001.0182033446796
+      }
+    ],
+    [
+      {
+        "id": "100217",
+        "url": "",
+        "price": null,
+        "rating": 75.07,
+        "year": 1995,
+        "title": "Smiths' Cheese-Flavoured Moments",
+        "subtitle": "Cereal snack with soft cheesy center",
+        "club": "Smiths'",
+        "club_legacy": "Smiths'",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/af7a55b15387e4ca0d70539b6daea0cf.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/af7a55b15387e4ca0d70539b6daea0cf.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1016.0457796852646
+      },
+      {
+        "id": "100227",
+        "url": "",
+        "price": null,
+        "rating": 24.93,
+        "year": 1981,
+        "title": "Smiths' Crispy Tubes",
+        "subtitle": "",
+        "club": "Smiths",
+        "club_legacy": "Smiths",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c7c2e243677e67e7c69e2ac8bc2b8f9d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c7c2e243677e67e7c69e2ac8bc2b8f9d.webp"
+        },
+        "rating_source": "live",
+        "image_position": "left",
+        "elo": 983.9542203147354
+      }
+    ],
+    [
+      {
+        "id": "100218",
+        "url": "",
+        "price": null,
+        "rating": 51.83,
+        "year": 2006,
+        "title": "Dark Chocolate Bounty",
+        "subtitle": "Soft coconut filling enrobed in dark chocolate",
+        "club": "Mars",
+        "club_legacy": "Mars",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9a35d426bf3519eb5707eb2e73480644.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9a35d426bf3519eb5707eb2e73480644.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1001.1717465931551
+      },
+      {
+        "id": "100219",
+        "url": "",
+        "price": null,
+        "rating": 48.17,
+        "year": 2018,
+        "title": "Milkybar Wowsomes",
+        "subtitle": "Low-sugar milk and white chocolate with crispy oats",
+        "club": "Nestl\u00e9",
+        "club_legacy": "Nestl\u00e9",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/868fe98e53f5a433da6e74e906b7a93d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/868fe98e53f5a433da6e74e906b7a93d.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 998.8282534068449
+      }
+    ],
+    [
+      {
+        "id": "100220",
+        "url": "",
+        "price": null,
+        "rating": 55.51,
+        "year": 1998,
+        "title": "Heinz Toast Toppers",
+        "subtitle": "Thick spread for grilling over toast",
+        "club": "Heinz",
+        "club_legacy": "Heinz",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9c06d32b43e1e5f5d80f85e1df9dc3ce.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9c06d32b43e1e5f5d80f85e1df9dc3ce.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1003.5271837429514
+      },
+      {
+        "id": "100221",
+        "url": "",
+        "price": null,
+        "rating": 44.49,
+        "year": 1982,
+        "title": "Pot Casserole",
+        "subtitle": "Instant casserole in cup noodle form factor; just add boiling water",
+        "club": "Golden Wonder",
+        "club_legacy": "Golden Wonder",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/08b40fb0c1b92e068a0fc24608e80bd7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/08b40fb0c1b92e068a0fc24608e80bd7.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 996.4728162570486
+      }
+    ],
+    [
+      {
+        "id": "100222",
+        "url": "",
+        "price": null,
+        "rating": 88.57,
+        "year": 2014,
+        "title": "Brannigans Roast Beef & Mustard",
+        "subtitle": "Also available in smoked ham and pickle",
+        "club": "Brannigans",
+        "club_legacy": "Brannigans",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/affe5475d994fadf5f29e5cc7976349d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/affe5475d994fadf5f29e5cc7976349d.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1024.6846179003599
+      },
+      {
+        "id": "100223",
+        "url": "",
+        "price": null,
+        "rating": 11.43,
+        "year": 1982,
+        "title": "Tudor Specials Gammon & Pineapple",
+        "subtitle": "",
+        "club": "Tudor",
+        "club_legacy": "Tudor",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/305078cbb4166610cd63974714437150.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/305078cbb4166610cd63974714437150.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 975.3153820996403
+      }
+    ],
+    [
+      {
+        "id": "100229",
+        "url": "",
+        "price": null,
+        "rating": 34.75,
+        "year": 1975,
+        "title": "Spanish Gold Sweet Tobacco",
+        "subtitle": "Coconut strands dusted in chocolate and sugar",
+        "club": "Barratts",
+        "club_legacy": "Barratts",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/757ff263e22dc3c481deaeecfef929a3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/757ff263e22dc3c481deaeecfef929a3.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 990.2386986111879
+      },
+      {
+        "id": "100232",
+        "url": "",
+        "price": null,
+        "rating": 65.25,
+        "year": 1998,
+        "title": "Chocolate cigarettes",
+        "subtitle": "Chocolate stick in edible paper",
+        "club": "Various",
+        "club_legacy": "Various",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7893420fa7888d0ec7ae31958b8d3474.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7893420fa7888d0ec7ae31958b8d3474.webp"
+        },
+        "rating_source": "live",
+        "image_position": "right",
+        "elo": 1009.7613013888121
+      }
+    ],
+    [
+      {
+        "id": "100230",
+        "url": "",
+        "price": null,
+        "rating": 82.44,
+        "year": 1985,
+        "title": "Secret bar",
+        "subtitle": "Chocolate lattice surrounding creamy mousse",
+        "club": "Nestl\u00e9",
+        "club_legacy": "Nestl\u00e9",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6c557f75a562d3df3e23eee4b5380f85.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6c557f75a562d3df3e23eee4b5380f85.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1020.7616057411976
+      },
+      {
+        "id": "100224",
+        "url": "",
+        "price": null,
+        "rating": 17.56,
+        "year": 1972,
+        "title": "Amazin' Raisin Bar",
+        "subtitle": "Chocolate covered nougat and caramel with raisins",
+        "club": "Cadbury's",
+        "club_legacy": "Cadbury's",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5bc4d1d28baf4b09fcc1ebe98d0ab900.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5bc4d1d28baf4b09fcc1ebe98d0ab900.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 979.2383942588024
+      }
+    ],
+    [
+      {
+        "id": "100226",
+        "url": "",
+        "price": null,
+        "rating": 50.74,
+        "year": 1998,
+        "title": "Hubba Bubba Bubble Jug",
+        "subtitle": "Jug of powder with gum pieces, \"shake n' chug\"",
+        "club": "Hubba Bubba",
+        "club_legacy": "Hubba Bubba",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bf331bf12aa6db1196e100dd8119c85c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bf331bf12aa6db1196e100dd8119c85c.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1000.4756145803899
+      },
+      {
+        "id": "100231",
+        "url": "",
+        "price": null,
+        "rating": 49.26,
+        "year": 1979,
+        "title": "Fizzy Spangles",
+        "subtitle": "Fruit-flavoured boiled sweeties",
+        "club": "Mars",
+        "club_legacy": "Mars",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4560e686aa54171e1c4656375084f6a0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4560e686aa54171e1c4656375084f6a0.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 999.5243854196101
+      }
+    ],
+    [
+      {
+        "id": "100228",
+        "url": "",
+        "price": null,
+        "rating": 19.36,
+        "year": 2004,
+        "title": "Vice Versas",
+        "subtitle": "Mixed chocolate capsules encased in their inverse",
+        "club": "Nestl\u00e9",
+        "club_legacy": "Nestl\u00e9",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bb50cacd046cffe179c74b4c5e125ec0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bb50cacd046cffe179c74b4c5e125ec0.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 980.3926115373686
+      },
+      {
+        "id": "100233",
+        "url": "",
+        "price": null,
+        "rating": 80.64,
+        "year": 2010,
+        "title": "Mars Delight",
+        "subtitle": "Chocolate and caramel fondant with wafer ripple in chocolate",
+        "club": "Mars",
+        "club_legacy": "Mars",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7700e3ac2c4e7650a62c6381572e0f33.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7700e3ac2c4e7650a62c6381572e0f33.webp"
+        },
+        "rating_source": "live",
+        "image_position": "right",
+        "elo": 1019.6073884626314
+      }
+    ],
+    [
+      {
+        "id": "100234",
+        "url": "",
+        "price": null,
+        "rating": 89.89,
+        "year": 1995,
+        "title": "Heinz Baked Beans Pizza",
+        "subtitle": "With cheese",
+        "club": "Heinz",
+        "club_legacy": "Heinz",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/727f23d97da13320e56d8d3731417249.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/727f23d97da13320e56d8d3731417249.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1025.5265292135473
+      },
+      {
+        "id": "100235",
+        "url": "",
+        "price": null,
+        "rating": 10.11,
+        "year": 1998,
+        "title": "Baked beans",
+        "subtitle": "In chocolate flavour sauce",
+        "club": "ASDA",
+        "club_legacy": "ASDA",
+        "country": "UK",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/46cbfac1bfcb6c6495a40e6536f50557.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/46cbfac1bfcb6c6495a40e6536f50557.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 974.4734707864527
+      }
+    ]
+  ]
+}

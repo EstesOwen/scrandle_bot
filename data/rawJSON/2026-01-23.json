@@ -1,0 +1,545 @@
+{
+  "date_str": "2026-01-23",
+  "data": [
+    [
+      {
+        "id": "100071",
+        "url": "",
+        "price": 18.85,
+        "rating": 59.43,
+        "year": 2023,
+        "title": "The beer bat",
+        "subtitle": "",
+        "club": "Busch Stadium",
+        "club_legacy": "Busch Stadium",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b1e125e3605ec79b6470fc9ae4ceb5a2.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b1e125e3605ec79b6470fc9ae4ceb5a2.webp",
+          "str": "https://scrandle.com/media/o/str/b1e125e3605ec79b6470fc9ae4ceb5a2.webp",
+          "dex": "https://scrandle.com/media/o/dex/b1e125e3605ec79b6470fc9ae4ceb5a2.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 971.6578902285416
+      },
+      {
+        "id": "1951600858459676713",
+        "url": "https://x.com/adxxmmxl/status/1951600858459676713",
+        "price": 2.8,
+        "rating": 24.8,
+        "year": 2025,
+        "title": "Water in a box",
+        "subtitle": "",
+        "club": "West Bromwich Albion F.C.",
+        "club_legacy": "West Bromwich Albion",
+        "country": "ENG",
+        "images": [
+          "/static/GxV6n2MXoAA38-n.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ec9585795dc98a6f541e137dac44a497.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ec9585795dc98a6f541e137dac44a497.webp",
+          "str": "https://scrandle.com/media/o/str/ec9585795dc98a6f541e137dac44a497.webp",
+          "dex": "https://scrandle.com/media/o/dex/ec9585795dc98a6f541e137dac44a497.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 763.8770399821589
+      }
+    ],
+    [
+      {
+        "id": "1827804215240196100",
+        "url": "https://x.com/FootyScran/status/1827804215240196100",
+        "price": null,
+        "rating": 45.72,
+        "year": 2024,
+        "title": "A pint of Guinness",
+        "subtitle": "",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "ENG",
+        "images": [
+          "/static/GV2Ke4GXYAAD5kD.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5f97f99ee9b7d5fbe6fd9952b70af322.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5f97f99ee9b7d5fbe6fd9952b70af322.webp",
+          "str": "https://scrandle.com/media/o/str/5f97f99ee9b7d5fbe6fd9952b70af322.webp",
+          "dex": "https://scrandle.com/media/o/dex/5f97f99ee9b7d5fbe6fd9952b70af322.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 961.362225409881
+      },
+      {
+        "id": "100065",
+        "url": "https://x.com/Hulbernator/status/1982488337371037829",
+        "price": 14.9,
+        "rating": 24.37,
+        "year": 2025,
+        "title": "A can of Broken Heels",
+        "subtitle": "",
+        "club": "Lincoln Financial, PA",
+        "club_legacy": "Lincoln Financial, PA",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e24bc422586b9890a6bb9d4ebae372f1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e24bc422586b9890a6bb9d4ebae372f1.webp",
+          "str": "https://scrandle.com/media/o/str/e24bc422586b9890a6bb9d4ebae372f1.webp",
+          "dex": "https://scrandle.com/media/o/dex/e24bc422586b9890a6bb9d4ebae372f1.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 793.1248223224742
+      }
+    ],
+    [
+      {
+        "id": "100074",
+        "url": "https://www.instagram.com/p/CidGqHnrgPI/",
+        "price": null,
+        "rating": 15.21,
+        "year": 2022,
+        "title": "Two pints",
+        "subtitle": "",
+        "club": "Middlesbrough F.C.",
+        "club_legacy": "Middlesbrough FC",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c3fd02999dc9233abc2b030a654bd21d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c3fd02999dc9233abc2b030a654bd21d.webp",
+          "str": "https://scrandle.com/media/o/str/c3fd02999dc9233abc2b030a654bd21d.webp",
+          "dex": "https://scrandle.com/media/o/dex/c3fd02999dc9233abc2b030a654bd21d.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 802.4219568725742
+      },
+      {
+        "id": "1897331590835175907",
+        "url": "https://x.com/SportScran/status/1897331590835175907",
+        "price": 279.0,
+        "rating": 56.06,
+        "year": 2025,
+        "title": "64 pints of Grolsch",
+        "subtitle": "",
+        "club": "FC Twente",
+        "club_legacy": "FC Twente",
+        "country": "NED",
+        "images": [
+          "/static/GlStBmEXcAAe0Wq.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ed7ee8126a13dca32903a02284e8ba9f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ed7ee8126a13dca32903a02284e8ba9f.webp",
+          "str": "https://scrandle.com/media/o/str/ed7ee8126a13dca32903a02284e8ba9f.webp",
+          "dex": "https://scrandle.com/media/o/dex/ed7ee8126a13dca32903a02284e8ba9f.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 992.3802098183753
+      }
+    ],
+    [
+      {
+        "id": "1657111649457786895",
+        "url": "https://x.com/FootyScran/status/1657111649457786895",
+        "price": 11.0,
+        "rating": 42.06,
+        "year": 2023,
+        "title": "A pint of Stella",
+        "subtitle": "In a Budweiser cup",
+        "club": "Toronto FC",
+        "club_legacy": "Toronto FC",
+        "country": "CAN",
+        "images": [
+          "/static/Fv8-QtxX0AEFu9R.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f4fbee95df4ff8c6c4fd9c9878e1b38a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f4fbee95df4ff8c6c4fd9c9878e1b38a.webp",
+          "str": "https://scrandle.com/media/o/str/f4fbee95df4ff8c6c4fd9c9878e1b38a.webp",
+          "dex": "https://scrandle.com/media/o/dex/f4fbee95df4ff8c6c4fd9c9878e1b38a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 839.2359585811242
+      },
+      {
+        "id": "1832786676105855183",
+        "url": "https://x.com/FootyScran/status/1832786676105855183",
+        "price": null,
+        "rating": 48.26,
+        "year": 2024,
+        "title": "A pint of Peroni",
+        "subtitle": "",
+        "club": "Florence",
+        "club_legacy": "Florence",
+        "country": "ITA",
+        "images": [
+          "/static/GW5Q4WXWYAAfqXe.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f8c018ba30543e96c2e046555fd2ea44.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f8c018ba30543e96c2e046555fd2ea44.webp",
+          "str": "https://scrandle.com/media/o/str/f8c018ba30543e96c2e046555fd2ea44.webp",
+          "dex": "https://scrandle.com/media/o/dex/f8c018ba30543e96c2e046555fd2ea44.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 963.4005165384012
+      }
+    ],
+    [
+      {
+        "id": "1720805863718334601",
+        "url": "https://x.com/FootyScran/status/1720805863718334601",
+        "price": 3.4,
+        "rating": 53.72,
+        "year": 2023,
+        "title": "A pint of beer",
+        "subtitle": "",
+        "club": "Babelsberg 03",
+        "club_legacy": "Babelsberg 03",
+        "country": "GER",
+        "images": [
+          "/static/F-GHzhWWcAAicvh.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/642a4e904e04875d866e9d7091329f18.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/642a4e904e04875d866e9d7091329f18.webp",
+          "str": "https://scrandle.com/media/o/str/642a4e904e04875d866e9d7091329f18.webp",
+          "dex": "https://scrandle.com/media/o/dex/642a4e904e04875d866e9d7091329f18.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 885.1091590193216
+      },
+      {
+        "id": "100092",
+        "url": "https://x.com/yankeestadium/status/1975639436462350669",
+        "price": 23.7,
+        "rating": 34.06,
+        "year": 2025,
+        "title": "Caramel waffle espresso martini",
+        "subtitle": "",
+        "club": "New York Yankees",
+        "club_legacy": "Yankee Stadium",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bf2608d19db6aebb5c23e66dddb68767.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bf2608d19db6aebb5c23e66dddb68767.webp",
+          "str": "https://scrandle.com/media/o/str/bf2608d19db6aebb5c23e66dddb68767.webp",
+          "dex": "https://scrandle.com/media/o/dex/bf2608d19db6aebb5c23e66dddb68767.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 883.4283733688627
+      }
+    ],
+    [
+      {
+        "id": "1827322471785128405",
+        "url": "https://x.com/LeeWarner19/status/1827322471785128405",
+        "price": 1.0,
+        "rating": 56.88,
+        "year": 2024,
+        "title": "Camden Helles",
+        "subtitle": "Price for one pint",
+        "club": "Fulham F.C.",
+        "club_legacy": "Craven Cottage",
+        "country": "ENG",
+        "images": [
+          "/static/GVv0BVRXEAEh-gk.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a7d7d186c580d62e1b7a9622a72042ca.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a7d7d186c580d62e1b7a9622a72042ca.webp",
+          "str": "https://scrandle.com/media/o/str/a7d7d186c580d62e1b7a9622a72042ca.webp",
+          "dex": "https://scrandle.com/media/o/dex/a7d7d186c580d62e1b7a9622a72042ca.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 984.3632110645142
+      },
+      {
+        "id": "100073",
+        "url": "https://www.instagram.com/p/Cw4cE5ZIg6w/",
+        "price": 3.1,
+        "rating": 44.23,
+        "year": 2023,
+        "title": "Vodka and mint slush",
+        "subtitle": "",
+        "club": "FC Stoppenberg",
+        "club_legacy": "FC Stoppenberg",
+        "country": "GER",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/88b989522efd8bdb6183ee18c51fe143.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/88b989522efd8bdb6183ee18c51fe143.webp",
+          "str": "https://scrandle.com/media/o/str/88b989522efd8bdb6183ee18c51fe143.webp",
+          "dex": "https://scrandle.com/media/o/dex/88b989522efd8bdb6183ee18c51fe143.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 935.9245674384814
+      }
+    ],
+    [
+      {
+        "id": "1843263075656610147",
+        "url": "https://x.com/GA_SKOL/status/1843263075656610147",
+        "price": 7.95,
+        "rating": 33.64,
+        "year": 2024,
+        "title": "Camden Town Stout",
+        "subtitle": "Stout",
+        "club": "Camden Town",
+        "club_legacy": "Camden Town",
+        "country": "ENG",
+        "images": [
+          "/static/GZSV-8iXQAAfzM3.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/12261335413dd38cd0e262c85e6cb7ad.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/12261335413dd38cd0e262c85e6cb7ad.webp",
+          "str": "https://scrandle.com/media/o/str/12261335413dd38cd0e262c85e6cb7ad.webp",
+          "dex": "https://scrandle.com/media/o/dex/12261335413dd38cd0e262c85e6cb7ad.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 865.3041947467591
+      },
+      {
+        "id": "100072",
+        "url": "https://www.instagram.com/p/CzZlNLdog7H/",
+        "price": 0.0,
+        "rating": 18.62,
+        "year": 2023,
+        "title": "A carton of water",
+        "subtitle": "Free",
+        "club": "Trabzonspor",
+        "club_legacy": "Trabzonspor",
+        "country": "TUR",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8f31f38330c255c35fa0679c0bc85424.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8f31f38330c255c35fa0679c0bc85424.webp",
+          "str": "https://scrandle.com/media/o/str/8f31f38330c255c35fa0679c0bc85424.webp",
+          "dex": "https://scrandle.com/media/o/dex/8f31f38330c255c35fa0679c0bc85424.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 834.2891551139011
+      }
+    ],
+    [
+      {
+        "id": "1848061170365739124",
+        "url": "https://x.com/SportScran/status/1848061170365739124",
+        "price": 7.65,
+        "rating": 43.52,
+        "year": 2024,
+        "title": "Pint of Bittersweet Mint",
+        "subtitle": "",
+        "club": "Beaver Stadium, PA",
+        "club_legacy": "Beaver Stadium, PA",
+        "country": "USA",
+        "images": [
+          "/static/GaWh1owW4AAvBvx.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7c89fe7eae198c08916a4467ca221aad.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7c89fe7eae198c08916a4467ca221aad.webp",
+          "str": "https://scrandle.com/media/o/str/7c89fe7eae198c08916a4467ca221aad.webp",
+          "dex": "https://scrandle.com/media/o/dex/7c89fe7eae198c08916a4467ca221aad.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 928.785429193178
+      },
+      {
+        "id": "1845050177226174847",
+        "url": "https://x.com/SportScran/status/1845050177226174847",
+        "price": 28.35,
+        "rating": 21.58,
+        "year": 2024,
+        "title": "Two cans of Modelo",
+        "subtitle": "",
+        "club": "Seattle Mariners",
+        "club_legacy": "Seattle Mariners",
+        "country": "USA",
+        "images": [
+          "/static/GZrvW3dWkA8HZv2.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4dcefc28ec641814c5a4eaad691bf967.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4dcefc28ec641814c5a4eaad691bf967.webp",
+          "str": "https://scrandle.com/media/o/str/4dcefc28ec641814c5a4eaad691bf967.webp",
+          "dex": "https://scrandle.com/media/o/dex/4dcefc28ec641814c5a4eaad691bf967.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 843.3027311623913
+      }
+    ],
+    [
+      {
+        "id": "1565278185570312192",
+        "url": "https://x.com/FootyScran/status/1565278185570312192",
+        "price": 11.9,
+        "rating": 20.14,
+        "year": 2022,
+        "title": "Can of Stella",
+        "subtitle": "Price does not include tip",
+        "club": "Madison Square Gardens",
+        "club_legacy": "Madison Square Gardens",
+        "country": "USA",
+        "images": [
+          "/static/Fbj8NouXwAI-7R0.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a8ffbc09e970a95deabd89dbaae008a3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a8ffbc09e970a95deabd89dbaae008a3.webp",
+          "str": "https://scrandle.com/media/o/str/a8ffbc09e970a95deabd89dbaae008a3.webp",
+          "dex": "https://scrandle.com/media/o/dex/a8ffbc09e970a95deabd89dbaae008a3.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 812.6842729144952
+      },
+      {
+        "id": "1802412431420858416",
+        "url": "https://x.com/DanWestwell/status/1802412431420858416",
+        "price": 3.2,
+        "rating": 13.19,
+        "year": 2024,
+        "title": "A bottle of water",
+        "subtitle": "Without cap",
+        "club": "Tottenham Hotspur F.C.",
+        "club_legacy": "Tottenham Hotspurs",
+        "country": "ENG",
+        "images": [
+          "/static/GQN0h94WQAAB7nb.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e1b43e4b0937c5e9783c53483d25ce5e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e1b43e4b0937c5e9783c53483d25ce5e.webp",
+          "str": "https://scrandle.com/media/o/str/e1b43e4b0937c5e9783c53483d25ce5e.webp",
+          "dex": "https://scrandle.com/media/o/dex/e1b43e4b0937c5e9783c53483d25ce5e.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 774.6114151212981
+      }
+    ],
+    [
+      {
+        "id": "1827686310213046708",
+        "url": "https://x.com/FootyScran/status/1827686310213046708",
+        "price": null,
+        "rating": 48.14,
+        "year": 2024,
+        "title": "A pint of Staropramen",
+        "subtitle": "",
+        "club": "Glasgow",
+        "club_legacy": "Glasgow",
+        "country": "SCO",
+        "images": [
+          "/static/GV0o5ctWAAAf0oo.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bffbb639af51d2a5848679eccd473c4a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bffbb639af51d2a5848679eccd473c4a.webp",
+          "str": "https://scrandle.com/media/o/str/bffbb639af51d2a5848679eccd473c4a.webp",
+          "dex": "https://scrandle.com/media/o/dex/bffbb639af51d2a5848679eccd473c4a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1009.2687849499033
+      },
+      {
+        "id": "1556994434016968706",
+        "url": "https://x.com/FootyScran/status/1556994434016968706",
+        "price": 2.0,
+        "rating": 50.97,
+        "year": 2022,
+        "title": "FC Seoul Beer",
+        "subtitle": "Price per can",
+        "club": "FC Seoul",
+        "club_legacy": "FC Seoul",
+        "country": "KOR",
+        "images": [
+          "/static/FZuOLZlX0AETjHl.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8203437ebccbe1592f27b85b08fa16e7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8203437ebccbe1592f27b85b08fa16e7.webp",
+          "str": "https://scrandle.com/media/o/str/8203437ebccbe1592f27b85b08fa16e7.webp",
+          "dex": "https://scrandle.com/media/o/dex/8203437ebccbe1592f27b85b08fa16e7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1023.6873915651196
+      }
+    ]
+  ]
+}

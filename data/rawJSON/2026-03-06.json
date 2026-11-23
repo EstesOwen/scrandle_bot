@@ -1,0 +1,507 @@
+{
+  "date_str": "2026-03-06",
+  "data": [
+    [
+      {
+        "id": "100256",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2026,
+        "title": "Rowan berries",
+        "subtitle": "Sorbus aucuparia",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5e2c9bca4d992ff3f2b15e00db66bfae.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5e2c9bca4d992ff3f2b15e00db66bfae.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1005.2674897119341
+      },
+      {
+        "id": "100246",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2026,
+        "title": "Butcher's-broom",
+        "subtitle": "Ruscus aculeatus",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bc42817ae392fab69aa9908b04d7f22c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bc42817ae392fab69aa9908b04d7f22c.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 994.7325102880659
+      }
+    ],
+    [
+      {
+        "id": "100250",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2026,
+        "title": "Blackcurrant",
+        "subtitle": "Ribes nigrum",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/31a3189e660e43665691240678f9c650.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/31a3189e660e43665691240678f9c650.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "right",
+        "elo": 1008.76315656438
+      },
+      {
+        "id": "100247",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2026,
+        "title": "Black bryony",
+        "subtitle": "Dioscorea communis",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/50431c8e148c27ff816b1f5c5bf751fe.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/50431c8e148c27ff816b1f5c5bf751fe.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 991.23684343562
+      }
+    ],
+    [
+      {
+        "id": "100251",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2026,
+        "title": "Chilean guava",
+        "subtitle": "Ugni molinae",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/256ed9cbf7ba07346a9e0d0c04bc7633.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/256ed9cbf7ba07346a9e0d0c04bc7633.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 996.6396142204894
+      },
+      {
+        "id": "100245",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2026,
+        "title": "Cherry laurel",
+        "subtitle": "Prunus laurocerasus",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/51c32113fb411730c5d9bb8c689ac035.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/51c32113fb411730c5d9bb8c689ac035.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "left",
+        "elo": 1003.3603857795106
+      }
+    ],
+    [
+      {
+        "id": "100257",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2026,
+        "title": "Sloes (blackthorn)",
+        "subtitle": "Prunus spinosa",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/dafe0fd331676b5a535a8db6e3872578.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/dafe0fd331676b5a535a8db6e3872578.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1026.3388704318936
+      },
+      {
+        "id": "100239",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2026,
+        "title": "White baneberry",
+        "subtitle": "Actaea pachypoda",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/86d72b04c1aff8ed82a21aced2904c18.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/86d72b04c1aff8ed82a21aced2904c18.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 973.6611295681063
+      }
+    ],
+    [
+      {
+        "id": "100258",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2026,
+        "title": "Yew (don't eat the seeds!!)",
+        "subtitle": "Taxus baccata",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cbee40db09c295f59ba30498ef94534a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cbee40db09c295f59ba30498ef94534a.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 986.0821458507963
+      },
+      {
+        "id": "100244",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2026,
+        "title": "Common ivy",
+        "subtitle": "Hedera helix",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/38354d8dbe2d9d374156eb31c0e1f06a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/38354d8dbe2d9d374156eb31c0e1f06a.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1013.9178541492037
+      }
+    ],
+    [
+      {
+        "id": "100253",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2026,
+        "title": "Those are just plums",
+        "subtitle": "Prunus domestica",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/59cc1f3dd9f9deabb53fc8c47e8d5afe.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/59cc1f3dd9f9deabb53fc8c47e8d5afe.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1023.7312135665077
+      },
+      {
+        "id": "100240",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2026,
+        "title": "Spindle",
+        "subtitle": "Euonymus europaeus",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/26cb67ec2f8b4eee65e2543c9fb0063e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/26cb67ec2f8b4eee65e2543c9fb0063e.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 976.2687864334923
+      }
+    ],
+    [
+      {
+        "id": "100252",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2026,
+        "title": "Crab apple",
+        "subtitle": "Malus sylvestris",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ca63656c215692b04a196f455870dd49.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ca63656c215692b04a196f455870dd49.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "top left",
+        "elo": 1016.0452773773293
+      },
+      {
+        "id": "100243",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2026,
+        "title": "Deadly nightshade",
+        "subtitle": "Atropa belladonna",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/354e3fcb3b97135847e1545904c55e35.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/354e3fcb3b97135847e1545904c55e35.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "bottom right",
+        "elo": 983.9547226226707
+      }
+    ],
+    [
+      {
+        "id": "100241",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2026,
+        "title": "Lords-and-Ladies",
+        "subtitle": "Arum maculatum",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0702c6e5074cb89a9fce282bdd8473ac.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0702c6e5074cb89a9fce282bdd8473ac.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 999.8274188329199
+      },
+      {
+        "id": "100249",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2026,
+        "title": "Common barberry",
+        "subtitle": "Berberis vulgaris",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0805dae59faf8ec57f33ea656dc4e547.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0805dae59faf8ec57f33ea656dc4e547.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "left",
+        "elo": 1000.1725811670801
+      }
+    ],
+    [
+      {
+        "id": "100255",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2026,
+        "title": "Purple chokeberry",
+        "subtitle": "Aronia prunifolia",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/82df0add971d903422a2532f6d6481d1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/82df0add971d903422a2532f6d6481d1.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1019.1221254744363
+      },
+      {
+        "id": "100242",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2026,
+        "title": "Holly",
+        "subtitle": "Ilex aquifolium",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/990041c4d85a0ba7d9de615ecb265379.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/990041c4d85a0ba7d9de615ecb265379.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 980.8778745255637
+      }
+    ],
+    [
+      {
+        "id": "100254",
+        "url": "",
+        "price": 0.0,
+        "rating": 100.0,
+        "year": 2026,
+        "title": "Rosehips",
+        "subtitle": "Rosa canina",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/efc527c118fa35c8fae0e6855e7a6ef0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/efc527c118fa35c8fae0e6855e7a6ef0.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "left",
+        "elo": 1005.2302284710017
+      },
+      {
+        "id": "100248",
+        "url": "",
+        "price": 0.0,
+        "rating": 0.0,
+        "year": 2026,
+        "title": "Bittersweet nightshade",
+        "subtitle": "Solanum dulcamara",
+        "club": "Mother Nature",
+        "club_legacy": "Mother Nature",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bd1496ec658a24efae451516438ac2ae.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bd1496ec658a24efae451516438ac2ae.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "right",
+        "elo": 994.7697715289983
+      }
+    ]
+  ],
+  "gimmick": "shrooms",
+  "post_game_message": "**Disclaimer:** Foraged berries can kill and must never be eaten."
+}

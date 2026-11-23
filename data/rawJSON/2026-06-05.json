@@ -1,0 +1,506 @@
+{
+  "date_str": "2026-06-05",
+  "data": [
+    [
+      {
+        "id": "100563",
+        "url": "",
+        "price": 5.55,
+        "rating": 36.58,
+        "year": 2026,
+        "title": "Cheese fries",
+        "subtitle": "With three cholula packets",
+        "club": "Somewhere in San Diego",
+        "club_legacy": "Somewhere in San Diego",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6a40e14380b4dfbd0abacee29d31bcfe.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6a40e14380b4dfbd0abacee29d31bcfe.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 991.4084932097435
+      },
+      {
+        "id": "100564",
+        "url": "",
+        "price": 2.8,
+        "rating": 63.42,
+        "year": 2026,
+        "title": "Large cheese fry",
+        "subtitle": "",
+        "club": "Portillos, Chicago",
+        "club_legacy": "Portillos, Chicago",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6a141df2ed8992af58132a72fd9a1902.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6a141df2ed8992af58132a72fd9a1902.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1008.5915067902565
+      }
+    ],
+    [
+      {
+        "id": "100573",
+        "url": "",
+        "price": 5.0,
+        "rating": 73.71,
+        "year": 2026,
+        "title": "Vegan pizza",
+        "subtitle": "With vegan cheese",
+        "club": "Somewhere in Nairn",
+        "club_legacy": "Somewhere in Nairn",
+        "country": "SCO",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1525d921046a0dfed7f7ef6db0869bcc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1525d921046a0dfed7f7ef6db0869bcc.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1015.1772235709557
+      },
+      {
+        "id": "100572",
+        "url": "",
+        "price": 0.5,
+        "rating": 26.29,
+        "year": 2026,
+        "title": "Homemade pear pizza",
+        "subtitle": "",
+        "club": "Somewhere in Glasgow",
+        "club_legacy": "Somewhere in Glasgow",
+        "country": "SCO",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/44778b9ba55e3059f6967a6d7d5b2efb.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/44778b9ba55e3059f6967a6d7d5b2efb.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 984.8227764290443
+      }
+    ],
+    [
+      {
+        "id": "100581",
+        "url": "",
+        "price": 7.45,
+        "rating": 39.45,
+        "year": 2026,
+        "title": "Southern-style smashed potato",
+        "subtitle": "With pulled pork, bacon bits, cheese, served cold",
+        "club": "Somewhere in America",
+        "club_legacy": "Somewhere in America",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b8e70f050d1f87acdb99860428a12c7b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b8e70f050d1f87acdb99860428a12c7b.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 993.2465271966528
+      },
+      {
+        "id": "100576",
+        "url": "",
+        "price": 9.0,
+        "rating": 60.55,
+        "year": 2026,
+        "title": "Sausage BBQ burnt ends",
+        "subtitle": "With cheesy chips",
+        "club": "Colchester Food Market",
+        "club_legacy": "Colchester Food Market",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7eb78d367a51fda50da364cd6f6e4e43.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7eb78d367a51fda50da364cd6f6e4e43.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1006.7534728033472
+      }
+    ],
+    [
+      {
+        "id": "100580",
+        "url": "",
+        "price": 1.95,
+        "rating": 14.68,
+        "year": 2026,
+        "title": "Chicken burger",
+        "subtitle": "",
+        "club": "Somewhere in Germany",
+        "club_legacy": "Somewhere in Germany",
+        "country": "GER",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c4dc5efb7ed8c11550757948ca5d4bf2.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c4dc5efb7ed8c11550757948ca5d4bf2.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 977.3956907764519
+      },
+      {
+        "id": "100575",
+        "url": "",
+        "price": 0.0,
+        "rating": 85.32,
+        "year": 2026,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Strange Creek",
+        "club_legacy": "Strange Creek",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/556195427c9a2f3851a533f7d4084a1e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/556195427c9a2f3851a533f7d4084a1e.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1022.6043092235481
+      }
+    ],
+    [
+      {
+        "id": "100582",
+        "url": "",
+        "price": 3.5,
+        "rating": 89.21,
+        "year": 2026,
+        "title": "Poutine",
+        "subtitle": "",
+        "club": "Unknown cafeteria, Ontario",
+        "club_legacy": "Unknown cafeteria, Ontario",
+        "country": "CAN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ac5d34964033adc361ffe856a5ea82ab.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ac5d34964033adc361ffe856a5ea82ab.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1025.0935251798562
+      },
+      {
+        "id": "100574",
+        "url": "",
+        "price": 7.45,
+        "rating": 10.79,
+        "year": 2026,
+        "title": "Lime pie",
+        "subtitle": "",
+        "club": "Somewhere in Australia",
+        "club_legacy": "Somewhere in Australia",
+        "country": "AUS",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c9a340ec3c2ccd59ec502c4581a8bd42.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c9a340ec3c2ccd59ec502c4581a8bd42.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 974.9064748201439
+      }
+    ],
+    [
+      {
+        "id": "100571",
+        "url": "",
+        "price": null,
+        "rating": 84.31,
+        "year": 2026,
+        "title": "General Tso's Meatball Supreme Sub",
+        "subtitle": "",
+        "club": "Somewhere in Pittsburgh",
+        "club_legacy": "Somewhere in Pittsburgh",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d3a64317495760f565ba2556bcde5a27.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d3a64317495760f565ba2556bcde5a27.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1021.9606394644197
+      },
+      {
+        "id": "100579",
+        "url": "",
+        "price": 6.0,
+        "rating": 15.69,
+        "year": 2026,
+        "title": "Fish and chips",
+        "subtitle": "With mushy peas",
+        "club": "Unknown university canteen, London",
+        "club_legacy": "Unknown university canteen, London",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/fb453b0dd9d37a062d6beab87055d293.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/fb453b0dd9d37a062d6beab87055d293.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 978.0393605355803
+      }
+    ],
+    [
+      {
+        "id": "100577",
+        "url": "",
+        "price": 4.0,
+        "rating": 7.28,
+        "year": 2026,
+        "title": "Breakfast",
+        "subtitle": "",
+        "club": "Somewhere in America",
+        "club_legacy": "Somewhere in America",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ef0518ae00f2f3e9ce595c59ac0cefb0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ef0518ae00f2f3e9ce595c59ac0cefb0.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 972.6609706480674
+      },
+      {
+        "id": "100578",
+        "url": "",
+        "price": 10.4,
+        "rating": 92.72,
+        "year": 2026,
+        "title": "Fried french toast sticks",
+        "subtitle": "",
+        "club": "Brighton, MA",
+        "club_legacy": "Brighton, MA",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/fe86299220d4c81af4f48d81524b7275.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/fe86299220d4c81af4f48d81524b7275.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1027.3390293519326
+      }
+    ],
+    [
+      {
+        "id": "100570",
+        "url": "",
+        "price": null,
+        "rating": 18.37,
+        "year": 2026,
+        "title": "Grilled cheese",
+        "subtitle": "Well done, with extra glitter",
+        "club": "Somewhere in America",
+        "club_legacy": "Somewhere in America",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0e798e2210d2208b9eadb8ffdf86b704.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0e798e2210d2208b9eadb8ffdf86b704.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 979.7563997662186
+      },
+      {
+        "id": "100567",
+        "url": "",
+        "price": 6.05,
+        "rating": 81.63,
+        "year": 2026,
+        "title": "Grimace burger",
+        "subtitle": "",
+        "club": "McDonald's Berlin Friedrichstra\u00dfe",
+        "club_legacy": "McDonald's Berlin Friedrichstra\u00dfe",
+        "country": "GER",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6d35f8ca2986ed17decb253c285a347b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6d35f8ca2986ed17decb253c285a347b.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1020.2436002337814
+      }
+    ],
+    [
+      {
+        "id": "100568",
+        "url": "",
+        "price": 3.5,
+        "rating": 43.09,
+        "year": 2026,
+        "title": "Takis and milk",
+        "subtitle": "",
+        "club": "Somewhere in England",
+        "club_legacy": "Somewhere in England",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e741432868d997780c5b688e1b8ab7dc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e741432868d997780c5b688e1b8ab7dc.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 995.5779232478529
+      },
+      {
+        "id": "100569",
+        "url": "",
+        "price": 2.0,
+        "rating": 56.91,
+        "year": 2026,
+        "title": "Boiled pork feet",
+        "subtitle": "",
+        "club": "Somewhere in Russia",
+        "club_legacy": "Somewhere in Russia",
+        "country": "RUS",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e3ed53049b7d85b8c23662f1d7c10b88.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e3ed53049b7d85b8c23662f1d7c10b88.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 1004.4220767521471
+      }
+    ],
+    [
+      {
+        "id": "100583",
+        "url": "",
+        "price": 6.05,
+        "rating": 57.43,
+        "year": 2026,
+        "title": "Veal meat balls",
+        "subtitle": "With mashed potatoes and soup",
+        "club": "Uniqa Insurance Group Mensa",
+        "club_legacy": "Uniqa Insurance Group Mensa",
+        "country": "AUT",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5f1b91ec55d6114fe862a4493a0ded99.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5f1b91ec55d6114fe862a4493a0ded99.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1004.7537426510697
+      },
+      {
+        "id": "100584",
+        "url": "",
+        "price": 6.05,
+        "rating": 42.57,
+        "year": 2026,
+        "title": "Zander fillet",
+        "subtitle": "Saffron potatoes, lentils, chocolate dessert, soup",
+        "club": "Uniqa Insurance Group Mensa",
+        "club_legacy": "Uniqa Insurance Group Mensa",
+        "country": "AUT",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3e9087edbe61c714a8cb951ac8eda97d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3e9087edbe61c714a8cb951ac8eda97d.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 995.2462573489303
+      }
+    ]
+  ],
+  "post_game_message": "Thank you for all your user submissions. Including the rejected ones."
+}

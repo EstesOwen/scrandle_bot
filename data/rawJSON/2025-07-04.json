@@ -1,0 +1,546 @@
+{
+  "date_str": "2025-07-04",
+  "data": [
+    [
+      {
+        "id": "1687627956611321856",
+        "url": "https://twitter.com/FootyScran/status/1687627956611321856",
+        "price": 7.0,
+        "rating": 27.1,
+        "year": 2023,
+        "title": "The Bahama Mama",
+        "subtitle": "",
+        "club": "Columbus Crew",
+        "club_legacy": "Columbus Crew",
+        "country": "USA",
+        "images": [
+          "/static/F2uorikXYAA4z1A.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3be196ce58042f55cded58e612e00b41.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3be196ce58042f55cded58e612e00b41.webp",
+          "str": "https://scrandle.com/media/o/str/3be196ce58042f55cded58e612e00b41.webp",
+          "dex": "https://scrandle.com/media/o/dex/3be196ce58042f55cded58e612e00b41.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 740.8531656696679
+      },
+      {
+        "id": "1685688127812247552",
+        "url": "https://twitter.com/FootyScran/status/1685688127812247552",
+        "price": 10.5,
+        "rating": 17.7,
+        "year": 2023,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "San Diego",
+        "club_legacy": "San Diego",
+        "country": "USA",
+        "images": [
+          "/static/F2TEaLAW8AA34-S.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/fbb4c0c1e7b7fbf274500a61b30dc257.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/fbb4c0c1e7b7fbf274500a61b30dc257.webp",
+          "str": "https://scrandle.com/media/o/str/fbb4c0c1e7b7fbf274500a61b30dc257.webp",
+          "dex": "https://scrandle.com/media/o/dex/fbb4c0c1e7b7fbf274500a61b30dc257.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 811.0057474124989
+      }
+    ],
+    [
+      {
+        "id": "1634726725329338370",
+        "url": "https://twitter.com/FootyScran/status/1634726725329338370",
+        "price": 8.3,
+        "rating": 38.5,
+        "year": 2023,
+        "title": "22oz beer boot",
+        "subtitle": "",
+        "club": "FC Cincinnati",
+        "club_legacy": "FC Cincinnati",
+        "country": "USA",
+        "images": [
+          "/static/Fq-3SqdX0AE-pg7.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/98a34b36fa16bfb76d5d94a4bbe23907.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/98a34b36fa16bfb76d5d94a4bbe23907.webp",
+          "str": "https://scrandle.com/media/o/str/98a34b36fa16bfb76d5d94a4bbe23907.webp",
+          "dex": "https://scrandle.com/media/o/dex/98a34b36fa16bfb76d5d94a4bbe23907.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 946.5646722406445
+      },
+      {
+        "id": "1500961686957744132",
+        "url": "https://twitter.com/FootyScran/status/1500961686957744132",
+        "price": 6.8,
+        "rating": 26.3,
+        "year": 2022,
+        "title": "Sonoran hot dog",
+        "subtitle": "",
+        "club": "Austin FC",
+        "club_legacy": "Austin FC",
+        "country": "USA",
+        "images": [
+          "/static/FNR8saiXwAEfOhA.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5e4d46ef47d75fc62b47a7a6eb2b098d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5e4d46ef47d75fc62b47a7a6eb2b098d.webp",
+          "str": "https://scrandle.com/media/o/str/5e4d46ef47d75fc62b47a7a6eb2b098d.webp",
+          "dex": "https://scrandle.com/media/o/dex/5e4d46ef47d75fc62b47a7a6eb2b098d.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 861.2704122775122
+      }
+    ],
+    [
+      {
+        "id": "1502361185638825984",
+        "url": "https://twitter.com/FootyScran/status/1502361185638825984",
+        "price": 15.0,
+        "rating": 19.8,
+        "year": 2022,
+        "title": "Pizza slice",
+        "subtitle": "With a can of beer",
+        "club": "Chicago Fire FC",
+        "club_legacy": "Chicago Fire",
+        "country": "USA",
+        "images": [
+          "/static/FNl1iJvXwAMxM1s.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/40b87ead31b9b590b2d14cb7423cea36.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/40b87ead31b9b590b2d14cb7423cea36.webp",
+          "str": "https://scrandle.com/media/o/str/40b87ead31b9b590b2d14cb7423cea36.webp",
+          "dex": "https://scrandle.com/media/o/dex/40b87ead31b9b590b2d14cb7423cea36.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 968.615477515552
+      },
+      {
+        "id": "1629958079163904000",
+        "url": "https://twitter.com/FootyScran/status/1629958079163904000",
+        "price": 9.2,
+        "rating": 10.4,
+        "year": 2023,
+        "title": "Pulled pork sandwich",
+        "subtitle": "",
+        "club": "Charlotte FC",
+        "club_legacy": "Charlotte FC",
+        "country": "USA",
+        "images": [
+          "/static/Fp7GO22WYAEORa9.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c5939897f4649ed2679d4bc647530d30.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c5939897f4649ed2679d4bc647530d30.webp",
+          "str": "https://scrandle.com/media/o/str/c5939897f4649ed2679d4bc647530d30.webp",
+          "dex": "https://scrandle.com/media/o/dex/c5939897f4649ed2679d4bc647530d30.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 786.0317686817116
+      }
+    ],
+    [
+      {
+        "id": "1765183135937913219",
+        "url": "https://x.com/FootyScran/status/1765183135937913219",
+        "price": 42.5,
+        "rating": 32.8,
+        "year": 2024,
+        "title": "Two pork belly sandwiches",
+        "subtitle": "With 4 egg rolls and chips",
+        "club": "Houston Dynamo FC",
+        "club_legacy": "Houston Dynamo",
+        "country": "USA",
+        "images": [
+          "/static/GH8ws_vXAAAVo0c.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3da49237539b1062af3d57e94db5f91e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3da49237539b1062af3d57e94db5f91e.webp",
+          "str": "https://scrandle.com/media/o/str/3da49237539b1062af3d57e94db5f91e.webp",
+          "dex": "https://scrandle.com/media/o/dex/3da49237539b1062af3d57e94db5f91e.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 969.6722718029886
+      },
+      {
+        "id": "1688644803154604032",
+        "url": "https://twitter.com/FootyScran/status/1688644803154604032",
+        "price": 10.2,
+        "rating": 5.2,
+        "year": 2023,
+        "title": "Sicilian pizza slice",
+        "subtitle": "",
+        "club": "Allegiant Stadium",
+        "club_legacy": "Allegiant Stadium",
+        "country": "USA",
+        "images": [
+          "/static/F29FfzsXsAAHXw1.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/466916f764827cffa490cb3e11db8a3c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/466916f764827cffa490cb3e11db8a3c.webp",
+          "str": "https://scrandle.com/media/o/str/466916f764827cffa490cb3e11db8a3c.webp",
+          "dex": "https://scrandle.com/media/o/dex/466916f764827cffa490cb3e11db8a3c.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 971.1248282611828
+      }
+    ],
+    [
+      {
+        "id": "1487140761468608512",
+        "url": "https://twitter.com/FootyScran/status/1487140761468608512",
+        "price": 0.0,
+        "rating": 8.4,
+        "year": 2022,
+        "title": "Mystery scran",
+        "subtitle": "No price data",
+        "club": "USA",
+        "club_legacy": "USA",
+        "country": "USA",
+        "images": [
+          "/static/FKNio4-WYAEp20t.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/eb6d74d4dc11b41ee3c7d21d71857f13.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/eb6d74d4dc11b41ee3c7d21d71857f13.webp",
+          "str": "https://scrandle.com/media/o/str/eb6d74d4dc11b41ee3c7d21d71857f13.webp",
+          "dex": "https://scrandle.com/media/o/dex/eb6d74d4dc11b41ee3c7d21d71857f13.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 632.8510968345022
+      },
+      {
+        "id": "1623071819455504384",
+        "url": "https://twitter.com/FootyScran/status/1623071819455504384",
+        "price": 8.3,
+        "rating": 38.3,
+        "year": 2023,
+        "title": "Pulled pork nachos",
+        "subtitle": "",
+        "club": "FC Cincinnati",
+        "club_legacy": "FC Cincinnati",
+        "country": "USA",
+        "images": [
+          "/static/FoZPDbsXwAEy6p-.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/908b4640f67ab1b2ef86997cd42fc2ac.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/908b4640f67ab1b2ef86997cd42fc2ac.webp",
+          "str": "https://scrandle.com/media/o/str/908b4640f67ab1b2ef86997cd42fc2ac.webp",
+          "dex": "https://scrandle.com/media/o/dex/908b4640f67ab1b2ef86997cd42fc2ac.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 853.4307396361285
+      }
+    ],
+    [
+      {
+        "id": "1642642291536941056",
+        "url": "https://twitter.com/FootyScran/status/1642642291536941056",
+        "price": 32.5,
+        "rating": 10.9,
+        "year": 2023,
+        "title": "Hot dog, loaded fries and a beer",
+        "subtitle": "",
+        "club": "Colorado Rapids",
+        "club_legacy": "Colorado Rapids",
+        "country": "USA",
+        "images": [
+          "/static/FsvWc9tWwAE-hX_.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/495f5b3b1aa6f5e97690837a0fe3a505.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/495f5b3b1aa6f5e97690837a0fe3a505.webp",
+          "str": "https://scrandle.com/media/o/str/495f5b3b1aa6f5e97690837a0fe3a505.webp",
+          "dex": "https://scrandle.com/media/o/dex/495f5b3b1aa6f5e97690837a0fe3a505.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 961.5202189654661
+      },
+      {
+        "id": "1702402982543810827",
+        "url": "https://twitter.com/FootyScran/status/1702402982543810827",
+        "price": 18.0,
+        "rating": 21.9,
+        "year": 2023,
+        "title": "Pizza and beer",
+        "subtitle": "",
+        "club": "Chicago Red Stars",
+        "club_legacy": "Chicago Red Stars",
+        "country": "USA",
+        "images": [
+          "/static/F6AmfI4XEAA3l8n.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/adf4122410400981abc0069a33e28da7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/adf4122410400981abc0069a33e28da7.webp",
+          "str": "https://scrandle.com/media/o/str/adf4122410400981abc0069a33e28da7.webp",
+          "dex": "https://scrandle.com/media/o/dex/adf4122410400981abc0069a33e28da7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 925.0786068262324
+      }
+    ],
+    [
+      {
+        "id": "1686508798737825792",
+        "url": "https://twitter.com/FootyScran/status/1686508798737825792",
+        "price": 7.8,
+        "rating": 16.3,
+        "year": 2023,
+        "title": "Chicago style hot dog",
+        "subtitle": "",
+        "club": "Chicago Fire FC",
+        "club_legacy": "Chicago Fire",
+        "country": "USA",
+        "images": [
+          "/static/F2euz8qbQAMyaif.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/88efb03639a4d31dce1ec4a4959936cd.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/88efb03639a4d31dce1ec4a4959936cd.webp",
+          "str": "https://scrandle.com/media/o/str/88efb03639a4d31dce1ec4a4959936cd.webp",
+          "dex": "https://scrandle.com/media/o/dex/88efb03639a4d31dce1ec4a4959936cd.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 820.9407011260719
+      },
+      {
+        "id": "1503133374491336706",
+        "url": "https://twitter.com/FootyScran/status/1503133374491336706",
+        "price": 5.3,
+        "rating": 30.1,
+        "year": 2022,
+        "title": "Bacon on a stick",
+        "subtitle": "",
+        "club": "New York City FC",
+        "club_legacy": "New York City FC",
+        "country": "USA",
+        "images": [
+          "/static/FNwz1d2XoAUbeMx.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/47c23104e913f740d66bece64398370f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/47c23104e913f740d66bece64398370f.webp",
+          "str": "https://scrandle.com/media/o/str/47c23104e913f740d66bece64398370f.webp",
+          "dex": "https://scrandle.com/media/o/dex/47c23104e913f740d66bece64398370f.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 956.1138780990799
+      }
+    ],
+    [
+      {
+        "id": "1491474006427508741",
+        "url": "https://twitter.com/FootyScran/status/1491474006427508741",
+        "price": 12.0,
+        "rating": 17.3,
+        "year": 2022,
+        "title": "Beef kafta",
+        "subtitle": "",
+        "club": "USA v Honduras",
+        "club_legacy": "USA v Honduras",
+        "country": "USA",
+        "images": [
+          "/static/FLLHrWdXsAAKxxS.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6cf9066e819f29bd9147949bae073c9b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6cf9066e819f29bd9147949bae073c9b.webp",
+          "str": "https://scrandle.com/media/o/str/6cf9066e819f29bd9147949bae073c9b.webp",
+          "dex": "https://scrandle.com/media/o/dex/6cf9066e819f29bd9147949bae073c9b.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 907.639691624797
+      },
+      {
+        "id": "1703511480593768737",
+        "url": "https://twitter.com/FootyScran/status/1703511480593768737",
+        "price": 12.2,
+        "rating": 13.0,
+        "year": 2023,
+        "title": "Purple Philly cheesesteak",
+        "subtitle": "",
+        "club": "Orlando City SC",
+        "club_legacy": "Orlando City SC",
+        "country": "USA",
+        "images": [
+          "/static/F6QWqWxW4AA2Lxn.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/18e43a114653af5fbba7ab846d77a5d7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/18e43a114653af5fbba7ab846d77a5d7.webp",
+          "str": "https://scrandle.com/media/o/str/18e43a114653af5fbba7ab846d77a5d7.webp",
+          "dex": "https://scrandle.com/media/o/dex/18e43a114653af5fbba7ab846d77a5d7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 852.7237319349857
+      }
+    ],
+    [
+      {
+        "id": "1522607487530250241",
+        "url": "https://twitter.com/FootyScran/status/1522607487530250241",
+        "price": 12.0,
+        "rating": 20.7,
+        "year": 2022,
+        "title": "Pulled pork sandwich",
+        "subtitle": "",
+        "club": "Seattle Sounders FC",
+        "club_legacy": "Seattle Sounders",
+        "country": "USA",
+        "images": [
+          "/static/FSFjb0MWUAIVFoy.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ee08e3fe66e171503020c2b795f01585.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ee08e3fe66e171503020c2b795f01585.webp",
+          "str": "https://scrandle.com/media/o/str/ee08e3fe66e171503020c2b795f01585.webp",
+          "dex": "https://scrandle.com/media/o/dex/ee08e3fe66e171503020c2b795f01585.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 886.7153284713567
+      },
+      {
+        "id": "1689075953660465154",
+        "url": "https://twitter.com/FootyScran/status/1689075953660465154",
+        "price": 8.5,
+        "rating": 32.4,
+        "year": 2023,
+        "title": "Sonoran hot dog",
+        "subtitle": "",
+        "club": "Austin FC",
+        "club_legacy": "Austin FC",
+        "country": "USA",
+        "images": [
+          "/static/F3DNoDyXkAEV3G0.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5ba39bdd45e66043f64034b0c13e91e3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5ba39bdd45e66043f64034b0c13e91e3.webp",
+          "str": "https://scrandle.com/media/o/str/5ba39bdd45e66043f64034b0c13e91e3.webp",
+          "dex": "https://scrandle.com/media/o/dex/5ba39bdd45e66043f64034b0c13e91e3.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 851.5332476516971
+      }
+    ],
+    [
+      {
+        "id": "1492125462734254090",
+        "url": "https://twitter.com/FootyScran/status/1492125462734254090",
+        "price": 13.5,
+        "rating": 32.7,
+        "year": 2022,
+        "title": "Garlic fries and cheese pizza",
+        "subtitle": "",
+        "club": "USA v Honduras",
+        "club_legacy": "USA v Honduras",
+        "country": "USA",
+        "images": [
+          "/static/FLUYMpBX0AIBUIw.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9e6b80f2a0e73dc43ba3428aa1a99b74.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9e6b80f2a0e73dc43ba3428aa1a99b74.webp",
+          "str": "https://scrandle.com/media/o/str/9e6b80f2a0e73dc43ba3428aa1a99b74.webp",
+          "dex": "https://scrandle.com/media/o/dex/9e6b80f2a0e73dc43ba3428aa1a99b74.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1063.9381983801666
+      },
+      {
+        "id": "1686151034786177024",
+        "url": "https://twitter.com/FootyScran/status/1686151034786177024",
+        "price": 9.5,
+        "rating": 37.2,
+        "year": 2023,
+        "title": "The Skyrosa",
+        "subtitle": "Cheese coney on top of a pizza slice",
+        "club": "FC Cincinnati",
+        "club_legacy": "FC Cincinnati",
+        "country": "USA",
+        "images": [
+          "/static/F2ZpbdqX0AA3hJD.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ce2f8896ddca1598e6713668317ffe19.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ce2f8896ddca1598e6713668317ffe19.webp",
+          "str": "https://scrandle.com/media/o/str/ce2f8896ddca1598e6713668317ffe19.webp",
+          "dex": "https://scrandle.com/media/o/dex/ce2f8896ddca1598e6713668317ffe19.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 970.6650787747251
+      }
+    ]
+  ],
+  "gimmick": "flags"
+}

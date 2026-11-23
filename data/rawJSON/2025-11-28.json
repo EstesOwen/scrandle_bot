@@ -1,0 +1,545 @@
+{
+  "date_str": "2025-11-28",
+  "data": [
+    [
+      {
+        "id": "1631314553882419201",
+        "url": "https://twitter.com/FootyScran/status/1631314553882419201",
+        "price": 2.8,
+        "rating": 57.2,
+        "year": 2023,
+        "title": "Sziros kenyer",
+        "subtitle": "With a pint",
+        "club": "Budafoki FC",
+        "club_legacy": "Budafoki FC",
+        "country": "HUN",
+        "images": [
+          "/static/FqOX8DeWcAEcFdE.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2ab876069cfbb531ef840b68c4caab7f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2ab876069cfbb531ef840b68c4caab7f.webp",
+          "str": "https://scrandle.com/media/o/str/2ab876069cfbb531ef840b68c4caab7f.webp",
+          "dex": "https://scrandle.com/media/o/dex/2ab876069cfbb531ef840b68c4caab7f.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 831.9682607229365
+      },
+      {
+        "id": "1708432514665050453",
+        "url": "https://twitter.com/FootyScran/status/1708432514665050453",
+        "price": 0.8,
+        "rating": 33.8,
+        "year": 2023,
+        "title": "Zsiros keny\u00e9r",
+        "subtitle": "",
+        "club": "MTK Budapest F.C.",
+        "club_legacy": "MTK Budapest",
+        "country": "HUN",
+        "images": [
+          "/static/F7WSUNcXAAA02lt.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/14f7e760655d3ecb2a743fe289874566.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/14f7e760655d3ecb2a743fe289874566.webp",
+          "str": "https://scrandle.com/media/o/str/14f7e760655d3ecb2a743fe289874566.webp",
+          "dex": "https://scrandle.com/media/o/dex/14f7e760655d3ecb2a743fe289874566.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 764.3283740178907
+      }
+    ],
+    [
+      {
+        "id": "1769362620195221828",
+        "url": "https://x.com/1049GHTT/status/1769362620195221828",
+        "price": 2.6,
+        "rating": 54.01,
+        "year": 2024,
+        "title": "Hotdog",
+        "subtitle": "",
+        "club": "Debreceni VSC",
+        "club_legacy": "Debreceni VSC",
+        "country": "HUN",
+        "images": [
+          "/static/GI4J7Q6XsAAIDjN.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/42fefc70ffa76563fa848246f9634a39.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/42fefc70ffa76563fa848246f9634a39.webp",
+          "str": "https://scrandle.com/media/o/str/42fefc70ffa76563fa848246f9634a39.webp",
+          "dex": "https://scrandle.com/media/o/dex/42fefc70ffa76563fa848246f9634a39.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1002.998954977385
+      },
+      {
+        "id": "1954248599422050582",
+        "url": "https://x.com/TomAspden3/status/1954248599422050582",
+        "price": null,
+        "rating": 23.54,
+        "year": 2025,
+        "title": "Zsiros kenyer",
+        "subtitle": "",
+        "club": "MTK Budapest F.C.",
+        "club_legacy": "MTK Budapest",
+        "country": "HUN",
+        "images": [
+          "/static/Gx7ivBfXMAA4ObP.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3cf7e7e42479611f17d33c2ad4ff48b0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3cf7e7e42479611f17d33c2ad4ff48b0.webp",
+          "str": "https://scrandle.com/media/o/str/3cf7e7e42479611f17d33c2ad4ff48b0.webp",
+          "dex": "https://scrandle.com/media/o/dex/3cf7e7e42479611f17d33c2ad4ff48b0.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 757.7439493649983
+      }
+    ],
+    [
+      {
+        "id": "1964797943984365803",
+        "url": "https://x.com/FootyScran/status/1964797943984365803",
+        "price": 0.85,
+        "rating": 29.2,
+        "year": 2025,
+        "title": "Bread with onion and paprika",
+        "subtitle": "",
+        "club": "MTK Budapest F.C.",
+        "club_legacy": "MTK Budapest",
+        "country": "HUN",
+        "images": [
+          "/static/G0RdUG-XsAA1Lfc.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5f1a25a4534b7b1d6f495002a4b1938e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5f1a25a4534b7b1d6f495002a4b1938e.webp",
+          "str": "https://scrandle.com/media/o/str/5f1a25a4534b7b1d6f495002a4b1938e.webp",
+          "dex": "https://scrandle.com/media/o/dex/5f1a25a4534b7b1d6f495002a4b1938e.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 718.9955938434714
+      },
+      {
+        "id": "1714720439669313936",
+        "url": "https://twitter.com/FootyScran/status/1714720439669313936",
+        "price": 0.85,
+        "rating": 39.6,
+        "year": 2023,
+        "title": "Zs\u00edros keny\u00e9r",
+        "subtitle": "Bread with lard, paprika and onions",
+        "club": "PTE-PEAC",
+        "club_legacy": "PTE-PEAC",
+        "country": "HUN",
+        "images": [
+          "/static/F8vpBLkXcAEyreO.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a7b47c45928e535c34dec036c253c154.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a7b47c45928e535c34dec036c253c154.webp",
+          "str": "https://scrandle.com/media/o/str/a7b47c45928e535c34dec036c253c154.webp",
+          "dex": "https://scrandle.com/media/o/dex/a7b47c45928e535c34dec036c253c154.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 736.8282495610727
+      }
+    ],
+    [
+      {
+        "id": "1591060288924954625",
+        "url": "https://twitter.com/FootyScran/status/1591060288924954625",
+        "price": 2.2,
+        "rating": 41.7,
+        "year": 2022,
+        "title": "Zsiros Kenyer",
+        "subtitle": "Onion bread with a pint",
+        "club": "\u00dajpest FC",
+        "club_legacy": "Ujpest FC",
+        "country": "HUN",
+        "images": [
+          "/static/FhSU3gZWAAAB5bq.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/07b58744cb9ce0e1012e9d69f9bc8d0c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/07b58744cb9ce0e1012e9d69f9bc8d0c.webp",
+          "str": "https://scrandle.com/media/o/str/07b58744cb9ce0e1012e9d69f9bc8d0c.webp",
+          "dex": "https://scrandle.com/media/o/dex/07b58744cb9ce0e1012e9d69f9bc8d0c.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 817.6938531327262
+      },
+      {
+        "id": "1502728459323387906",
+        "url": "https://twitter.com/FootyScran/status/1502728459323387906",
+        "price": 1.0,
+        "rating": 22.3,
+        "year": 2022,
+        "title": "Sziros Kenyer",
+        "subtitle": "Bread, lard, paprika and raw onion",
+        "club": "MTK Budapest F.C.",
+        "club_legacy": "MTK Budapest",
+        "country": "HUN",
+        "images": [
+          "/static/FNrDkHIXwAQnPCU.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/102a224acfb8dc1378f4fd0521e1e7d0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/102a224acfb8dc1378f4fd0521e1e7d0.webp",
+          "str": "https://scrandle.com/media/o/str/102a224acfb8dc1378f4fd0521e1e7d0.webp",
+          "dex": "https://scrandle.com/media/o/dex/102a224acfb8dc1378f4fd0521e1e7d0.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 731.6859491303975
+      }
+    ],
+    [
+      {
+        "id": "100078",
+        "url": "https://x.com/FootyScran/status/1499730194118103043",
+        "price": 1.2,
+        "rating": 46.47,
+        "year": 2022,
+        "title": "Pretzel",
+        "subtitle": "",
+        "club": "Szeged-Csan\u00e1d Grosics Akad\u00e9mia",
+        "club_legacy": "Szeged-Csan\u00e1d Grosics Akad\u00e9mia",
+        "country": "HUN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a8634ae455e62867860c3bcdd76073cd.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a8634ae455e62867860c3bcdd76073cd.webp",
+          "str": "https://scrandle.com/media/o/str/a8634ae455e62867860c3bcdd76073cd.webp",
+          "dex": "https://scrandle.com/media/o/dex/a8634ae455e62867860c3bcdd76073cd.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 938.9727977099695
+      },
+      {
+        "id": "100076",
+        "url": "https://x.com/Morgan0352/status/1756657671816806422",
+        "price": 1.0,
+        "rating": 16.42,
+        "year": 2025,
+        "title": "Zsiros kenyer",
+        "subtitle": "",
+        "club": "MTK Budapest F.C.",
+        "club_legacy": "MTK Budapest",
+        "country": "HUN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0d0dc3fbbbfbd2bb8983cbbe364e2437.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0d0dc3fbbbfbd2bb8983cbbe364e2437.webp",
+          "str": "https://scrandle.com/media/o/str/0d0dc3fbbbfbd2bb8983cbbe364e2437.webp",
+          "dex": "https://scrandle.com/media/o/dex/0d0dc3fbbbfbd2bb8983cbbe364e2437.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 687.028445719877
+      }
+    ],
+    [
+      {
+        "id": "1726242359526957540",
+        "url": "https://twitter.com/FootyScran/status/1726242359526957540",
+        "price": 0.85,
+        "rating": 22.1,
+        "year": 2023,
+        "title": "Zs\u00edros keny\u00e9r",
+        "subtitle": "",
+        "club": "Ferencv\u00e1rosi TC",
+        "club_legacy": "Ferencv\u00e1rosi TC",
+        "country": "HUN",
+        "images": [
+          "/static/F_TYRmyWcAA_r_D.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/11ff26c9118fb4b6c7f23d624da99aa4.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/11ff26c9118fb4b6c7f23d624da99aa4.webp",
+          "str": "https://scrandle.com/media/o/str/11ff26c9118fb4b6c7f23d624da99aa4.webp",
+          "dex": "https://scrandle.com/media/o/dex/11ff26c9118fb4b6c7f23d624da99aa4.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 626.3316149429319
+      },
+      {
+        "id": "1620498024224149504",
+        "url": "https://twitter.com/FootyScran/status/1620498024224149504",
+        "price": 1.4,
+        "rating": 40.6,
+        "year": 2023,
+        "title": "Horseradish and red onion on bread",
+        "subtitle": "",
+        "club": "SK Slavia Prague",
+        "club_legacy": "Slavia Prague",
+        "country": "CZE",
+        "images": [
+          "/static/Fn0qXKnXoA8w9A4.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cf54b294f1dba7c5803b7be964a38fb9.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cf54b294f1dba7c5803b7be964a38fb9.webp",
+          "str": "https://scrandle.com/media/o/str/cf54b294f1dba7c5803b7be964a38fb9.webp",
+          "dex": "https://scrandle.com/media/o/dex/cf54b294f1dba7c5803b7be964a38fb9.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 792.6763809980607
+      }
+    ],
+    [
+      {
+        "id": "100075",
+        "url": "",
+        "price": 1.0,
+        "rating": 20.85,
+        "year": 2022,
+        "title": "Zsiros kenyer",
+        "subtitle": "Bread, lard, paprika and raw onion",
+        "club": "MTK Budapest F.C.",
+        "club_legacy": "MTK Budapest",
+        "country": "HUN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ba39719cf4752a23e9a98c684c307201.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ba39719cf4752a23e9a98c684c307201.webp",
+          "str": "https://scrandle.com/media/o/str/ba39719cf4752a23e9a98c684c307201.webp",
+          "dex": "https://scrandle.com/media/o/dex/ba39719cf4752a23e9a98c684c307201.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 721.2205851545622
+      },
+      {
+        "id": "1489703437906456578",
+        "url": "https://x.com/FootyScran/status/1489703437906456578",
+        "price": 0.0,
+        "rating": 26.02,
+        "year": 2022,
+        "title": "Nothing",
+        "subtitle": "Free for fans",
+        "club": "Manchester United F.C.",
+        "club_legacy": "Manchester United",
+        "country": "ENG",
+        "images": [
+          "/static/FKx9YKeWYAY9Ho5.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/25d8439a5fa83125a20fa25cd29262ef.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/25d8439a5fa83125a20fa25cd29262ef.webp",
+          "str": "https://scrandle.com/media/o/str/25d8439a5fa83125a20fa25cd29262ef.webp",
+          "dex": "https://scrandle.com/media/o/dex/25d8439a5fa83125a20fa25cd29262ef.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 732.0955956615122
+      }
+    ],
+    [
+      {
+        "id": "100077",
+        "url": "https://x.com/pnghasser187/status/1685046021598912512",
+        "price": 2.5,
+        "rating": 20.9,
+        "year": 2023,
+        "title": "Zsiros kenyer",
+        "subtitle": "Toast, paprika powder, garlic, onions, lard, with a beer",
+        "club": "MTK Budapest F.C.",
+        "club_legacy": "MTK Budapest",
+        "country": "HUN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/23795f9681625feea11ac193a080f654.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/23795f9681625feea11ac193a080f654.webp",
+          "str": "https://scrandle.com/media/o/str/23795f9681625feea11ac193a080f654.webp",
+          "dex": "https://scrandle.com/media/o/dex/23795f9681625feea11ac193a080f654.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 842.0472978744298
+      },
+      {
+        "id": "1916509801774748108",
+        "url": "https://x.com/SportScran/status/1916509801774748108",
+        "price": 18.0,
+        "rating": 17.17,
+        "year": 2025,
+        "title": "5 Zs\u00edros keny\u00e9r",
+        "subtitle": "With 5 pints",
+        "club": "MTK Budapest F.C.",
+        "club_legacy": "MTK Budapest",
+        "country": "HUN",
+        "images": [
+          "/static/GpjPgW6XYAAz-d4.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6838510ce7a5f3c35de04fb999449796.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6838510ce7a5f3c35de04fb999449796.webp",
+          "str": "https://scrandle.com/media/o/str/6838510ce7a5f3c35de04fb999449796.webp",
+          "dex": "https://scrandle.com/media/o/dex/6838510ce7a5f3c35de04fb999449796.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 765.1158375075604
+      }
+    ],
+    [
+      {
+        "id": "1901349844070871321",
+        "url": "https://x.com/FootyScran/status/1901349844070871321",
+        "price": 0.8,
+        "rating": 26.13,
+        "year": 2025,
+        "title": "Zsiros kenyer",
+        "subtitle": "",
+        "club": "MTK Budapest F.C.",
+        "club_legacy": "MTK Budapest",
+        "country": "HUN",
+        "images": [
+          "/static/GmLZXgbb0AE938b.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d281c8daa2abecd10a74307a6c9dd63a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d281c8daa2abecd10a74307a6c9dd63a.webp",
+          "str": "https://scrandle.com/media/o/str/d281c8daa2abecd10a74307a6c9dd63a.webp",
+          "dex": "https://scrandle.com/media/o/dex/d281c8daa2abecd10a74307a6c9dd63a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 738.3155543682102
+      },
+      {
+        "id": "100091",
+        "url": "",
+        "price": 0.5,
+        "rating": 29.42,
+        "year": 2025,
+        "title": "Zs\u00edros keny\u00e9r",
+        "subtitle": "Made by Scrandle developer",
+        "club": "(Scrandle developer)",
+        "club_legacy": "Ma hoose",
+        "country": "SCO",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/234c46d1f22dc98172806f5e402d2bea.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/234c46d1f22dc98172806f5e402d2bea.webp",
+          "str": "https://scrandle.com/media/o/str/234c46d1f22dc98172806f5e402d2bea.webp",
+          "dex": "https://scrandle.com/media/o/dex/234c46d1f22dc98172806f5e402d2bea.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 775.3195118661787
+      }
+    ],
+    [
+      {
+        "id": "1921498650238206408",
+        "url": "https://x.com/FootyScran/status/1921498650238206408",
+        "price": 0.85,
+        "rating": 13.94,
+        "year": 2025,
+        "title": "Bread with onion",
+        "subtitle": "",
+        "club": "MTK Budapest F.C.",
+        "club_legacy": "MTK Budapest",
+        "country": "HUN",
+        "images": [
+          "/static/Gqm_CUAWwAATWmU.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/95f2beaebd6c7b9013f1e4df4ea56595.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/95f2beaebd6c7b9013f1e4df4ea56595.webp",
+          "str": "https://scrandle.com/media/o/str/95f2beaebd6c7b9013f1e4df4ea56595.webp",
+          "dex": "https://scrandle.com/media/o/dex/95f2beaebd6c7b9013f1e4df4ea56595.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 719.9165308977937
+      },
+      {
+        "id": "1902077132630896983",
+        "url": "https://x.com/SportScran/status/1902077132630896983",
+        "price": 0.75,
+        "rating": 26.8,
+        "year": 2025,
+        "title": "Bread with lard and onions",
+        "subtitle": "",
+        "club": "Ferencv\u00e1rosi TC",
+        "club_legacy": "Ferencv\u00e1rosi TC",
+        "country": "HUN",
+        "images": [
+          "/static/GmWJEUVaAAAmXgy.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4c20ee99b8ebc324511180357895cf6d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4c20ee99b8ebc324511180357895cf6d.webp",
+          "str": "https://scrandle.com/media/o/str/4c20ee99b8ebc324511180357895cf6d.webp",
+          "dex": "https://scrandle.com/media/o/dex/4c20ee99b8ebc324511180357895cf6d.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 727.4496350429165
+      }
+    ]
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "date_str": "2026-07-03",
+  "data": [
+    [
+      {
+        "id": "100624",
+        "url": "",
+        "price": null,
+        "rating": 94.38,
+        "year": 2024,
+        "title": "Deep fried peanut butter and nutella sandwich",
+        "subtitle": "Texas toast, peanut butter, hazelnut spread, bananas, strawberries, funnel cake batter",
+        "club": "Los Angeles Dodgers",
+        "club_legacy": "LA Dodgers",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3ceaa520ae50bbb6128e22c8bfd5a102.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3ceaa520ae50bbb6128e22c8bfd5a102.webp",
+          "str": "https://scrandle.com/media/o/str/3ceaa520ae50bbb6128e22c8bfd5a102.webp",
+          "dex": "https://scrandle.com/media/o/dex/3ceaa520ae50bbb6128e22c8bfd5a102.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1151.702688836059
+      },
+      {
+        "id": "100632",
+        "url": "",
+        "price": null,
+        "rating": 5.62,
+        "year": 2017,
+        "title": "\"The Pump Fake\"",
+        "subtitle": "Deep fried frozen convenience sandwich, Captain Crunch, bacon, bananas, caramel",
+        "club": "Arizona Cardinals",
+        "club_legacy": "Arizona Cardinals",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5cded6e381cb1e9abd698a304ed9ab92.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5cded6e381cb1e9abd698a304ed9ab92.webp",
+          "str": "https://scrandle.com/media/o/str/5cded6e381cb1e9abd698a304ed9ab92.webp",
+          "dex": "https://scrandle.com/media/o/dex/5cded6e381cb1e9abd698a304ed9ab92.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 916.9724295570621
+      }
+    ],
+    [
+      {
+        "id": "100637",
+        "url": "",
+        "price": null,
+        "rating": 20.56,
+        "year": 2026,
+        "title": "The 9-9-9 challenge",
+        "subtitle": "Nine tiny hot dogs, served with nine tiny beers",
+        "club": "San Francisco Giants",
+        "club_legacy": "San Francisco Giants",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b463ed3f9eac43f6c284a2136a6af979.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b463ed3f9eac43f6c284a2136a6af979.webp",
+          "str": "https://scrandle.com/media/o/str/b463ed3f9eac43f6c284a2136a6af979.webp",
+          "dex": "https://scrandle.com/media/o/dex/b463ed3f9eac43f6c284a2136a6af979.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 986.8379349142582
+      },
+      {
+        "id": "100640",
+        "url": "",
+        "price": null,
+        "rating": 79.44,
+        "year": 2026,
+        "title": "128 ounces of nachos",
+        "subtitle": "",
+        "club": "Arizona Diamondbacks",
+        "club_legacy": "Arizona Diamondbacks",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5769fb3de48758040b5215082cf64fae.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5769fb3de48758040b5215082cf64fae.webp",
+          "str": "https://scrandle.com/media/o/str/5769fb3de48758040b5215082cf64fae.webp",
+          "dex": "https://scrandle.com/media/o/dex/5769fb3de48758040b5215082cf64fae.webp"
+        },
+        "rating_source": "live",
+        "image_position": "top",
+        "elo": 1141.6612261934074
+      }
+    ],
+    [
+      {
+        "id": "100636",
+        "url": "",
+        "price": null,
+        "rating": 71.97,
+        "year": 2024,
+        "title": "Renegade Dog",
+        "subtitle": "Hot dog topped with short rib, sweet pickles and potato pierogis",
+        "club": "Pittsburgh Pirates",
+        "club_legacy": "Pittsburgh Pirates",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7187e9835d00e91c2fb350631ea26ce0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7187e9835d00e91c2fb350631ea26ce0.webp",
+          "str": "https://scrandle.com/media/o/str/7187e9835d00e91c2fb350631ea26ce0.webp",
+          "dex": "https://scrandle.com/media/o/dex/7187e9835d00e91c2fb350631ea26ce0.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 948.2126414270571
+      },
+      {
+        "id": "100639",
+        "url": "",
+        "price": null,
+        "rating": 28.03,
+        "year": 2025,
+        "title": "The Dilly Dog",
+        "subtitle": "Jumbo beef hot dog in a hollowed pickle, battered and deep-fried",
+        "club": "Texas Rangers",
+        "club_legacy": "Texas Rangers",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a70a1b676c0db2ee6e386676ac7f4143.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a70a1b676c0db2ee6e386676ac7f4143.webp",
+          "str": "https://scrandle.com/media/o/str/a70a1b676c0db2ee6e386676ac7f4143.webp",
+          "dex": "https://scrandle.com/media/o/dex/a70a1b676c0db2ee6e386676ac7f4143.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 857.312193074567
+      }
+    ],
+    [
+      {
+        "id": "100641",
+        "url": "",
+        "price": null,
+        "rating": 20.74,
+        "year": 2024,
+        "title": "Pizza burger",
+        "subtitle": "",
+        "club": "Dallas Cowboys",
+        "club_legacy": "Dallas Cowboys",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/dc63f3e951cfe34dfc8a7b2553d058e1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/dc63f3e951cfe34dfc8a7b2553d058e1.webp",
+          "str": "https://scrandle.com/media/o/str/dc63f3e951cfe34dfc8a7b2553d058e1.webp",
+          "dex": "https://scrandle.com/media/o/dex/dc63f3e951cfe34dfc8a7b2553d058e1.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1006.7347741881287
+      },
+      {
+        "id": "100625",
+        "url": "",
+        "price": null,
+        "rating": 79.26,
+        "year": 2024,
+        "title": "\"Taste of the K\" Taco",
+        "subtitle": "Hot dog, cheeseburger quesadilla, BBQ brisket, fries, lettuce, onions, sriracha cracker jacks, 816 sauce",
+        "club": "Kansas City Royals",
+        "club_legacy": "Kansas City Royals",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/acb2ded356a9627ad16ce6e1a4308829.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/acb2ded356a9627ad16ce6e1a4308829.webp",
+          "str": "https://scrandle.com/media/o/str/acb2ded356a9627ad16ce6e1a4308829.webp",
+          "dex": "https://scrandle.com/media/o/dex/acb2ded356a9627ad16ce6e1a4308829.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 1115.040491557815
+      }
+    ],
+    [
+      {
+        "id": "100627",
+        "url": "",
+        "price": null,
+        "rating": 74.16,
+        "year": 2024,
+        "title": "Cinnamon bun egg roll",
+        "subtitle": "Scale may not be accurate",
+        "club": "New York Mets",
+        "club_legacy": "New York Mets",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/49e08fb2d625a6da535d044f59891a37.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/49e08fb2d625a6da535d044f59891a37.webp",
+          "str": "https://scrandle.com/media/o/str/49e08fb2d625a6da535d044f59891a37.webp",
+          "dex": "https://scrandle.com/media/o/dex/49e08fb2d625a6da535d044f59891a37.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1015.5573938588464
+      },
+      {
+        "id": "100628",
+        "url": "",
+        "price": null,
+        "rating": 25.84,
+        "year": 2024,
+        "title": "Rainbow cookie egg roll",
+        "subtitle": "Rainbow cookie, raspberry jam, chocolate syrup",
+        "club": "New York Mets",
+        "club_legacy": "New York Mets",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/24116b4d6db389db235ca1133c09698a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/24116b4d6db389db235ca1133c09698a.webp",
+          "str": "https://scrandle.com/media/o/str/24116b4d6db389db235ca1133c09698a.webp",
+          "dex": "https://scrandle.com/media/o/dex/24116b4d6db389db235ca1133c09698a.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 917.2144893191463
+      }
+    ],
+    [
+      {
+        "id": "100629",
+        "url": "",
+        "price": null,
+        "rating": 26.35,
+        "year": 2026,
+        "title": "Crawlache",
+        "subtitle": "Puff pastry wrapped pepper jack sausage on a stick, honey mustard",
+        "club": "Houston Astros",
+        "club_legacy": "Houston Astros",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0dc76ec4db352155dceb9a3ad959c4d0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0dc76ec4db352155dceb9a3ad959c4d0.webp",
+          "str": "https://scrandle.com/media/o/str/0dc76ec4db352155dceb9a3ad959c4d0.webp",
+          "dex": "https://scrandle.com/media/o/dex/0dc76ec4db352155dceb9a3ad959c4d0.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 977.4904614295185
+      },
+      {
+        "id": "100634",
+        "url": "",
+        "price": null,
+        "rating": 73.65,
+        "year": 2025,
+        "title": "\"Lil' Dumpers\"",
+        "subtitle": "Steamed pork soup dumplings",
+        "club": "Seattle Mariners",
+        "club_legacy": "Seattle Mariners",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6c46d780e1b04196ab5c1cd0826b0c04.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6c46d780e1b04196ab5c1cd0826b0c04.webp",
+          "str": "https://scrandle.com/media/o/str/6c46d780e1b04196ab5c1cd0826b0c04.webp",
+          "dex": "https://scrandle.com/media/o/dex/6c46d780e1b04196ab5c1cd0826b0c04.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1079.3690269443123
+      }
+    ],
+    [
+      {
+        "id": "100638",
+        "url": "",
+        "price": null,
+        "rating": 34.48,
+        "year": 2015,
+        "title": "Smores-covered bacon",
+        "subtitle": "",
+        "club": "New York Mets",
+        "club_legacy": "New York Mets",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4a906d52abdba8f5f0f866c83a98160b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4a906d52abdba8f5f0f866c83a98160b.webp",
+          "str": "https://scrandle.com/media/o/str/4a906d52abdba8f5f0f866c83a98160b.webp",
+          "dex": "https://scrandle.com/media/o/dex/4a906d52abdba8f5f0f866c83a98160b.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 924.5676990109065
+      },
+      {
+        "id": "100626",
+        "url": "",
+        "price": null,
+        "rating": 65.52,
+        "year": 2024,
+        "title": "Polar Pasta",
+        "subtitle": "Vanilla ice cream, donut holes, strawberry syrup, mint",
+        "club": "Colorado Rockies",
+        "club_legacy": "Colorado Rockies",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a8051dbd846d9277745a80b56a58be4f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a8051dbd846d9277745a80b56a58be4f.webp",
+          "str": "https://scrandle.com/media/o/str/a8051dbd846d9277745a80b56a58be4f.webp",
+          "dex": "https://scrandle.com/media/o/dex/a8051dbd846d9277745a80b56a58be4f.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 965.8682560950687
+      }
+    ],
+    [
+      {
+        "id": "100633",
+        "url": "",
+        "price": null,
+        "rating": 22.04,
+        "year": 2026,
+        "title": "Beef tallow popcorn",
+        "subtitle": "Popped corn tossed in beef tallow and steak seasoning",
+        "club": "Cleveland Guardians",
+        "club_legacy": "Cleveland Guardians",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2bdd72189001625760ce78cf9bb9fc4b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2bdd72189001625760ce78cf9bb9fc4b.webp",
+          "str": "https://scrandle.com/media/o/str/2bdd72189001625760ce78cf9bb9fc4b.webp",
+          "dex": "https://scrandle.com/media/o/dex/2bdd72189001625760ce78cf9bb9fc4b.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 945.6563026227558
+      },
+      {
+        "id": "100630",
+        "url": "",
+        "price": null,
+        "rating": 77.96,
+        "year": 2026,
+        "title": "Brisket donuts",
+        "subtitle": "Brisket, BBQ sauce, mac and cheese",
+        "club": "Houston Astros",
+        "club_legacy": "Houston Astros",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/209eadadcc7769cd4af043b9d61ac634.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/209eadadcc7769cd4af043b9d61ac634.webp",
+          "str": "https://scrandle.com/media/o/str/209eadadcc7769cd4af043b9d61ac634.webp",
+          "dex": "https://scrandle.com/media/o/dex/209eadadcc7769cd4af043b9d61ac634.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 1101.4827427282955
+      }
+    ],
+    [
+      {
+        "id": "100635",
+        "url": "",
+        "price": null,
+        "rating": 38.09,
+        "year": 2026,
+        "title": "Boozy ice cream",
+        "subtitle": "Flavour irrelevant",
+        "club": "Colorado Rockies",
+        "club_legacy": "Colorado Rockies",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/778b82f115a081923acbfd9374079686.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/778b82f115a081923acbfd9374079686.webp",
+          "str": "https://scrandle.com/media/o/str/778b82f115a081923acbfd9374079686.webp",
+          "dex": "https://scrandle.com/media/o/dex/778b82f115a081923acbfd9374079686.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 998.6002550230013
+      },
+      {
+        "id": "100631",
+        "url": "",
+        "price": null,
+        "rating": 61.91,
+        "year": 2025,
+        "title": "Tiramisu in a tiny helmet",
+        "subtitle": "",
+        "club": "New York Yankees",
+        "club_legacy": "New York Yankees",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0ac4f8a6ad4ed7dd9280e7671ca38a53.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0ac4f8a6ad4ed7dd9280e7671ca38a53.webp",
+          "str": "https://scrandle.com/media/o/str/0ac4f8a6ad4ed7dd9280e7671ca38a53.webp",
+          "dex": "https://scrandle.com/media/o/dex/0ac4f8a6ad4ed7dd9280e7671ca38a53.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1010.6039755189738
+      }
+    ],
+    [
+      {
+        "id": "100642",
+        "url": "",
+        "price": null,
+        "rating": 14.49,
+        "year": 2018,
+        "title": "Cheeto-lote",
+        "subtitle": "Corn from the cob, coated in flamin' hot cheeto crumb and spicy mayo",
+        "club": "Los Angeles Dodgers",
+        "club_legacy": "Los Angeles Dodgers",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/89d5955e822fb1785b1d96fda7755c8e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/89d5955e822fb1785b1d96fda7755c8e.webp",
+          "str": "https://scrandle.com/media/o/str/89d5955e822fb1785b1d96fda7755c8e.webp",
+          "dex": "https://scrandle.com/media/o/dex/89d5955e822fb1785b1d96fda7755c8e.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 927.4609932656664
+      },
+      {
+        "id": "100643",
+        "url": "",
+        "price": null,
+        "rating": 85.51,
+        "year": 2026,
+        "title": "The 9th Inning Rally Sombrero",
+        "subtitle": "Edible tortilla chip apparel containing dips and toppings",
+        "club": "Texas Rangers",
+        "club_legacy": "Texas Rangers",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/37c6d76f7fc35c515a246a856907f4dc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/37c6d76f7fc35c515a246a856907f4dc.webp",
+          "str": "https://scrandle.com/media/o/str/37c6d76f7fc35c515a246a856907f4dc.webp",
+          "dex": "https://scrandle.com/media/o/dex/37c6d76f7fc35c515a246a856907f4dc.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1140.7214630164497
+      }
+    ]
+  ],
+  "post_game_message": "Happy 3rd of July!"
+}

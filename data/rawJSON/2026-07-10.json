@@ -1,0 +1,545 @@
+{
+  "date_str": "2026-07-10",
+  "data": [
+    [
+      {
+        "id": "100648",
+        "url": "",
+        "price": 4.45,
+        "rating": 48.27,
+        "year": 2026,
+        "title": "A bottle of water",
+        "subtitle": "",
+        "club": "World Cup 2026, Seattle Stadium",
+        "club_legacy": "World Cup 2026, Seattle Stadium",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5a7653670ba039ea5d5a7acd1bb796f8.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5a7653670ba039ea5d5a7acd1bb796f8.webp",
+          "str": "https://scrandle.com/media/o/str/5a7653670ba039ea5d5a7acd1bb796f8.webp",
+          "dex": "https://scrandle.com/media/o/dex/5a7653670ba039ea5d5a7acd1bb796f8.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 720.0126394528467
+      },
+      {
+        "id": "100649",
+        "url": "",
+        "price": 14.2,
+        "rating": 51.73,
+        "year": 2026,
+        "title": "A can of stella",
+        "subtitle": "",
+        "club": "World Cup 2026, Seattle Stadium",
+        "club_legacy": "World Cup 2026, Seattle Stadium",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e7d1b4978750c5ff0c07da41e2f83d3e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e7d1b4978750c5ff0c07da41e2f83d3e.webp",
+          "str": "https://scrandle.com/media/o/str/e7d1b4978750c5ff0c07da41e2f83d3e.webp",
+          "dex": "https://scrandle.com/media/o/dex/e7d1b4978750c5ff0c07da41e2f83d3e.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 786.1458714322877
+      }
+    ],
+    [
+      {
+        "id": "100662",
+        "url": "",
+        "price": 10.25,
+        "rating": 22.09,
+        "year": 2026,
+        "title": "Poutine",
+        "subtitle": "",
+        "club": "World Cup 2026, COL v SUI",
+        "club_legacy": "World Cup 2026, COL v SUI",
+        "country": "CAN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/42fb4b3d51b957e0a58d566a547e6681.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/42fb4b3d51b957e0a58d566a547e6681.webp",
+          "str": "https://scrandle.com/media/o/str/42fb4b3d51b957e0a58d566a547e6681.webp",
+          "dex": "https://scrandle.com/media/o/dex/42fb4b3d51b957e0a58d566a547e6681.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 981.1604698723687
+      },
+      {
+        "id": "100663",
+        "url": "",
+        "price": 9.85,
+        "rating": 77.91,
+        "year": 2026,
+        "title": "Lamb korma",
+        "subtitle": "With naan",
+        "club": "World Cup 2026, COL v SUI",
+        "club_legacy": "World Cup 2026, COL v SUI",
+        "country": "CAN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cd17fe30113d2dee79aa47b34c74637b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cd17fe30113d2dee79aa47b34c74637b.webp",
+          "str": "https://scrandle.com/media/o/str/cd17fe30113d2dee79aa47b34c74637b.webp",
+          "dex": "https://scrandle.com/media/o/dex/cd17fe30113d2dee79aa47b34c74637b.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom right",
+        "elo": 1121.7777506680804
+      }
+    ],
+    [
+      {
+        "id": "100644",
+        "url": "",
+        "price": 20.2,
+        "rating": 45.84,
+        "year": 2026,
+        "title": "Hotdog",
+        "subtitle": "With a beer",
+        "club": "World Cup 2026, CAN v MAR",
+        "club_legacy": "World Cup 2026, CAN v MAR",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/65fc103698406cdf62daffb6a3aa4ae6.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/65fc103698406cdf62daffb6a3aa4ae6.webp",
+          "str": "https://scrandle.com/media/o/str/65fc103698406cdf62daffb6a3aa4ae6.webp",
+          "dex": "https://scrandle.com/media/o/dex/65fc103698406cdf62daffb6a3aa4ae6.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 901.4654194024871
+      },
+      {
+        "id": "100661",
+        "url": "",
+        "price": 13.45,
+        "rating": 54.16,
+        "year": 2026,
+        "title": "Nigiri, 4pcs",
+        "subtitle": "",
+        "club": "World Cup 2026, Dallas Stadium",
+        "club_legacy": "World Cup 2026, Dallas Stadium",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9a3c9ecf1ec1ab1a87817e9ff6b066b9.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9a3c9ecf1ec1ab1a87817e9ff6b066b9.webp",
+          "str": "https://scrandle.com/media/o/str/9a3c9ecf1ec1ab1a87817e9ff6b066b9.webp",
+          "dex": "https://scrandle.com/media/o/dex/9a3c9ecf1ec1ab1a87817e9ff6b066b9.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 917.0816167006122
+      }
+    ],
+    [
+      {
+        "id": "100647",
+        "url": "",
+        "price": 14.95,
+        "rating": 58.39,
+        "year": 2026,
+        "title": "Asada tacos",
+        "subtitle": "Price for three",
+        "club": "World Cup 2026",
+        "club_legacy": "World Cup 2026",
+        "country": "MEX",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2c201ff30a0c0cd479783a16f06920bc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2c201ff30a0c0cd479783a16f06920bc.webp",
+          "str": "https://scrandle.com/media/o/str/2c201ff30a0c0cd479783a16f06920bc.webp",
+          "dex": "https://scrandle.com/media/o/dex/2c201ff30a0c0cd479783a16f06920bc.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1094.6750678043427
+      },
+      {
+        "id": "100651",
+        "url": "",
+        "price": 11.25,
+        "rating": 41.61,
+        "year": 2026,
+        "title": "Chicharr\u00f3n",
+        "subtitle": "Fried pork belly",
+        "club": "World Cup 2026, SWE v TUN",
+        "club_legacy": "World Cup 2026, SWE v TUN",
+        "country": "MEX",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6c14a4296abd49c95f3d2ad933405a08.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6c14a4296abd49c95f3d2ad933405a08.webp",
+          "str": "https://scrandle.com/media/o/str/6c14a4296abd49c95f3d2ad933405a08.webp",
+          "dex": "https://scrandle.com/media/o/dex/6c14a4296abd49c95f3d2ad933405a08.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1032.7043238958531
+      }
+    ],
+    [
+      {
+        "id": "100655",
+        "url": "",
+        "price": 20.95,
+        "rating": 57.17,
+        "year": 2026,
+        "title": "Brisket sandwich",
+        "subtitle": "With crisps and a coke",
+        "club": "World Cup 2026, Toronto",
+        "club_legacy": "World Cup 2026, Toronto",
+        "country": "CAN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d0325d83ce72b2ef8474de9a79b674c3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d0325d83ce72b2ef8474de9a79b674c3.webp",
+          "str": "https://scrandle.com/media/o/str/d0325d83ce72b2ef8474de9a79b674c3.webp",
+          "dex": "https://scrandle.com/media/o/dex/d0325d83ce72b2ef8474de9a79b674c3.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 972.6209208476052
+      },
+      {
+        "id": "100656",
+        "url": "",
+        "price": 21.2,
+        "rating": 42.83,
+        "year": 2026,
+        "title": "Philly cheesesteak",
+        "subtitle": "",
+        "club": "World Cup 2026, ENG v CRO",
+        "club_legacy": "World Cup 2026, ENG v CRO",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/44c3ce7fff4327cdb0ac90c7ebfabd05.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/44c3ce7fff4327cdb0ac90c7ebfabd05.webp",
+          "str": "https://scrandle.com/media/o/str/44c3ce7fff4327cdb0ac90c7ebfabd05.webp",
+          "dex": "https://scrandle.com/media/o/dex/44c3ce7fff4327cdb0ac90c7ebfabd05.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 909.6102879134684
+      }
+    ],
+    [
+      {
+        "id": "100645",
+        "url": "",
+        "price": 25.0,
+        "rating": 13.91,
+        "year": 2026,
+        "title": "Bag of popcorn",
+        "subtitle": "With two beers",
+        "club": "World Cup 2026, ARG v ISL",
+        "club_legacy": "World Cup 2026, ARG v ISL",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3bb98a3efb6e735214899efaa36bd725.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3bb98a3efb6e735214899efaa36bd725.webp",
+          "str": "https://scrandle.com/media/o/str/3bb98a3efb6e735214899efaa36bd725.webp",
+          "dex": "https://scrandle.com/media/o/dex/3bb98a3efb6e735214899efaa36bd725.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 862.6505259279751
+      },
+      {
+        "id": "100658",
+        "url": "",
+        "price": 33.45,
+        "rating": 86.09,
+        "year": 2026,
+        "title": "Hot dogs",
+        "subtitle": "With one beer",
+        "club": "World Cup 2026, ECU v GER",
+        "club_legacy": "World Cup 2026, ECU v GER",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/248e80c8185b61ae69a131ab727edea4.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/248e80c8185b61ae69a131ab727edea4.webp",
+          "str": "https://scrandle.com/media/o/str/248e80c8185b61ae69a131ab727edea4.webp",
+          "dex": "https://scrandle.com/media/o/dex/248e80c8185b61ae69a131ab727edea4.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom right",
+        "elo": 1030.8136526735923
+      }
+    ],
+    [
+      {
+        "id": "100659",
+        "url": "",
+        "price": 17.4,
+        "rating": 10.4,
+        "year": 2026,
+        "title": "Meat pie",
+        "subtitle": "With a coke",
+        "club": "World Cup 2026, CIV v CUW",
+        "club_legacy": "World Cup 2026, CIV v CUW",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bbb7a64c1bffa40ca18da671ed1a937d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bbb7a64c1bffa40ca18da671ed1a937d.webp",
+          "str": "https://scrandle.com/media/o/str/bbb7a64c1bffa40ca18da671ed1a937d.webp",
+          "dex": "https://scrandle.com/media/o/dex/bbb7a64c1bffa40ca18da671ed1a937d.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 834.7619580857389
+      },
+      {
+        "id": "100646",
+        "url": "",
+        "price": 10.35,
+        "rating": 89.6,
+        "year": 2026,
+        "title": "Chicken and waffles",
+        "subtitle": "",
+        "club": "World Cup 2026",
+        "club_legacy": "World Cup 2026",
+        "country": "MEX",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ffa8045a0416435df132b4969e0b5713.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ffa8045a0416435df132b4969e0b5713.webp",
+          "str": "https://scrandle.com/media/o/str/ffa8045a0416435df132b4969e0b5713.webp",
+          "dex": "https://scrandle.com/media/o/dex/ffa8045a0416435df132b4969e0b5713.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1047.543911747328
+      }
+    ],
+    [
+      {
+        "id": "100653",
+        "url": "",
+        "price": 16.5,
+        "rating": 79.48,
+        "year": 2026,
+        "title": "Chicken tenders",
+        "subtitle": "With fries and bang bang sauce",
+        "club": "World Cup 2026",
+        "club_legacy": "World Cup 2026",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/97305fa5acc9b78f391825f4ed27dd96.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/97305fa5acc9b78f391825f4ed27dd96.webp",
+          "str": "https://scrandle.com/media/o/str/97305fa5acc9b78f391825f4ed27dd96.webp",
+          "dex": "https://scrandle.com/media/o/dex/97305fa5acc9b78f391825f4ed27dd96.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1208.7213540703092
+      },
+      {
+        "id": "100654",
+        "url": "",
+        "price": 17.95,
+        "rating": 20.52,
+        "year": 2026,
+        "title": "Burger",
+        "subtitle": "With fries",
+        "club": "World Cup 2026, GER v CUW",
+        "club_legacy": "World Cup 2026, GER v CUW",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d04abb1d52d71326014a348fd25add2d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d04abb1d52d71326014a348fd25add2d.webp",
+          "str": "https://scrandle.com/media/o/str/d04abb1d52d71326014a348fd25add2d.webp",
+          "dex": "https://scrandle.com/media/o/dex/d04abb1d52d71326014a348fd25add2d.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 1080.1358429749855
+      }
+    ],
+    [
+      {
+        "id": "100650",
+        "url": "",
+        "price": 10.0,
+        "rating": 76.24,
+        "year": 2026,
+        "title": "Loaded pulled pork nachos",
+        "subtitle": "",
+        "club": "World Cup 2026, SCO v HAI",
+        "club_legacy": "World Cup 2026, SCO v HAI",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f0de3adb8df2f833ebad0bfa10f9b210.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f0de3adb8df2f833ebad0bfa10f9b210.webp",
+          "str": "https://scrandle.com/media/o/str/f0de3adb8df2f833ebad0bfa10f9b210.webp",
+          "dex": "https://scrandle.com/media/o/dex/f0de3adb8df2f833ebad0bfa10f9b210.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1106.3096420449695
+      },
+      {
+        "id": "100655",
+        "url": "",
+        "price": 20.95,
+        "rating": 23.76,
+        "year": 2026,
+        "title": "Brisket sandwich",
+        "subtitle": "With crisps and a coke",
+        "club": "World Cup 2026, Toronto",
+        "club_legacy": "World Cup 2026, Toronto",
+        "country": "CAN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d0325d83ce72b2ef8474de9a79b674c3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d0325d83ce72b2ef8474de9a79b674c3.webp",
+          "str": "https://scrandle.com/media/o/str/d0325d83ce72b2ef8474de9a79b674c3.webp",
+          "dex": "https://scrandle.com/media/o/dex/d0325d83ce72b2ef8474de9a79b674c3.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 972.6209208476052
+      }
+    ],
+    [
+      {
+        "id": "100657",
+        "url": "",
+        "price": 33.2,
+        "rating": 32.06,
+        "year": 2026,
+        "title": "Potato and cheese dumplings",
+        "subtitle": "With a beer",
+        "club": "World Cup 2026, FRA v IRQ",
+        "club_legacy": "World Cup 2026, FRA v IRQ",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c05447a21b5c14976e84af8face9e53c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c05447a21b5c14976e84af8face9e53c.webp",
+          "str": "https://scrandle.com/media/o/str/c05447a21b5c14976e84af8face9e53c.webp",
+          "dex": "https://scrandle.com/media/o/dex/c05447a21b5c14976e84af8face9e53c.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 785.1700910525126
+      },
+      {
+        "id": "100652",
+        "url": "",
+        "price": 10.1,
+        "rating": 67.94,
+        "year": 2026,
+        "title": "Pretzel",
+        "subtitle": "",
+        "club": "World Cup 2026, BEL v EGY",
+        "club_legacy": "World Cup 2026, BEL v EGY",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9ea89a8b3566e592eea2699d0980e913.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9ea89a8b3566e592eea2699d0980e913.webp",
+          "str": "https://scrandle.com/media/o/str/9ea89a8b3566e592eea2699d0980e913.webp",
+          "dex": "https://scrandle.com/media/o/dex/9ea89a8b3566e592eea2699d0980e913.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 859.3496577038237
+      }
+    ]
+  ]
+}

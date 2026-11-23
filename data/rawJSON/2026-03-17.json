@@ -1,0 +1,545 @@
+{
+  "date_str": "2026-03-17",
+  "data": [
+    [
+      {
+        "id": "1841891039558185208",
+        "url": "https://x.com/FootyScran/status/1841891039558185208",
+        "price": 7.5,
+        "rating": 6.74,
+        "year": 2024,
+        "title": "Two battered sausages",
+        "subtitle": "With chips and curry sauce",
+        "club": "Shamrock Rovers F.C.",
+        "club_legacy": "Shamrock Rovers",
+        "country": "IRL",
+        "images": [
+          "/static/GY-2IzPWIAAu-Lk.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ecca5fc4190ce28a2e692feaec9cbf24.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ecca5fc4190ce28a2e692feaec9cbf24.webp",
+          "str": "https://scrandle.com/media/o/str/ecca5fc4190ce28a2e692feaec9cbf24.webp",
+          "dex": "https://scrandle.com/media/o/dex/ecca5fc4190ce28a2e692feaec9cbf24.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 910.0387882517363
+      },
+      {
+        "id": "1578418407808315392",
+        "url": "https://twitter.com/FootyScran/status/1578418407808315392",
+        "price": 10.0,
+        "rating": 93.26,
+        "year": 2022,
+        "title": "Peri peri chicken wrap",
+        "subtitle": "With waffle fries and peri mayo",
+        "club": "Shelbourne FC",
+        "club_legacy": "Shelbourne FC",
+        "country": "IRL",
+        "images": [
+          "/static/FeerLEnXkAMNf4X.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8e2ec8eadf4d953659c002f453156580.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8e2ec8eadf4d953659c002f453156580.webp",
+          "str": "https://scrandle.com/media/o/str/8e2ec8eadf4d953659c002f453156580.webp",
+          "dex": "https://scrandle.com/media/o/dex/8e2ec8eadf4d953659c002f453156580.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1154.3866786276853
+      }
+    ],
+    [
+      {
+        "id": "1498732843312332807",
+        "url": "https://twitter.com/FootyScran/status/1498732843312332807",
+        "price": 4.0,
+        "rating": 7.89,
+        "year": 2022,
+        "title": "Battered sausages and chips",
+        "subtitle": "With curry sauce",
+        "club": "Shamrock Rovers F.C.",
+        "club_legacy": "Shamrock Rovers",
+        "country": "IRL",
+        "images": [
+          "/static/FMyRk19XoAUYdFJ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bcefb6ba691601489518f11d3c19ea82.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bcefb6ba691601489518f11d3c19ea82.webp",
+          "str": "https://scrandle.com/media/o/str/bcefb6ba691601489518f11d3c19ea82.webp",
+          "dex": "https://scrandle.com/media/o/dex/bcefb6ba691601489518f11d3c19ea82.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 966.3334977461919
+      },
+      {
+        "id": "1814364921225764980",
+        "url": "https://x.com/colm1798/status/1814364921225764980",
+        "price": 7.75,
+        "rating": 92.11,
+        "year": 2024,
+        "title": "Loaded fries",
+        "subtitle": "",
+        "club": "Cobh Ramblers FC",
+        "club_legacy": "Cobh Ramblers F.C.",
+        "country": "IRL",
+        "images": [
+          "/static/GS3rRe2XMAA4Rmq.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4eaec83fb332a4b9928641c37e1a590a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4eaec83fb332a4b9928641c37e1a590a.webp",
+          "str": "https://scrandle.com/media/o/str/4eaec83fb332a4b9928641c37e1a590a.webp",
+          "dex": "https://scrandle.com/media/o/dex/4eaec83fb332a4b9928641c37e1a590a.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1150.8913278262792
+      }
+    ],
+    [
+      {
+        "id": "1672586661635473410",
+        "url": "https://twitter.com/FootyScran/status/1672586661635473410",
+        "price": 10.0,
+        "rating": 17.84,
+        "year": 2023,
+        "title": "Steak and kidney pie",
+        "subtitle": "With mash, peas, gravy, and a drink",
+        "club": "Bohemians",
+        "club_legacy": "Bohemians",
+        "country": "IRL",
+        "images": [
+          "/static/FzY4s9HXoAQdYCG.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7fe822e5597d81f743b7de6b03580671.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7fe822e5597d81f743b7de6b03580671.webp",
+          "str": "https://scrandle.com/media/o/str/7fe822e5597d81f743b7de6b03580671.webp",
+          "dex": "https://scrandle.com/media/o/dex/7fe822e5597d81f743b7de6b03580671.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 834.4974739749227
+      },
+      {
+        "id": "1856078602338496844",
+        "url": "https://x.com/FootyScran/status/1856078602338496844",
+        "price": 6.0,
+        "rating": 82.16,
+        "year": 2024,
+        "title": "Katsu curry fries",
+        "subtitle": "",
+        "club": "AVIVA Stadium",
+        "club_legacy": "AVIVA Stadium",
+        "country": "IRL",
+        "images": [
+          "/static/GcDRR0AWgAAc1aR.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/496f20d521f8303cdf644378918aa690.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/496f20d521f8303cdf644378918aa690.webp",
+          "str": "https://scrandle.com/media/o/str/496f20d521f8303cdf644378918aa690.webp",
+          "dex": "https://scrandle.com/media/o/dex/496f20d521f8303cdf644378918aa690.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1085.809810986917
+      }
+    ],
+    [
+      {
+        "id": "1783948081693589756",
+        "url": "https://x.com/UCDFANS/status/1783948081693589756",
+        "price": null,
+        "rating": 39.82,
+        "year": 2024,
+        "title": "Tacos",
+        "subtitle": "",
+        "club": "Limerick",
+        "club_legacy": "Limerick",
+        "country": "IRL",
+        "images": [
+          "/static/GMHbFSnWsAAX4YV.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/964ca2d7811dd73dbc619d7c58c2ef8a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/964ca2d7811dd73dbc619d7c58c2ef8a.webp",
+          "str": "https://scrandle.com/media/o/str/964ca2d7811dd73dbc619d7c58c2ef8a.webp",
+          "dex": "https://scrandle.com/media/o/dex/964ca2d7811dd73dbc619d7c58c2ef8a.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1007.6116520383205
+      },
+      {
+        "id": "100174",
+        "url": "",
+        "price": 6.05,
+        "rating": 60.18,
+        "year": 2025,
+        "title": "Chicken, chips and curry sauce",
+        "subtitle": "",
+        "club": "Shelbourne Womens FC",
+        "club_legacy": "Shelbourne Womens FC",
+        "country": "IRL",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3b7ffce6a9a34bb54e6f84f686650d42.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3b7ffce6a9a34bb54e6f84f686650d42.webp",
+          "str": "https://scrandle.com/media/o/str/3b7ffce6a9a34bb54e6f84f686650d42.webp",
+          "dex": "https://scrandle.com/media/o/dex/3b7ffce6a9a34bb54e6f84f686650d42.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1086.8861567846477
+      }
+    ],
+    [
+      {
+        "id": "1541816108268879873",
+        "url": "https://twitter.com/FootyScran/status/1541816108268879873",
+        "price": 6.0,
+        "rating": 27.75,
+        "year": 2022,
+        "title": "Curry cheese chips",
+        "subtitle": "",
+        "club": "St Patricks Athletic",
+        "club_legacy": "St Patricks Athletic",
+        "country": "IRL",
+        "images": [
+          "/static/FWWhk41WAAEegRR.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c5a4d27d2fef3736741764a995e0a435.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c5a4d27d2fef3736741764a995e0a435.webp",
+          "str": "https://scrandle.com/media/o/str/c5a4d27d2fef3736741764a995e0a435.webp",
+          "dex": "https://scrandle.com/media/o/dex/c5a4d27d2fef3736741764a995e0a435.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 885.3445560388885
+      },
+      {
+        "id": "1815811650538332310",
+        "url": "https://x.com/SuperHoops1901/status/1815811650538332310",
+        "price": 9.95,
+        "rating": 72.25,
+        "year": 2024,
+        "title": "Chicken curry and rice",
+        "subtitle": "With a bottle of Moretti",
+        "club": "Shamrock Rovers F.C.",
+        "club_legacy": "Shamrock Rovers",
+        "country": "IRL",
+        "images": [
+          "/static/GTMPEW8WUAAf-OK.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/92bd39f7799d9f132681adef653d325a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/92bd39f7799d9f132681adef653d325a.webp",
+          "str": "https://scrandle.com/media/o/str/92bd39f7799d9f132681adef653d325a.webp",
+          "dex": "https://scrandle.com/media/o/dex/92bd39f7799d9f132681adef653d325a.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 968.1017858738951
+      }
+    ],
+    [
+      {
+        "id": "1910942960943870267",
+        "url": "https://x.com/SatanicHoops/status/1910942960943870267",
+        "price": 8.6,
+        "rating": 39.98,
+        "year": 2025,
+        "title": "\"Hooper Special\"",
+        "subtitle": "Battered sausage, chips and curry sauce",
+        "club": "Shamrock Rovers F.C.",
+        "club_legacy": "Shamrock Rovers",
+        "country": "IRL",
+        "images": [
+          "/static/GoUIfuIWQAAbp-i.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0490364dc58b4c50974da95d7f19ae9f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0490364dc58b4c50974da95d7f19ae9f.webp",
+          "str": "https://scrandle.com/media/o/str/0490364dc58b4c50974da95d7f19ae9f.webp",
+          "dex": "https://scrandle.com/media/o/dex/0490364dc58b4c50974da95d7f19ae9f.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 984.104198264882
+      },
+      {
+        "id": "1482292496986161154",
+        "url": "https://x.com/FootyScran/status/1482292496986161154",
+        "price": 4.5,
+        "rating": 60.02,
+        "year": 2022,
+        "title": "Chips and nuggets",
+        "subtitle": "With ketchup",
+        "club": "Cliftonville FC",
+        "club_legacy": "Cliftonville FC",
+        "country": "NIR",
+        "images": [
+          "/static/FJIpKscXoAQv_GZ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b6a03ae35811077bcb14ad6e31caf59d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b6a03ae35811077bcb14ad6e31caf59d.webp",
+          "str": "https://scrandle.com/media/o/str/b6a03ae35811077bcb14ad6e31caf59d.webp",
+          "dex": "https://scrandle.com/media/o/dex/b6a03ae35811077bcb14ad6e31caf59d.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 962.5819568712014
+      }
+    ],
+    [
+      {
+        "id": "1903455024488886537",
+        "url": "https://x.com/MottysMic/status/1903455024488886537",
+        "price": 5.5,
+        "rating": 68.08,
+        "year": 2025,
+        "title": "Jumbo hot dog",
+        "subtitle": "",
+        "club": "Glentoran F.C.",
+        "club_legacy": "Glentoran F.C.",
+        "country": "NIR",
+        "images": [
+          "/static/GmpuP0lX0AAUY1Q.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6e0dfc5d329313c69c74805360f42141.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6e0dfc5d329313c69c74805360f42141.webp",
+          "str": "https://scrandle.com/media/o/str/6e0dfc5d329313c69c74805360f42141.webp",
+          "dex": "https://scrandle.com/media/o/dex/6e0dfc5d329313c69c74805360f42141.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 962.8242445770933
+      },
+      {
+        "id": "1909669397393715477",
+        "url": "https://x.com/joeyjoe999/status/1909669397393715477",
+        "price": 6.5,
+        "rating": 31.92,
+        "year": 2025,
+        "title": "Chips with curry sauce",
+        "subtitle": "",
+        "club": "Tallaght Stadium",
+        "club_legacy": "Tallaght Stadium",
+        "country": "IRL",
+        "images": [
+          "/static/GoCCL6vXwAAvtiu.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f04276d386b8c388b668e2837c20ea60.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f04276d386b8c388b668e2837c20ea60.webp",
+          "str": "https://scrandle.com/media/o/str/f04276d386b8c388b668e2837c20ea60.webp",
+          "dex": "https://scrandle.com/media/o/dex/f04276d386b8c388b668e2837c20ea60.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 883.8711593130845
+      }
+    ],
+    [
+      {
+        "id": "1898328261777629646",
+        "url": "https://x.com/SatanicHoops/status/1898328261777629646",
+        "price": 5.6,
+        "rating": 44.03,
+        "year": 2025,
+        "title": "Hot Dog",
+        "subtitle": "",
+        "club": "Shamrock Rovers F.C.",
+        "club_legacy": "Shamrock Rovers",
+        "country": "IRL",
+        "images": [
+          "/static/Glg3fFMWEAAHSU8.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bf1beb4c2955a6465a47e5e52ab24326.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bf1beb4c2955a6465a47e5e52ab24326.webp",
+          "str": "https://scrandle.com/media/o/str/bf1beb4c2955a6465a47e5e52ab24326.webp",
+          "dex": "https://scrandle.com/media/o/dex/bf1beb4c2955a6465a47e5e52ab24326.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 851.9488600536855
+      },
+      {
+        "id": "1520755152084426754",
+        "url": "https://x.com/FootyScran/status/1520755152084426754",
+        "price": 6.2,
+        "rating": 55.97,
+        "year": 2022,
+        "title": "Chicken curry and chips",
+        "subtitle": "",
+        "club": "Dundalk F.C.",
+        "club_legacy": "Dundalk FC",
+        "country": "IRL",
+        "images": [
+          "/static/FRrOv90WUAMSzTR.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9f7e68096ac886c1ec65e183081bdd71.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9f7e68096ac886c1ec65e183081bdd71.webp",
+          "str": "https://scrandle.com/media/o/str/9f7e68096ac886c1ec65e183081bdd71.webp",
+          "dex": "https://scrandle.com/media/o/dex/9f7e68096ac886c1ec65e183081bdd71.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 884.4693741284156
+      }
+    ],
+    [
+      {
+        "id": "1595505833407877137",
+        "url": "https://twitter.com/FootyScran/status/1595505833407877137",
+        "price": 3.5,
+        "rating": 14.56,
+        "year": 2022,
+        "title": "Cheese dog",
+        "subtitle": "",
+        "club": "Crusaders FC",
+        "club_legacy": "Crusaders FC",
+        "country": "NIR",
+        "images": [
+          "/static/FiRgFI4XEAQBglT.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/acee4258f08fc3e244aceaf93e25edcb.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/acee4258f08fc3e244aceaf93e25edcb.webp",
+          "str": "https://scrandle.com/media/o/str/acee4258f08fc3e244aceaf93e25edcb.webp",
+          "dex": "https://scrandle.com/media/o/dex/acee4258f08fc3e244aceaf93e25edcb.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 781.5066327174187
+      },
+      {
+        "id": "1931058299803414692",
+        "url": "https://x.com/Padraigkelleher/status/1931058299803414692",
+        "price": 9.05,
+        "rating": 85.44,
+        "year": 2025,
+        "title": "Burger",
+        "subtitle": "",
+        "club": "AVIVA Stadium",
+        "club_legacy": "AVIVA Stadium",
+        "country": "IRL",
+        "images": [
+          "/static/Gsx_SE_X0AAMzwr.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2446448033530361708d622bb6645efa.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2446448033530361708d622bb6645efa.webp",
+          "str": "https://scrandle.com/media/o/str/2446448033530361708d622bb6645efa.webp",
+          "dex": "https://scrandle.com/media/o/dex/2446448033530361708d622bb6645efa.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 915.3361008830058
+      }
+    ],
+    [
+      {
+        "id": "1930998733132447889",
+        "url": "https://x.com/SportScran/status/1930998733132447889",
+        "price": 4.2,
+        "rating": 28.61,
+        "year": 2025,
+        "title": "Cheesy chips",
+        "subtitle": "",
+        "club": "Dundalk F.C.",
+        "club_legacy": "Oriel Park Dundalk FC",
+        "country": "IRL",
+        "images": [
+          "/static/GsxJHLrX0AARFkB.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1fb032da430e61e4ddc4c92e06595786.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1fb032da430e61e4ddc4c92e06595786.webp",
+          "str": "https://scrandle.com/media/o/str/1fb032da430e61e4ddc4c92e06595786.webp",
+          "dex": "https://scrandle.com/media/o/dex/1fb032da430e61e4ddc4c92e06595786.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 668.0021850687979
+      },
+      {
+        "id": "1670895617432748032",
+        "url": "https://twitter.com/FootyScran/status/1670895617432748032",
+        "price": 7.0,
+        "rating": 71.39,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Aviva Stadium",
+        "club_legacy": "Aviva Stadium",
+        "country": "IRL",
+        "images": [
+          "/static/FzA2tOsWYAMieTQ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6d36c9a08aff8389362882c4cfa04634.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6d36c9a08aff8389362882c4cfa04634.webp",
+          "str": "https://scrandle.com/media/o/str/6d36c9a08aff8389362882c4cfa04634.webp",
+          "dex": "https://scrandle.com/media/o/dex/6d36c9a08aff8389362882c4cfa04634.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 730.171187003471
+      }
+    ]
+  ]
+}

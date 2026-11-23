@@ -1,0 +1,545 @@
+{
+  "date_str": "2025-09-19",
+  "data": [
+    [
+      {
+        "id": "1710092921649631313",
+        "url": "https://twitter.com/FootyScran/status/1710092921649631313",
+        "price": 1.5,
+        "rating": 62.0,
+        "year": 2023,
+        "title": "Pizza and beer",
+        "subtitle": "",
+        "club": "Associa\u00e7\u00e3o Chapecoense de Futebol",
+        "club_legacy": "Chapecoense",
+        "country": "BRA",
+        "images": [
+          "/static/F7t4cEUXgAAVqHz.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2c98fd0d70587379ede690fc350a6660.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2c98fd0d70587379ede690fc350a6660.webp",
+          "str": "https://scrandle.com/media/o/str/2c98fd0d70587379ede690fc350a6660.webp",
+          "dex": "https://scrandle.com/media/o/dex/2c98fd0d70587379ede690fc350a6660.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 963.3655228113995
+      },
+      {
+        "id": "1608593219113345024",
+        "url": "https://twitter.com/FootyScran/status/1608593219113345024",
+        "price": 2.3,
+        "rating": 65.5,
+        "year": 2022,
+        "title": "Mini pizza",
+        "subtitle": "",
+        "club": "Botafogo de Futebol e Regatas",
+        "club_legacy": "Botafogo",
+        "country": "BRA",
+        "images": [
+          "/static/FlLe_fwXwAUCThq.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e523cf6ec9ecb962a3508f6a8ba40753.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e523cf6ec9ecb962a3508f6a8ba40753.webp",
+          "str": "https://scrandle.com/media/o/str/e523cf6ec9ecb962a3508f6a8ba40753.webp",
+          "dex": "https://scrandle.com/media/o/dex/e523cf6ec9ecb962a3508f6a8ba40753.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 946.7568641031563
+      }
+    ],
+    [
+      {
+        "id": "1619651074549485568",
+        "url": "https://twitter.com/FootyScran/status/1619651074549485568",
+        "price": 4.3,
+        "rating": 53.6,
+        "year": 2023,
+        "title": "Margherita pizza",
+        "subtitle": "",
+        "club": "AC Milan",
+        "club_legacy": "AC Milan",
+        "country": "ITA",
+        "images": [
+          "/static/FnooEGrWQAEUZqC.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/473139c5daf3b88868dc87031d612ebc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/473139c5daf3b88868dc87031d612ebc.webp",
+          "str": "https://scrandle.com/media/o/str/473139c5daf3b88868dc87031d612ebc.webp",
+          "dex": "https://scrandle.com/media/o/dex/473139c5daf3b88868dc87031d612ebc.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 931.89383420795
+      },
+      {
+        "id": "1574063841452986376",
+        "url": "https://twitter.com/FootyScran/status/1574063841452986376",
+        "price": 2.5,
+        "rating": 61.9,
+        "year": 2022,
+        "title": "Slice of Dominos pizza",
+        "subtitle": "",
+        "club": "CF Hercules",
+        "club_legacy": "CF Hercules",
+        "country": "ESP",
+        "images": [
+          "/static/Fdgyt8JX0AgKuYD.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/795982a0938e8e8e35aa28881013fb50.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/795982a0938e8e8e35aa28881013fb50.webp",
+          "str": "https://scrandle.com/media/o/str/795982a0938e8e8e35aa28881013fb50.webp",
+          "dex": "https://scrandle.com/media/o/dex/795982a0938e8e8e35aa28881013fb50.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1039.5137525658697
+      }
+    ],
+    [
+      {
+        "id": "1580258000392318976",
+        "url": "https://twitter.com/FootyScran/status/1580258000392318976",
+        "price": 2.0,
+        "rating": 39.1,
+        "year": 2022,
+        "title": "Pizza",
+        "subtitle": "",
+        "club": "Botafogo de Futebol e Regatas",
+        "club_legacy": "Botafogo",
+        "country": "BRA",
+        "images": [
+          "/static/Fe40Rl2WAAIv-HJ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cbb4eb32cfabd2f3f11809e6e8e1d46a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cbb4eb32cfabd2f3f11809e6e8e1d46a.webp",
+          "str": "https://scrandle.com/media/o/str/cbb4eb32cfabd2f3f11809e6e8e1d46a.webp",
+          "dex": "https://scrandle.com/media/o/dex/cbb4eb32cfabd2f3f11809e6e8e1d46a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 853.9358960575414
+      },
+      {
+        "id": "1504539368203112451",
+        "url": "https://twitter.com/FootyScran/status/1504539368203112451",
+        "price": 2.9,
+        "rating": 53.0,
+        "year": 2022,
+        "title": "Two slices of pizza",
+        "subtitle": "",
+        "club": "Inter",
+        "club_legacy": "Inter",
+        "country": "ITA",
+        "images": [
+          "/static/FOEyk_tWQAUQDCZ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4e143a9906ec1187e163f46091130a19.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4e143a9906ec1187e163f46091130a19.webp",
+          "str": "https://scrandle.com/media/o/str/4e143a9906ec1187e163f46091130a19.webp",
+          "dex": "https://scrandle.com/media/o/dex/4e143a9906ec1187e163f46091130a19.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 864.4318982988372
+      }
+    ],
+    [
+      {
+        "id": "1492125462734254090",
+        "url": "https://twitter.com/FootyScran/status/1492125462734254090",
+        "price": 13.5,
+        "rating": 32.7,
+        "year": 2022,
+        "title": "Garlic fries and cheese pizza",
+        "subtitle": "",
+        "club": "USA v Honduras",
+        "club_legacy": "USA v Honduras",
+        "country": "USA",
+        "images": [
+          "/static/FLUYMpBX0AIBUIw.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9e6b80f2a0e73dc43ba3428aa1a99b74.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9e6b80f2a0e73dc43ba3428aa1a99b74.webp",
+          "str": "https://scrandle.com/media/o/str/9e6b80f2a0e73dc43ba3428aa1a99b74.webp",
+          "dex": "https://scrandle.com/media/o/dex/9e6b80f2a0e73dc43ba3428aa1a99b74.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1063.9381983801666
+      },
+      {
+        "id": "1633817110299156480",
+        "url": "https://twitter.com/FootyScran/status/1633817110299156480",
+        "price": 6.7,
+        "rating": 38.3,
+        "year": 2023,
+        "title": "Pepperoni pizza",
+        "subtitle": "",
+        "club": "Celtic F.C.",
+        "club_legacy": "Celtic FC",
+        "country": "SCO",
+        "images": [
+          "/static/Fqx7_r9XoAEYE_w.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/416af6fedb18fda505e3395068d2e2a1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/416af6fedb18fda505e3395068d2e2a1.webp",
+          "str": "https://scrandle.com/media/o/str/416af6fedb18fda505e3395068d2e2a1.webp",
+          "dex": "https://scrandle.com/media/o/dex/416af6fedb18fda505e3395068d2e2a1.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 921.9798762904259
+      }
+    ],
+    [
+      {
+        "id": "1507648375688212482",
+        "url": "https://twitter.com/FootyScran/status/1507648375688212482",
+        "price": 6.2,
+        "rating": 32.5,
+        "year": 2022,
+        "title": "Kiwi and sausage pizza",
+        "subtitle": "",
+        "club": "Cerezo Osaka",
+        "club_legacy": "Cerezo Osaka",
+        "country": "JPN",
+        "images": [
+          "/static/FOw-MWnXwAMn2Qc.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2f94baac8de3e781830a08df0fd23954.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2f94baac8de3e781830a08df0fd23954.webp",
+          "str": "https://scrandle.com/media/o/str/2f94baac8de3e781830a08df0fd23954.webp",
+          "dex": "https://scrandle.com/media/o/dex/2f94baac8de3e781830a08df0fd23954.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 853.2253711181668
+      },
+      {
+        "id": "1656631791694893063",
+        "url": "https://twitter.com/FootyScran/status/1656631791694893063",
+        "price": 4.3,
+        "rating": 30.7,
+        "year": 2023,
+        "title": "Pizza",
+        "subtitle": "",
+        "club": "San Siro",
+        "club_legacy": "San Siro",
+        "country": "ITA",
+        "images": [
+          "/static/Fv2J05yX0AE0W1E.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bf5ba1ad27d45fa27a1d4120d4d23935.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bf5ba1ad27d45fa27a1d4120d4d23935.webp",
+          "str": "https://scrandle.com/media/o/str/bf5ba1ad27d45fa27a1d4120d4d23935.webp",
+          "dex": "https://scrandle.com/media/o/dex/bf5ba1ad27d45fa27a1d4120d4d23935.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 851.4855647319032
+      }
+    ],
+    [
+      {
+        "id": "1589925825125961729",
+        "url": "https://twitter.com/FootyScran/status/1589925825125961729",
+        "price": 5.0,
+        "rating": 29.6,
+        "year": 2022,
+        "title": "Pizza",
+        "subtitle": "",
+        "club": "Carlisle",
+        "club_legacy": "Carlisle",
+        "country": "ENG",
+        "images": [
+          "/static/FhCNFxcWIAExQmp.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/40b9dba5bb1577b3fb805dc9698cb6d1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/40b9dba5bb1577b3fb805dc9698cb6d1.webp",
+          "str": "https://scrandle.com/media/o/str/40b9dba5bb1577b3fb805dc9698cb6d1.webp",
+          "dex": "https://scrandle.com/media/o/dex/40b9dba5bb1577b3fb805dc9698cb6d1.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 860.0002364192154
+      },
+      {
+        "id": "1518621458267791370",
+        "url": "https://twitter.com/FootyScran/status/1518621458267791370",
+        "price": 3.5,
+        "rating": 25.6,
+        "year": 2022,
+        "title": "Pizza slice",
+        "subtitle": "",
+        "club": "West Bromwich Albion F.C.",
+        "club_legacy": "West Brom",
+        "country": "ENG",
+        "images": [
+          "/static/FRM6KnIX0AMQsAF.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ca182152a636a5c43d3cd5c66a4affd2.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ca182152a636a5c43d3cd5c66a4affd2.webp",
+          "str": "https://scrandle.com/media/o/str/ca182152a636a5c43d3cd5c66a4affd2.webp",
+          "dex": "https://scrandle.com/media/o/dex/ca182152a636a5c43d3cd5c66a4affd2.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 911.5170101109167
+      }
+    ],
+    [
+      {
+        "id": "1502361185638825984",
+        "url": "https://twitter.com/FootyScran/status/1502361185638825984",
+        "price": 15.0,
+        "rating": 19.8,
+        "year": 2022,
+        "title": "Pizza slice",
+        "subtitle": "With a can of beer",
+        "club": "Chicago Fire FC",
+        "club_legacy": "Chicago Fire",
+        "country": "USA",
+        "images": [
+          "/static/FNl1iJvXwAMxM1s.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/40b87ead31b9b590b2d14cb7423cea36.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/40b87ead31b9b590b2d14cb7423cea36.webp",
+          "str": "https://scrandle.com/media/o/str/40b87ead31b9b590b2d14cb7423cea36.webp",
+          "dex": "https://scrandle.com/media/o/dex/40b87ead31b9b590b2d14cb7423cea36.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 968.615477515552
+      },
+      {
+        "id": "1702402982543810827",
+        "url": "https://twitter.com/FootyScran/status/1702402982543810827",
+        "price": 18.0,
+        "rating": 21.9,
+        "year": 2023,
+        "title": "Pizza and beer",
+        "subtitle": "",
+        "club": "Chicago Red Stars",
+        "club_legacy": "Chicago Red Stars",
+        "country": "USA",
+        "images": [
+          "/static/F6AmfI4XEAA3l8n.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/adf4122410400981abc0069a33e28da7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/adf4122410400981abc0069a33e28da7.webp",
+          "str": "https://scrandle.com/media/o/str/adf4122410400981abc0069a33e28da7.webp",
+          "dex": "https://scrandle.com/media/o/dex/adf4122410400981abc0069a33e28da7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 925.0786068262324
+      }
+    ],
+    [
+      {
+        "id": "1517812740206825475",
+        "url": "https://twitter.com/FootyScran/status/1517812740206825475",
+        "price": 19.95,
+        "rating": 18.6,
+        "year": 2022,
+        "title": "Pizza",
+        "subtitle": "",
+        "club": "Arsenal F.C.",
+        "club_legacy": "Arsenal",
+        "country": "ENG",
+        "images": [
+          "/static/FRBao9tX0AAy42N.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/64d548d06bb927ac1d5965380d706d41.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/64d548d06bb927ac1d5965380d706d41.webp",
+          "str": "https://scrandle.com/media/o/str/64d548d06bb927ac1d5965380d706d41.webp",
+          "dex": "https://scrandle.com/media/o/dex/64d548d06bb927ac1d5965380d706d41.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 982.0665916336302
+      },
+      {
+        "id": "1576571398117818369",
+        "url": "https://twitter.com/FootyScran/status/1576571398117818369",
+        "price": 6.7,
+        "rating": 17.6,
+        "year": 2022,
+        "title": "Pizza",
+        "subtitle": "",
+        "club": "Celtic F.C.",
+        "club_legacy": "Celtic FC",
+        "country": "SCO",
+        "images": [
+          "/static/FeEbU57WQAAGDjh.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1b04e4c10906c1a64b45c84bb1c8d39d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1b04e4c10906c1a64b45c84bb1c8d39d.webp",
+          "str": "https://scrandle.com/media/o/str/1b04e4c10906c1a64b45c84bb1c8d39d.webp",
+          "dex": "https://scrandle.com/media/o/dex/1b04e4c10906c1a64b45c84bb1c8d39d.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 881.7474228313708
+      }
+    ],
+    [
+      {
+        "id": "1495026658285338625",
+        "url": "https://twitter.com/FootyScran/status/1495026658285338625",
+        "price": 5.0,
+        "rating": 17.3,
+        "year": 2022,
+        "title": "Pizza slice",
+        "subtitle": "",
+        "club": "Arsenal F.C.",
+        "club_legacy": "Arsenal",
+        "country": "ENG",
+        "images": [
+          "/static/FL9m0UmWUAAmTv_.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5e0e53b4b12f2f7b6f999e8ae4103642.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5e0e53b4b12f2f7b6f999e8ae4103642.webp",
+          "str": "https://scrandle.com/media/o/str/5e0e53b4b12f2f7b6f999e8ae4103642.webp",
+          "dex": "https://scrandle.com/media/o/dex/5e0e53b4b12f2f7b6f999e8ae4103642.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 939.0756707139047
+      },
+      {
+        "id": "1703467639677362495",
+        "url": "https://twitter.com/FootyScran/status/1703467639677362495",
+        "price": 3.45,
+        "rating": 15.9,
+        "year": 2023,
+        "title": "Pizza with olives",
+        "subtitle": "",
+        "club": "Olympique de Marseille",
+        "club_legacy": "Marseille",
+        "country": "FRA",
+        "images": [
+          "/static/F6PuyfBWkAAeziq.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8438b0fc66a063deafb50c363ef0aa33.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8438b0fc66a063deafb50c363ef0aa33.webp",
+          "str": "https://scrandle.com/media/o/str/8438b0fc66a063deafb50c363ef0aa33.webp",
+          "dex": "https://scrandle.com/media/o/dex/8438b0fc66a063deafb50c363ef0aa33.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 807.7047870880986
+      }
+    ],
+    [
+      {
+        "id": "1688644803154604032",
+        "url": "https://twitter.com/FootyScran/status/1688644803154604032",
+        "price": 10.2,
+        "rating": 5.2,
+        "year": 2023,
+        "title": "Sicilian pizza slice",
+        "subtitle": "",
+        "club": "Allegiant Stadium",
+        "club_legacy": "Allegiant Stadium",
+        "country": "USA",
+        "images": [
+          "/static/F29FfzsXsAAHXw1.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/466916f764827cffa490cb3e11db8a3c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/466916f764827cffa490cb3e11db8a3c.webp",
+          "str": "https://scrandle.com/media/o/str/466916f764827cffa490cb3e11db8a3c.webp",
+          "dex": "https://scrandle.com/media/o/dex/466916f764827cffa490cb3e11db8a3c.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 971.1248282611828
+      },
+      {
+        "id": "1528420506742964224",
+        "url": "https://twitter.com/FootyScran/status/1528420506742964224",
+        "price": 2.0,
+        "rating": 12.6,
+        "year": 2022,
+        "title": "Pizza slice",
+        "subtitle": "",
+        "club": "Chelsea F.C.",
+        "club_legacy": "Chelsea FC",
+        "country": "ENG",
+        "images": [
+          "/static/FTYKWU2WAAIePIB.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0c46db55bec56f9db693e75374db718d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0c46db55bec56f9db693e75374db718d.webp",
+          "str": "https://scrandle.com/media/o/str/0c46db55bec56f9db693e75374db718d.webp",
+          "dex": "https://scrandle.com/media/o/dex/0c46db55bec56f9db693e75374db718d.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 863.3649801858214
+      }
+    ]
+  ]
+}

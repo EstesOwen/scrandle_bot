@@ -1,0 +1,545 @@
+{
+  "date_str": "2026-08-07",
+  "data": [
+    [
+      {
+        "id": "1516876321783267328",
+        "url": "https://x.com/FootyScran/status/1516876321783267328",
+        "price": 9.0,
+        "rating": 53.29,
+        "year": 2022,
+        "title": "Ice cream nachos",
+        "subtitle": "",
+        "club": "Chicago Fire FC",
+        "club_legacy": "Chicago Fire",
+        "country": "USA",
+        "images": [
+          "/static/FQ0G-KVXsAAII7f.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5af56ff301237fc4b5badd794f446c3e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5af56ff301237fc4b5badd794f446c3e.webp",
+          "str": "https://scrandle.com/media/o/str/5af56ff301237fc4b5badd794f446c3e.webp",
+          "dex": "https://scrandle.com/media/o/dex/5af56ff301237fc4b5badd794f446c3e.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1027.6134161100101
+      },
+      {
+        "id": "1483183387351343111",
+        "url": "https://x.com/FootyScran/status/1483183387351343111",
+        "price": 7.35,
+        "rating": 49.91,
+        "year": 2022,
+        "title": "Ice cream nachos",
+        "subtitle": "",
+        "club": "Chicago Fire FC",
+        "club_legacy": "Chicago Fire",
+        "country": "USA",
+        "images": [
+          "/static/FJVTa5aXIAoczlZ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/53bed5bf04223817142d227f3fb74ac9.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/53bed5bf04223817142d227f3fb74ac9.webp",
+          "str": "https://scrandle.com/media/o/str/53bed5bf04223817142d227f3fb74ac9.webp",
+          "dex": "https://scrandle.com/media/o/dex/53bed5bf04223817142d227f3fb74ac9.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 981.7842170462601
+      }
+    ],
+    [
+      {
+        "id": "100039",
+        "url": "",
+        "price": 7.5,
+        "rating": 70.44,
+        "year": 2025,
+        "title": "Loaded chicken nachos",
+        "subtitle": "",
+        "club": "Canada Life Center",
+        "club_legacy": "Canada Life Center",
+        "country": "CAN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c6c1627d10623762f1c374a22acd41f0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c6c1627d10623762f1c374a22acd41f0.webp",
+          "str": "https://scrandle.com/media/o/str/c6c1627d10623762f1c374a22acd41f0.webp",
+          "dex": "https://scrandle.com/media/o/dex/c6c1627d10623762f1c374a22acd41f0.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1126.3136481253284
+      },
+      {
+        "id": "1523744443513606144",
+        "url": "https://x.com/FootyScran/status/1523744443513606144",
+        "price": 9.5,
+        "rating": 50.88,
+        "year": 2022,
+        "title": "Chicken nachos",
+        "subtitle": "",
+        "club": "Nashville SC",
+        "club_legacy": "Nashville SC",
+        "country": "USA",
+        "images": [
+          "/static/FSVteXbXEAI9hFn.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e91777a4af5adf0e6acf2b6c6723c95e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e91777a4af5adf0e6acf2b6c6723c95e.webp",
+          "str": "https://scrandle.com/media/o/str/e91777a4af5adf0e6acf2b6c6723c95e.webp",
+          "dex": "https://scrandle.com/media/o/dex/e91777a4af5adf0e6acf2b6c6723c95e.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1001.8343460748188
+      }
+    ],
+    [
+      {
+        "id": "100130",
+        "url": "",
+        "price": 14.9,
+        "rating": 40.62,
+        "year": 2025,
+        "title": "Helmet nachos",
+        "subtitle": "",
+        "club": "New York Mets",
+        "club_legacy": "Citi Field",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c43edf2f67aed0cf4829261ad974f0d1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c43edf2f67aed0cf4829261ad974f0d1.webp",
+          "str": "https://scrandle.com/media/o/str/c43edf2f67aed0cf4829261ad974f0d1.webp",
+          "dex": "https://scrandle.com/media/o/dex/c43edf2f67aed0cf4829261ad974f0d1.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 987.0814340039711
+      },
+      {
+        "id": "100036",
+        "url": "",
+        "price": 15.75,
+        "rating": 49.13,
+        "year": 2025,
+        "title": "Carne asada nacho helmet",
+        "subtitle": "",
+        "club": "Los Angeles, CA",
+        "club_legacy": "Los Angeles, CA",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4c6baa1f03733874ec230aa2e7e12f42.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4c6baa1f03733874ec230aa2e7e12f42.webp",
+          "str": "https://scrandle.com/media/o/str/4c6baa1f03733874ec230aa2e7e12f42.webp",
+          "dex": "https://scrandle.com/media/o/dex/4c6baa1f03733874ec230aa2e7e12f42.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 985.8256165296038
+      }
+    ],
+    [
+      {
+        "id": "1461282797423837185",
+        "url": "https://x.com/FootyScran/status/1461282797423837185",
+        "price": 3.5,
+        "rating": 63.33,
+        "year": 2021,
+        "title": "Pulled pork nachos",
+        "subtitle": "",
+        "club": "Northleigh FC",
+        "club_legacy": "Northleigh FC",
+        "country": "ENG",
+        "images": [
+          "/static/FEeE9QZXoAwzSYt.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4a31b0bc7670f8d430116ded4ba820dc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4a31b0bc7670f8d430116ded4ba820dc.webp",
+          "str": "https://scrandle.com/media/o/str/4a31b0bc7670f8d430116ded4ba820dc.webp",
+          "dex": "https://scrandle.com/media/o/dex/4a31b0bc7670f8d430116ded4ba820dc.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1153.1807109642577
+      },
+      {
+        "id": "1779679488772636935",
+        "url": "https://x.com/gbeam93/status/1779679488772636935",
+        "price": 8.6,
+        "rating": 54.5,
+        "year": 2024,
+        "title": "Carolina Pulled Chicken Nachos",
+        "subtitle": "",
+        "club": "Charlotte FC",
+        "club_legacy": "Charlotte FC",
+        "country": "USA",
+        "images": [
+          "/static/GLKxDsPWoAAuOEE.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b3efe48f08e9973c49116750b1a869b2.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b3efe48f08e9973c49116750b1a869b2.webp",
+          "str": "https://scrandle.com/media/o/str/b3efe48f08e9973c49116750b1a869b2.webp",
+          "dex": "https://scrandle.com/media/o/dex/b3efe48f08e9973c49116750b1a869b2.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1039.4165366082143
+      }
+    ],
+    [
+      {
+        "id": "100601",
+        "url": "",
+        "price": 7.45,
+        "rating": 18.64,
+        "year": 2026,
+        "title": "Nachos",
+        "subtitle": "",
+        "club": "Ariana Grande's Eternal Sunshine tour",
+        "club_legacy": "Ariana Grande's Eternal Sunshine tour",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9eb83e83307496f06f9e128dd8f58c43.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9eb83e83307496f06f9e128dd8f58c43.webp",
+          "str": "https://scrandle.com/media/o/str/9eb83e83307496f06f9e128dd8f58c43.webp",
+          "dex": "https://scrandle.com/media/o/dex/9eb83e83307496f06f9e128dd8f58c43.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 808.7694369275616
+      },
+      {
+        "id": "1778922651341250736",
+        "url": "https://x.com/FootyScran/status/1778922651341250736",
+        "price": null,
+        "rating": 31.04,
+        "year": 2024,
+        "title": "Skyline nachos",
+        "subtitle": "",
+        "club": "Great American Ballpark",
+        "club_legacy": "Great American Ballpark",
+        "country": "USA",
+        "images": [
+          "/static/GLAAuKEWkAAM6Eo.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a6e2c8632ec22ad307bc07dde96d8a8e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a6e2c8632ec22ad307bc07dde96d8a8e.webp",
+          "str": "https://scrandle.com/media/o/str/a6e2c8632ec22ad307bc07dde96d8a8e.webp",
+          "dex": "https://scrandle.com/media/o/dex/a6e2c8632ec22ad307bc07dde96d8a8e.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 763.4345083239741
+      }
+    ],
+    [
+      {
+        "id": "1623071819455504384",
+        "url": "https://twitter.com/FootyScran/status/1623071819455504384",
+        "price": 8.3,
+        "rating": 46.92,
+        "year": 2023,
+        "title": "Pulled pork nachos",
+        "subtitle": "",
+        "club": "FC Cincinnati",
+        "club_legacy": "FC Cincinnati",
+        "country": "USA",
+        "images": [
+          "/static/FoZPDbsXwAEy6p-.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/908b4640f67ab1b2ef86997cd42fc2ac.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/908b4640f67ab1b2ef86997cd42fc2ac.webp",
+          "str": "https://scrandle.com/media/o/str/908b4640f67ab1b2ef86997cd42fc2ac.webp",
+          "dex": "https://scrandle.com/media/o/dex/908b4640f67ab1b2ef86997cd42fc2ac.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 853.4307396361285
+      },
+      {
+        "id": "1790894525465940164",
+        "url": "https://x.com/McPavlik/status/1790894525465940164",
+        "price": 11.8,
+        "rating": 56.0,
+        "year": 2024,
+        "title": "BBQ chicken nachos",
+        "subtitle": "",
+        "club": "Nashville SC",
+        "club_legacy": "Nashville SC",
+        "country": "USA",
+        "images": [
+          "/static/GNqJFEvXIAAcbTQ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/17344a27d41b5f2d401844517ee7b342.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/17344a27d41b5f2d401844517ee7b342.webp",
+          "str": "https://scrandle.com/media/o/str/17344a27d41b5f2d401844517ee7b342.webp",
+          "dex": "https://scrandle.com/media/o/dex/17344a27d41b5f2d401844517ee7b342.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1039.5305832483543
+      }
+    ],
+    [
+      {
+        "id": "100601",
+        "url": "",
+        "price": 7.45,
+        "rating": 18.64,
+        "year": 2026,
+        "title": "Nachos",
+        "subtitle": "",
+        "club": "Ariana Grande's Eternal Sunshine tour",
+        "club_legacy": "Ariana Grande's Eternal Sunshine tour",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9eb83e83307496f06f9e128dd8f58c43.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9eb83e83307496f06f9e128dd8f58c43.webp",
+          "str": "https://scrandle.com/media/o/str/9eb83e83307496f06f9e128dd8f58c43.webp",
+          "dex": "https://scrandle.com/media/o/dex/9eb83e83307496f06f9e128dd8f58c43.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 808.7694369275616
+      },
+      {
+        "id": "1570027664928374784",
+        "url": "https://twitter.com/FootyScran/status/1570027664928374784",
+        "price": 4.7,
+        "rating": 16.26,
+        "year": 2022,
+        "title": "Cheesy nachos",
+        "subtitle": "",
+        "club": "Blackburn Rovers F.C.",
+        "club_legacy": "Blackburn Rovers",
+        "country": "ENG",
+        "images": [
+          "/static/Fcnb0c5WIAEbJSW.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/36599ffe245f5ff77574ba26fd3494ac.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/36599ffe245f5ff77574ba26fd3494ac.webp",
+          "str": "https://scrandle.com/media/o/str/36599ffe245f5ff77574ba26fd3494ac.webp",
+          "dex": "https://scrandle.com/media/o/dex/36599ffe245f5ff77574ba26fd3494ac.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 736.8157110791251
+      }
+    ],
+    [
+      {
+        "id": "100650",
+        "url": "",
+        "price": 10.0,
+        "rating": 67.67,
+        "year": 2026,
+        "title": "Loaded pulled pork nachos",
+        "subtitle": "",
+        "club": "World Cup 2026, SCO v HAI",
+        "club_legacy": "World Cup 2026, SCO v HAI",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f0de3adb8df2f833ebad0bfa10f9b210.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f0de3adb8df2f833ebad0bfa10f9b210.webp",
+          "str": "https://scrandle.com/media/o/str/f0de3adb8df2f833ebad0bfa10f9b210.webp",
+          "dex": "https://scrandle.com/media/o/dex/f0de3adb8df2f833ebad0bfa10f9b210.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1106.3096420449695
+      },
+      {
+        "id": "1483393932553867266",
+        "url": "https://x.com/FootyScran/status/1483393932553867266",
+        "price": 4.0,
+        "rating": 60.84,
+        "year": 2022,
+        "title": "Dirty nachos",
+        "subtitle": "",
+        "club": "Taunton Town F.C.",
+        "club_legacy": "Taunton Town FC",
+        "country": "ENG",
+        "images": [
+          "/static/FJYS6RcWUAAlkBI.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d7342bdc5b658656e3c669ce4ecee9a7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d7342bdc5b658656e3c669ce4ecee9a7.webp",
+          "str": "https://scrandle.com/media/o/str/d7342bdc5b658656e3c669ce4ecee9a7.webp",
+          "dex": "https://scrandle.com/media/o/dex/d7342bdc5b658656e3c669ce4ecee9a7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1079.3476909659666
+      }
+    ],
+    [
+      {
+        "id": "100601",
+        "url": "",
+        "price": 7.45,
+        "rating": 18.64,
+        "year": 2026,
+        "title": "Nachos",
+        "subtitle": "",
+        "club": "Ariana Grande's Eternal Sunshine tour",
+        "club_legacy": "Ariana Grande's Eternal Sunshine tour",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9eb83e83307496f06f9e128dd8f58c43.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9eb83e83307496f06f9e128dd8f58c43.webp",
+          "str": "https://scrandle.com/media/o/str/9eb83e83307496f06f9e128dd8f58c43.webp",
+          "dex": "https://scrandle.com/media/o/dex/9eb83e83307496f06f9e128dd8f58c43.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 808.7694369275616
+      },
+      {
+        "id": "1782112553293799611",
+        "url": "https://x.com/FootyScran/status/1782112553293799611",
+        "price": 4.5,
+        "rating": 31.61,
+        "year": 2024,
+        "title": "Nachos",
+        "subtitle": "",
+        "club": "Rangers v Hearts",
+        "club_legacy": "Rangers v Hearts",
+        "country": "SCO",
+        "images": [
+          "/static/GLtV61qW8AEtv1N.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c312f20033900ffc68e3d903f9dcc1b0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c312f20033900ffc68e3d903f9dcc1b0.webp",
+          "str": "https://scrandle.com/media/o/str/c312f20033900ffc68e3d903f9dcc1b0.webp",
+          "dex": "https://scrandle.com/media/o/dex/c312f20033900ffc68e3d903f9dcc1b0.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 857.6522790009319
+      }
+    ],
+    [
+      {
+        "id": "1707178012217573499",
+        "url": "https://twitter.com/FootyScran/status/1707178012217573499",
+        "price": 9.0,
+        "rating": 57.05,
+        "year": 2023,
+        "title": "Burnt end nachos",
+        "subtitle": "",
+        "club": "Atlanta United FC",
+        "club_legacy": "Atlanta United",
+        "country": "USA",
+        "images": [
+          "/static/F7EdWQlXkAAgqsa.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/965ce6e07135d3a49bae7b1aaff35432.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/965ce6e07135d3a49bae7b1aaff35432.webp",
+          "str": "https://scrandle.com/media/o/str/965ce6e07135d3a49bae7b1aaff35432.webp",
+          "dex": "https://scrandle.com/media/o/dex/965ce6e07135d3a49bae7b1aaff35432.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1063.416112551137
+      },
+      {
+        "id": "1535002468333015041",
+        "url": "https://x.com/FootyScran/status/1535002468333015041",
+        "price": 5.0,
+        "rating": 33.18,
+        "year": 2022,
+        "title": "Nachos",
+        "subtitle": "",
+        "club": "The Etihad",
+        "club_legacy": "The Etihad",
+        "country": "ENG",
+        "images": [
+          "/static/FU1smylWYAgdv0z.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/aa54748be14d57dc3f21a13f01b7c020.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/aa54748be14d57dc3f21a13f01b7c020.webp",
+          "str": "https://scrandle.com/media/o/str/aa54748be14d57dc3f21a13f01b7c020.webp",
+          "dex": "https://scrandle.com/media/o/dex/aa54748be14d57dc3f21a13f01b7c020.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 788.7757883990449
+      }
+    ]
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "date_str": "2026-05-22",
+  "data": [
+    [
+      {
+        "id": "100497",
+        "url": "",
+        "price": null,
+        "rating": 59.47,
+        "year": 2026,
+        "title": "Average of all Japanese scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "JPN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c5066645c360f3a29c1946602341b78d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c5066645c360f3a29c1946602341b78d.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1006.7525778186571
+      },
+      {
+        "id": "100499",
+        "url": "",
+        "price": null,
+        "rating": 66.9,
+        "year": 2026,
+        "title": "Average of all Korean scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "KOR",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/033663676200ac4f8ebabaebc92f5dfa.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/033663676200ac4f8ebabaebc92f5dfa.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 993.2474221813429
+      }
+    ],
+    [
+      {
+        "id": "100495",
+        "url": "",
+        "price": null,
+        "rating": 58.31,
+        "year": 2026,
+        "title": "Average of all Canadian scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "CAN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/de98042f97df7b574e3e16cc8f47e75a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/de98042f97df7b574e3e16cc8f47e75a.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1007.1737467284075
+      },
+      {
+        "id": "100486",
+        "url": "",
+        "price": null,
+        "rating": 51.55,
+        "year": 2026,
+        "title": "Average of all American items",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b5e7e370bddf6e20c410b1d9a8c1d9cd.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b5e7e370bddf6e20c410b1d9a8c1d9cd.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 992.8262532715925
+      }
+    ],
+    [
+      {
+        "id": "100489",
+        "url": "",
+        "price": null,
+        "rating": 52.15,
+        "year": 2026,
+        "title": "Average of all English scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0b5b30171bc65bd06e96ffa41578ca38.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0b5b30171bc65bd06e96ffa41578ca38.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 983.1073953656397
+      },
+      {
+        "id": "100500",
+        "url": "",
+        "price": null,
+        "rating": 49.95,
+        "year": 2026,
+        "title": "Average of all Welsh scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "WAL",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/033804f1652786642ae21dbc10439646.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/033804f1652786642ae21dbc10439646.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1016.8926046343603
+      }
+    ],
+    [
+      {
+        "id": "100490",
+        "url": "",
+        "price": null,
+        "rating": 38.81,
+        "year": 2026,
+        "title": "Average of all Scottish scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "SCO",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bd08d035e70b25a6263e6a8f06bbac08.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bd08d035e70b25a6263e6a8f06bbac08.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 991.1785257775884
+      },
+      {
+        "id": "100485",
+        "url": "",
+        "price": null,
+        "rating": 43.53,
+        "year": 2026,
+        "title": "Average of all Irish scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "IRL",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0724066e50637bdc1715e1c9a073312c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0724066e50637bdc1715e1c9a073312c.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1008.8214742224116
+      }
+    ],
+    [
+      {
+        "id": "100504",
+        "url": "",
+        "price": null,
+        "rating": 49.05,
+        "year": 2026,
+        "title": "Average of all Brazilian scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "BRA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b1b98e0cd220c87da6cecb5215a64cda.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b1b98e0cd220c87da6cecb5215a64cda.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1001.7831954723553
+      },
+      {
+        "id": "100506",
+        "url": "",
+        "price": null,
+        "rating": 48.72,
+        "year": 2026,
+        "title": "Average of all Mexican scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "MEX",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/26253a073779b1a49ba848d79c953bcc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/26253a073779b1a49ba848d79c953bcc.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 998.2168045276447
+      }
+    ],
+    [
+      {
+        "id": "100502",
+        "url": "",
+        "price": null,
+        "rating": 34.67,
+        "year": 2026,
+        "title": "Average of all French scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "FRA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/be84388043f161afbbf4a837d3ae75dd.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/be84388043f161afbbf4a837d3ae75dd.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 980.4721603563474
+      },
+      {
+        "id": "100507",
+        "url": "",
+        "price": null,
+        "rating": 43.57,
+        "year": 2026,
+        "title": "Average of all Italian scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "ITA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/fed0eb8129df90a4cb2d6f9d8abf9ca0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/fed0eb8129df90a4cb2d6f9d8abf9ca0.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1019.5278396436526
+      }
+    ],
+    [
+      {
+        "id": "100505",
+        "url": "",
+        "price": null,
+        "rating": 49.16,
+        "year": 2026,
+        "title": "Average of all Polish scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "POL",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4b97c8fe9252e72a0fa63153f8464a63.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4b97c8fe9252e72a0fa63153f8464a63.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1010.9496500338677
+      },
+      {
+        "id": "100492",
+        "url": "",
+        "price": null,
+        "rating": 46.61,
+        "year": 2026,
+        "title": "Average of all Czech scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "CZE",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/222437a14b58c8d9a23e51dd63d67564.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/222437a14b58c8d9a23e51dd63d67564.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 989.0503499661323
+      }
+    ],
+    [
+      {
+        "id": "100491",
+        "url": "",
+        "price": null,
+        "rating": 23.48,
+        "year": 2026,
+        "title": "Average of all Hungarian scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "HUN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/edc4a8b665f44c5a0a731a1a5a10acbf.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/edc4a8b665f44c5a0a731a1a5a10acbf.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 975.4559216891469
+      },
+      {
+        "id": "100509",
+        "url": "",
+        "price": null,
+        "rating": 26.99,
+        "year": 2026,
+        "title": "Average of all Norwegian scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "NOR",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5ec83052944a1dd592d529895885a4ae.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5ec83052944a1dd592d529895885a4ae.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1024.5440783108531
+      }
+    ],
+    [
+      {
+        "id": "100488",
+        "url": "",
+        "price": null,
+        "rating": 49.72,
+        "year": 2026,
+        "title": "Average of all German scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "GER",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6a7ae6f96fef5820512c47b525a0d152.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6a7ae6f96fef5820512c47b525a0d152.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1025.3018911977586
+      },
+      {
+        "id": "100494",
+        "url": "",
+        "price": null,
+        "rating": 44.54,
+        "year": 2026,
+        "title": "Average of all Dutch scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "NED",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2aafffc6b13120a0c2a36661af5710b1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2aafffc6b13120a0c2a36661af5710b1.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 974.6981088022414
+      }
+    ],
+    [
+      {
+        "id": "100487",
+        "url": "",
+        "price": null,
+        "rating": 57.89,
+        "year": 2026,
+        "title": "Average of all Australian scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "AUS",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/21c4082ae9aef773bf50c61e07f9cccf.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/21c4082ae9aef773bf50c61e07f9cccf.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 1009.7479823269514
+      },
+      {
+        "id": "100493",
+        "url": "",
+        "price": null,
+        "rating": 54.07,
+        "year": 2026,
+        "title": "Average of all Kiwi scran",
+        "subtitle": "",
+        "club": "",
+        "club_legacy": "",
+        "country": "NZL",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4a9cd21f4b2e395d9a0274bef5289561.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4a9cd21f4b2e395d9a0274bef5289561.webp"
+        },
+        "rating_source": "twitter",
+        "image_position": "center",
+        "elo": 990.2520176730486
+      }
+    ]
+  ]
+}

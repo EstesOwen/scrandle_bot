@@ -1,0 +1,505 @@
+{
+  "date_str": "2025-07-11",
+  "data": [
+    [
+      {
+        "id": "1734203514270679174",
+        "url": "https://x.com/MensaScran/status/1734203514270679174",
+        "price": 4.5,
+        "rating": 17.9,
+        "year": 2023,
+        "title": "Curry sausage",
+        "subtitle": "With potatoes",
+        "club": "St. Pius Gymnasium Coesfeld",
+        "club_legacy": "St. Pius Gymnasium Coesfeld",
+        "country": "GER",
+        "images": [
+          "/static/GBEg51WXwAARvw-.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/GBEg51WXwAARvw-.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/GBEg51WXwAARvw-.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 1004.1967213114754
+      },
+      {
+        "id": "1729604809781563882",
+        "url": "https://x.com/MensaScran/status/1729604809781563882",
+        "price": 3.05,
+        "rating": 22.8,
+        "year": 2023,
+        "title": "One pot pear",
+        "subtitle": "With bean smoked tofu, roasted potatoes, pear chutney",
+        "club": "Uni Hamburg",
+        "club_legacy": "Uni Hamburg",
+        "country": "GER",
+        "images": [
+          "/static/GADKaARWQAIzQuk.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/GADKaARWQAIzQuk.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/GADKaARWQAIzQuk.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 995.8032786885246
+      }
+    ],
+    [
+      {
+        "id": "1729459971719406062",
+        "url": "https://x.com/MensaScran/status/1729459971719406062",
+        "price": 2.9,
+        "rating": 32.3,
+        "year": 2023,
+        "title": "Eggs",
+        "subtitle": "With mashed potatoes and mustard sauce",
+        "club": "UKM Mensa M\u00fcnster",
+        "club_legacy": "UKM Mensa M\u00fcnster",
+        "country": "GER",
+        "images": [
+          "/static/GABGrSXXsAA1Gqb.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/GABGrSXXsAA1Gqb.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/GABGrSXXsAA1Gqb.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 979.9466666666667
+      },
+      {
+        "id": "1727005763741319299",
+        "url": "https://x.com/MensaScran/status/1727005763741319299",
+        "price": 5.25,
+        "rating": 60.2,
+        "year": 2023,
+        "title": "Whole mackerel in herb marinade",
+        "subtitle": "With horseradish, buttered potatoes, fresh herbs",
+        "club": "Universit\u00e4t Mannheim",
+        "club_legacy": "Universit\u00e4t Mannheim",
+        "country": "GER",
+        "images": [
+          "/static/F_eOlhbWAAAmdoP.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F_eOlhbWAAAmdoP.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F_eOlhbWAAAmdoP.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 1020.0533333333333
+      }
+    ],
+    [
+      {
+        "id": "1726876391613006299",
+        "url": "https://x.com/MensaScran/status/1726876391613006299",
+        "price": 2.85,
+        "rating": 51.9,
+        "year": 2023,
+        "title": "Marinated tofu steak",
+        "subtitle": "On sesame glass noodle salad",
+        "club": "Karlsruhe Institute of Technology",
+        "club_legacy": "Karlsruhe Institute of Technology",
+        "country": "GER",
+        "images": [
+          "/static/F_cY7E2XsAAWFNY.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F_cY7E2XsAAWFNY.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F_cY7E2XsAAWFNY.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 1010.9473684210526
+      },
+      {
+        "id": "1726858495851720864",
+        "url": "https://x.com/MensaScran/status/1726858495851720864",
+        "price": 2.35,
+        "rating": 41.9,
+        "year": 2023,
+        "title": "Vegetable and bulgur",
+        "subtitle": "With dip",
+        "club": "FH M\u00fcnster",
+        "club_legacy": "FH M\u00fcnster",
+        "country": "GER",
+        "images": [
+          "/static/F_cIpUnXoAAqcKz.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F_cIpUnXoAAqcKz.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F_cIpUnXoAAqcKz.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 989.0526315789474
+      }
+    ],
+    [
+      {
+        "id": "1725580254884851793",
+        "url": "https://x.com/MensaScran/status/1725580254884851793",
+        "price": 2.6,
+        "rating": 34.8,
+        "year": 2023,
+        "title": "Potato soup",
+        "subtitle": "With kassler (smoked pork)",
+        "club": "German Ministry of Finance",
+        "club_legacy": "German Ministry of Finance",
+        "country": "GER",
+        "images": [
+          "/static/F_J-FqEXcAA_KKp.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F_J-FqEXcAA_KKp.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F_J-FqEXcAA_KKp.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 998.2702702702703
+      },
+      {
+        "id": "1724846660595892640",
+        "url": "https://x.com/MensaScran/status/1724846660595892640",
+        "price": 2.85,
+        "rating": 57.3,
+        "year": 2023,
+        "title": "Tafelspitz (boiled beef)",
+        "subtitle": "With potatoes, minced apple sauce, sour cream dip, \u201egrie\u00dfnockerl\u201c soup",
+        "club": "AKH Vienna",
+        "club_legacy": "AKH Vienna",
+        "country": "AUT",
+        "images": [
+          "/static/F-_i5MCW0AAev9t.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F-_i5MCW0AAev9t.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F-_i5MCW0AAev9t.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 1001.7297297297297
+      }
+    ],
+    [
+      {
+        "id": "1724376303070069144",
+        "url": "https://x.com/MensaScran/status/1724376303070069144",
+        "price": 4.4,
+        "rating": 82.4,
+        "year": 2023,
+        "title": "Pizza with spinach and feta cheese",
+        "subtitle": "With a bowl of lentil potato salad",
+        "club": "TU Dresden",
+        "club_legacy": "TU Dresden",
+        "country": "GER",
+        "images": [
+          "/static/F-43G5DWkAAKkkC.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F-43G5DWkAAKkkC.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F-43G5DWkAAKkkC.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 984.4324324324324
+      },
+      {
+        "id": "1677325728625328128",
+        "url": "https://x.com/MensaScran/status/1677325728625328128",
+        "price": 4.5,
+        "rating": 78.7,
+        "year": 2023,
+        "title": "Half a roast chicken",
+        "subtitle": "With mediterranean pasta salad",
+        "club": "TU Dresden",
+        "club_legacy": "TU Dresden",
+        "country": "GER",
+        "images": [
+          "/static/F0cO23oXgAUVflE.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F0cO23oXgAUVflE.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F0cO23oXgAUVflE.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 1015.5675675675676
+      }
+    ],
+    [
+      {
+        "id": "1723663864435216563",
+        "url": "https://x.com/MensaScran/status/1723663864435216563",
+        "price": 2.1,
+        "rating": 75.1,
+        "year": 2023,
+        "title": "Soy slices",
+        "subtitle": "With goulash sauce and bread dumplings",
+        "club": "Charles University Prag",
+        "club_legacy": "Charles University Prag",
+        "country": "CZE",
+        "images": [
+          "/static/F-uvJcbXQAArW4a.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F-uvJcbXQAArW4a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F-uvJcbXQAArW4a.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 1016.4571428571428
+      },
+      {
+        "id": "1721812839747235982",
+        "url": "https://x.com/MensaScran/status/1721812839747235982",
+        "price": 2.5,
+        "rating": 35.8,
+        "year": 2023,
+        "title": "Soy curry with fruit",
+        "subtitle": "With romanesco cauliflower and farfalle",
+        "club": "Humboldt University of Berlin",
+        "club_legacy": "Humboldt University of Berlin",
+        "country": "GER",
+        "images": [
+          "/static/F-UbpphWsAAiwSa.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F-UbpphWsAAiwSa.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F-UbpphWsAAiwSa.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 983.5428571428572
+      }
+    ],
+    [
+      {
+        "id": "1708857342291259795",
+        "url": "https://x.com/MensaScran/status/1708857342291259795",
+        "price": 2.2,
+        "rating": 57.1,
+        "year": 2023,
+        "title": "Vegetarian enchilada",
+        "subtitle": "With avocado cream and a red cabbage salad",
+        "club": "TU Braunschweig",
+        "club_legacy": "TU Braunschweig",
+        "country": "GER",
+        "images": [
+          "/static/F7cUp-QWEAEJtog.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F7cUp-QWEAEJtog.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F7cUp-QWEAEJtog.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 1012.2352941176471
+      },
+      {
+        "id": "1681581394223300611",
+        "url": "https://x.com/MensaScran/status/1681581394223300611",
+        "price": 2.6,
+        "rating": 55.2,
+        "year": 2023,
+        "title": "Frankfurter green sauce",
+        "subtitle": "With boiled eggs, risol\u00e9e potatoes and a side salad",
+        "club": "University of Mannheim",
+        "club_legacy": "University of Mannheim",
+        "country": "GER",
+        "images": [
+          "/static/F1YtXVHXsAI5G24.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/F1YtXVHXsAI5G24.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/F1YtXVHXsAI5G24.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 987.7647058823529
+      }
+    ],
+    [
+      {
+        "id": "1668188397817438208",
+        "url": "https://x.com/MensaScran/status/1668188397817438208",
+        "price": 1.5,
+        "rating": 22.9,
+        "year": 2023,
+        "title": "Whole wheat spaghetti",
+        "subtitle": "With pineapple, mushrooms, peas and soy creem sauce",
+        "club": "University of Halle (Saale)",
+        "club_legacy": "University of Halle (Saale)",
+        "country": "GER",
+        "images": [
+          "/static/FyaYe6VXsAEcFO7.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/FyaYe6VXsAEcFO7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/FyaYe6VXsAEcFO7.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 1014.5454545454545
+      },
+      {
+        "id": "1660591182320107520",
+        "url": "https://x.com/MensaScran/status/1660591182320107520",
+        "price": 2.4,
+        "rating": 26.7,
+        "year": 2023,
+        "title": "Quark",
+        "subtitle": "With potatoes",
+        "club": "Uni G\u00f6ttingen",
+        "club_legacy": "Uni G\u00f6ttingen",
+        "country": "GER",
+        "images": [
+          "/static/Fwua4NtWAAUyXLU.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/Fwua4NtWAAUyXLU.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/Fwua4NtWAAUyXLU.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 985.4545454545455
+      }
+    ],
+    [
+      {
+        "id": "1663192423097352196",
+        "url": "https://x.com/MensaScran/status/1663192423097352196",
+        "price": 3.15,
+        "rating": 47.7,
+        "year": 2023,
+        "title": "Seafood and meat paella",
+        "subtitle": "With squid in ink, salad, bread, an orange",
+        "club": "Universidad Polit\u00e9cnica de Madrid",
+        "club_legacy": "Universidad Polit\u00e9cnica de Madrid",
+        "country": "ESP",
+        "images": [
+          "/static/FxTYsFaWcAE7VIn.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/FxTYsFaWcAE7VIn.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/FxTYsFaWcAE7VIn.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 1002.4615384615385
+      },
+      {
+        "id": "1650486499287212035",
+        "url": "https://x.com/MensaScran/status/1650486499287212035",
+        "price": 2.2,
+        "rating": 45.0,
+        "year": 2023,
+        "title": "A slice of hot dog pizza",
+        "subtitle": "",
+        "club": "University of Leipzig",
+        "club_legacy": "University of Leipzig",
+        "country": "GER",
+        "images": [
+          "/static/Fue0uDcXoAYAIwE.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/Fue0uDcXoAYAIwE.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/Fue0uDcXoAYAIwE.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 997.5384615384615
+      }
+    ],
+    [
+      {
+        "id": "1659263973542309888",
+        "url": "https://x.com/MensaScran/status/1659263973542309888",
+        "price": 3.4,
+        "rating": 25.2,
+        "year": 2023,
+        "title": "Toast Hawaii",
+        "subtitle": "With a fruit yoghurt",
+        "club": "Goethe-Universit\u00e4t Frankfurt am Main",
+        "club_legacy": "Goethe-Universit\u00e4t Frankfurt am Main",
+        "country": "GER",
+        "images": [
+          "/static/FwbjyUAXoAookr8.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/FwbjyUAXoAookr8.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/FwbjyUAXoAookr8.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 988.3174603174604
+      },
+      {
+        "id": "1618915173913497601",
+        "url": "https://x.com/MensaScran/status/1618915173913497601",
+        "price": 4.3,
+        "rating": 54.6,
+        "year": 2023,
+        "title": "Flammkuchen \"Greek style\"",
+        "subtitle": "Meaning unclear",
+        "club": "Uni Stuttgart Vaihingen",
+        "club_legacy": "Uni Stuttgart Vaihingen",
+        "country": "GER",
+        "images": [
+          "/static/FneKwt7WQAEdIf_.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/FneKwt7WQAEdIf_.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/FneKwt7WQAEdIf_.webp"
+        },
+        "rating_source": "mensa",
+        "image_position": "center",
+        "elo": 1011.6825396825396
+      }
+    ]
+  ]
+}

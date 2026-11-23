@@ -1,0 +1,545 @@
+{
+  "date_str": "2026-09-29",
+  "data": [
+    [
+      {
+        "id": "1707045508437467326",
+        "url": "https://twitter.com/FootyScran/status/1707045508437467326",
+        "price": 5.5,
+        "rating": 41.49,
+        "year": 2023,
+        "title": "Bacon cheese fries",
+        "subtitle": "",
+        "club": "Cheltenham Town F.C.",
+        "club_legacy": "Cheltenham Town",
+        "country": "ENG",
+        "images": [
+          "/static/F7Ck1p0WsAATe6_.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/eb154965043db6f3d395606cd56433c8.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/eb154965043db6f3d395606cd56433c8.webp",
+          "str": "https://scrandle.com/media/o/str/eb154965043db6f3d395606cd56433c8.webp",
+          "dex": "https://scrandle.com/media/o/dex/eb154965043db6f3d395606cd56433c8.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 881.491440676984
+      },
+      {
+        "id": "1518255209201475584",
+        "url": "https://twitter.com/FootyScran/status/1518255209201475584",
+        "price": 3.8,
+        "rating": 60.13,
+        "year": 2022,
+        "title": "Pulled pork and beef",
+        "subtitle": "With chips, stuffing and gravy",
+        "club": "Sunderland A.F.C.",
+        "club_legacy": "Sunderland",
+        "country": "ENG",
+        "images": [
+          "/static/FRHtEHtWUAUz0aX.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/adec54f5d29915fb71f42dd20683b5c0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/adec54f5d29915fb71f42dd20683b5c0.webp",
+          "str": "https://scrandle.com/media/o/str/adec54f5d29915fb71f42dd20683b5c0.webp",
+          "dex": "https://scrandle.com/media/o/dex/adec54f5d29915fb71f42dd20683b5c0.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1163.2388628086794
+      }
+    ],
+    [
+      {
+        "id": "1525556611040829440",
+        "url": "https://x.com/FootyScran/status/1525556611040829440",
+        "price": 6.6,
+        "rating": 49.26,
+        "year": 2022,
+        "title": "Curry chips and sausages",
+        "subtitle": "",
+        "club": "Dundalk F.C.",
+        "club_legacy": "Dundalk FC",
+        "country": "IRL",
+        "images": [
+          "/static/FSvdpj2XEAIzLG-.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/35a911fd3a713f627b0b4aeb3bbbae70.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/35a911fd3a713f627b0b4aeb3bbbae70.webp",
+          "str": "https://scrandle.com/media/o/str/35a911fd3a713f627b0b4aeb3bbbae70.webp",
+          "dex": "https://scrandle.com/media/o/dex/35a911fd3a713f627b0b4aeb3bbbae70.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 960.8976438757844
+      },
+      {
+        "id": "1613583307782131712",
+        "url": "https://twitter.com/FootyScran/status/1613583307782131712",
+        "price": 5.0,
+        "rating": 58.48,
+        "year": 2023,
+        "title": "Double cheese and chilli chips",
+        "subtitle": "",
+        "club": "Beverley Town F.C.",
+        "club_legacy": "Beverley Town",
+        "country": "ENG",
+        "images": [
+          "/static/FmSZdS0XkBUPV-3.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9195fda5aeb550f2db9125b847c02ad0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9195fda5aeb550f2db9125b847c02ad0.webp",
+          "str": "https://scrandle.com/media/o/str/9195fda5aeb550f2db9125b847c02ad0.webp",
+          "dex": "https://scrandle.com/media/o/dex/9195fda5aeb550f2db9125b847c02ad0.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1112.5095213988477
+      }
+    ],
+    [
+      {
+        "id": "100712",
+        "url": "",
+        "price": 5.0,
+        "rating": 52.1,
+        "year": 2026,
+        "title": "Cheese and onion pie",
+        "subtitle": "With mash, mushy peas and gravy",
+        "club": "Stockport County F.C.",
+        "club_legacy": "Stockport County",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/980e5cd37fa78c829b43bee34bb1a1f5.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/980e5cd37fa78c829b43bee34bb1a1f5.webp",
+          "str": "https://scrandle.com/media/o/str/980e5cd37fa78c829b43bee34bb1a1f5.webp",
+          "dex": "https://scrandle.com/media/o/dex/980e5cd37fa78c829b43bee34bb1a1f5.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 997.0466432191519
+      },
+      {
+        "id": "1657900573956485120",
+        "url": "https://twitter.com/FootyScran/status/1657900573956485120",
+        "price": 15.0,
+        "rating": 80.43,
+        "year": 2023,
+        "title": "Premium rare Kobe beef bowl",
+        "subtitle": "With rice and beer",
+        "club": "Vissel Kobe",
+        "club_legacy": "Vissel Kobe",
+        "country": "JPN",
+        "images": [
+          "/static/FwILyHqXsAAfT6H.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2c17795a5e1850ef9fd463709dd5a804.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2c17795a5e1850ef9fd463709dd5a804.webp",
+          "str": "https://scrandle.com/media/o/str/2c17795a5e1850ef9fd463709dd5a804.webp",
+          "dex": "https://scrandle.com/media/o/dex/2c17795a5e1850ef9fd463709dd5a804.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1213.1333529311191
+      }
+    ],
+    [
+      {
+        "id": "1773757069742555601",
+        "url": "https://x.com/JackMartinMoore/status/1773757069742555601",
+        "price": 7.4,
+        "rating": 42.67,
+        "year": 2024,
+        "title": "Chicken and gammon pie",
+        "subtitle": "With gravy",
+        "club": "Wycombe Wanderers F.C.",
+        "club_legacy": "Wycombe Wanderers",
+        "country": "ENG",
+        "images": [
+          "/static/GJ2mpqMWMAEVwzh.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/38156dea6a124a8b30e3587ba96391dc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/38156dea6a124a8b30e3587ba96391dc.webp",
+          "str": "https://scrandle.com/media/o/str/38156dea6a124a8b30e3587ba96391dc.webp",
+          "dex": "https://scrandle.com/media/o/dex/38156dea6a124a8b30e3587ba96391dc.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 927.5924925235942
+      },
+      {
+        "id": "100734",
+        "url": "",
+        "price": 6.0,
+        "rating": 16.77,
+        "year": 2026,
+        "title": "Nachos",
+        "subtitle": "With spicy cheese",
+        "club": "Gorillaz Mountain Tour, Miami",
+        "club_legacy": "Gorillaz Mountain Tour, Miami",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/590852395fa79148dfa42fda478d45eb.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/590852395fa79148dfa42fda478d45eb.webp",
+          "str": "https://scrandle.com/media/o/str/590852395fa79148dfa42fda478d45eb.webp",
+          "dex": "https://scrandle.com/media/o/dex/590852395fa79148dfa42fda478d45eb.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 781.4837355730024
+      }
+    ],
+    [
+      {
+        "id": "1754903194180735143",
+        "url": "https://x.com/FootyScran/status/1754903194180735143",
+        "price": 5.2,
+        "rating": 65.37,
+        "year": 2024,
+        "title": "Double bacon cheeseburger",
+        "subtitle": "With pickles",
+        "club": "Hanworth Villa FC",
+        "club_legacy": "Hanworth Villa FC",
+        "country": "ENG",
+        "images": [
+          "/static/GFqrJyLW4AAVXk6.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a9e3330ac44cb5cf5707622d3169467c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a9e3330ac44cb5cf5707622d3169467c.webp",
+          "str": "https://scrandle.com/media/o/str/a9e3330ac44cb5cf5707622d3169467c.webp",
+          "dex": "https://scrandle.com/media/o/dex/a9e3330ac44cb5cf5707622d3169467c.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1131.0444804346098
+      },
+      {
+        "id": "100751",
+        "url": "",
+        "price": 11.05,
+        "rating": 34.29,
+        "year": 2026,
+        "title": "All-beef footlong hot dog",
+        "subtitle": "",
+        "club": "San Francisco Giants",
+        "club_legacy": "Oracle Park, CA",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/aecdbd6a28e92067b040b2eead03aab9.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/aecdbd6a28e92067b040b2eead03aab9.webp",
+          "str": "https://scrandle.com/media/o/str/aecdbd6a28e92067b040b2eead03aab9.webp",
+          "dex": "https://scrandle.com/media/o/dex/aecdbd6a28e92067b040b2eead03aab9.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 898.7711037554315
+      }
+    ],
+    [
+      {
+        "id": "1789053744920887732",
+        "url": "https://x.com/COYS501/status/1789053744920887732",
+        "price": 21.0,
+        "rating": 71.89,
+        "year": 2024,
+        "title": "Chicken wings",
+        "subtitle": "",
+        "club": "Tottenham Hotspur F.C.",
+        "club_legacy": "Tottenham Hotspurs",
+        "country": "ENG",
+        "images": [
+          "/static/GNP-5Q4WgAAhGYl.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5a1a921c97d7afdd428439bae26d6ac2.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5a1a921c97d7afdd428439bae26d6ac2.webp",
+          "str": "https://scrandle.com/media/o/str/5a1a921c97d7afdd428439bae26d6ac2.webp",
+          "dex": "https://scrandle.com/media/o/dex/5a1a921c97d7afdd428439bae26d6ac2.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1150.3439684470916
+      },
+      {
+        "id": "100687",
+        "url": "",
+        "price": 11.15,
+        "rating": 54.5,
+        "year": 2026,
+        "title": "Cheeseburger",
+        "subtitle": "With french fries",
+        "club": "Offkai EXPO Gen 5",
+        "club_legacy": "Offkai EXPO Gen 5",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c30241512af02af5210f3dbb686d4750.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c30241512af02af5210f3dbb686d4750.webp",
+          "str": "https://scrandle.com/media/o/str/c30241512af02af5210f3dbb686d4750.webp",
+          "dex": "https://scrandle.com/media/o/dex/c30241512af02af5210f3dbb686d4750.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1084.436706821432
+      }
+    ],
+    [
+      {
+        "id": "100732",
+        "url": "",
+        "price": 10.55,
+        "rating": 49.75,
+        "year": 2026,
+        "title": "Skyline cheese coneys",
+        "subtitle": "Price for two",
+        "club": "Cincinnati Reds",
+        "club_legacy": "Cincinnati Reds",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/baa409c9f18757f6525a2ab351730ebd.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/baa409c9f18757f6525a2ab351730ebd.webp",
+          "str": "https://scrandle.com/media/o/str/baa409c9f18757f6525a2ab351730ebd.webp",
+          "dex": "https://scrandle.com/media/o/dex/baa409c9f18757f6525a2ab351730ebd.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "right",
+        "elo": 965.4365577111524
+      },
+      {
+        "id": "1615741405934284803",
+        "url": "https://x.com/FootyScran/status/1615741405934284803",
+        "price": 4.4,
+        "rating": 22.28,
+        "year": 2023,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "Rotherham United F.C.",
+        "club_legacy": "Rotherham United",
+        "country": "ENG",
+        "images": [
+          "/static/FmxEPYxXgAQmezw.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/29e9a6aaac6d6f4e2aa78c9721763ec3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/29e9a6aaac6d6f4e2aa78c9721763ec3.webp",
+          "str": "https://scrandle.com/media/o/str/29e9a6aaac6d6f4e2aa78c9721763ec3.webp",
+          "dex": "https://scrandle.com/media/o/dex/29e9a6aaac6d6f4e2aa78c9721763ec3.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 823.7288742795737
+      }
+    ],
+    [
+      {
+        "id": "1573022187887513602",
+        "url": "https://twitter.com/FootyScran/status/1573022187887513602",
+        "price": 6.3,
+        "rating": 13.56,
+        "year": 2022,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "Bath City F.C.",
+        "club_legacy": "Bath City",
+        "country": "ENG",
+        "images": [
+          "/static/FdR_VjpXkAAikBZ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d3d2f1eed340a64e4ae2ad2246443e54.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d3d2f1eed340a64e4ae2ad2246443e54.webp",
+          "str": "https://scrandle.com/media/o/str/d3d2f1eed340a64e4ae2ad2246443e54.webp",
+          "dex": "https://scrandle.com/media/o/dex/d3d2f1eed340a64e4ae2ad2246443e54.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 758.2937918378691
+      },
+      {
+        "id": "1652341486606794752",
+        "url": "https://x.com/FootyScran/status/1652341486606794752",
+        "price": 8.0,
+        "rating": 59.71,
+        "year": 2023,
+        "title": "Yorkshire pudding wrap",
+        "subtitle": "With pork, stuffing and veg, topped with gravy",
+        "club": "Carlisle United F.C.",
+        "club_legacy": "Carlisle United",
+        "country": "ENG",
+        "images": [
+          "/static/Fu5L0rsWAAAASCJ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7277225716bb7617312ab952cdc3b131.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7277225716bb7617312ab952cdc3b131.webp",
+          "str": "https://scrandle.com/media/o/str/7277225716bb7617312ab952cdc3b131.webp",
+          "dex": "https://scrandle.com/media/o/dex/7277225716bb7617312ab952cdc3b131.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1060.5741709791102
+      }
+    ],
+    [
+      {
+        "id": "1505351992390131719",
+        "url": "https://twitter.com/FootyScran/status/1505351992390131719",
+        "price": 15.0,
+        "rating": 49.97,
+        "year": 2022,
+        "title": "Bavarian beast",
+        "subtitle": "Huge pretzel",
+        "club": "Minnesota United",
+        "club_legacy": "Minnesota United",
+        "country": "USA",
+        "images": [
+          "/static/FOQVp7xXwAIeQRN.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c34df6b4b973c7e77cd738df2f01f78e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c34df6b4b973c7e77cd738df2f01f78e.webp",
+          "str": "https://scrandle.com/media/o/str/c34df6b4b973c7e77cd738df2f01f78e.webp",
+          "dex": "https://scrandle.com/media/o/dex/c34df6b4b973c7e77cd738df2f01f78e.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 969.1762752440919
+      },
+      {
+        "id": "1673272669456695297",
+        "url": "https://twitter.com/FootyScran/status/1673272669456695297",
+        "price": 7.5,
+        "rating": 81.8,
+        "year": 2023,
+        "title": "Yangnyeom chicken",
+        "subtitle": "With rice, kimchi and a triple whiskey highball",
+        "club": "Omiya Ardija",
+        "club_legacy": "Omiya Ardija",
+        "country": "JPN",
+        "images": [
+          "/static/FzionhbXsAAG08i.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a7720bc88c29e501b926af3cb08b64cb.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a7720bc88c29e501b926af3cb08b64cb.webp",
+          "str": "https://scrandle.com/media/o/str/a7720bc88c29e501b926af3cb08b64cb.webp",
+          "dex": "https://scrandle.com/media/o/dex/a7720bc88c29e501b926af3cb08b64cb.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1189.742814750116
+      }
+    ],
+    [
+      {
+        "id": "100146",
+        "url": "",
+        "price": 5.6,
+        "rating": 70.63,
+        "year": 2025,
+        "title": "Shrimp tempura udon bowl",
+        "subtitle": "",
+        "club": "Suzuka Circuit, Mie",
+        "club_legacy": "Suzuka Circuit, Mie",
+        "country": "JPN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ac93fe9c4e5834848efc8ec167fb8b5a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ac93fe9c4e5834848efc8ec167fb8b5a.webp",
+          "str": "https://scrandle.com/media/o/str/ac93fe9c4e5834848efc8ec167fb8b5a.webp",
+          "dex": "https://scrandle.com/media/o/dex/ac93fe9c4e5834848efc8ec167fb8b5a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1081.9591242339413
+      },
+      {
+        "id": "100715",
+        "url": "",
+        "price": 5.15,
+        "rating": 80.88,
+        "year": 2026,
+        "title": "BLT Hotdog",
+        "subtitle": "With bacon, lettuce, tomato, mayo",
+        "club": "FC Bayern Munich",
+        "club_legacy": "Allianz Arena",
+        "country": "GER",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/def7f1918429ed2bde3646e4ecb04df4.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/def7f1918429ed2bde3646e4ecb04df4.webp",
+          "str": "https://scrandle.com/media/o/str/def7f1918429ed2bde3646e4ecb04df4.webp",
+          "dex": "https://scrandle.com/media/o/dex/def7f1918429ed2bde3646e4ecb04df4.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1203.6752132697366
+      }
+    ]
+  ]
+}

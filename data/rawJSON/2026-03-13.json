@@ -1,0 +1,506 @@
+{
+  "date_str": "2026-03-13",
+  "data": [
+    [
+      {
+        "id": "100309",
+        "url": "",
+        "price": 4.35,
+        "rating": 49.22,
+        "year": 2026,
+        "title": "Schinkenfleckerlauflauf",
+        "subtitle": "",
+        "club": "\u00d6BB Austrian Federal Railways",
+        "club_legacy": "\u00d6BB Austrian Federal Railways",
+        "country": "AUT",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/132ff1bbb1931ec325626bd86075dbfa.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/132ff1bbb1931ec325626bd86075dbfa.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 999.4990387256248
+      },
+      {
+        "id": "100308",
+        "url": "",
+        "price": 4.35,
+        "rating": 50.78,
+        "year": 2026,
+        "title": "H\u00fchnergeschnetzeltes",
+        "subtitle": "With a Krapfen",
+        "club": "\u00d6BB Austrian Federal Railways",
+        "club_legacy": "\u00d6BB Austrian Federal Railways",
+        "country": "AUT",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ae974075501d9b539cc3e84bcba3cfc3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ae974075501d9b539cc3e84bcba3cfc3.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1000.5009612743752
+      }
+    ],
+    [
+      {
+        "id": "100307",
+        "url": "",
+        "price": 13.0,
+        "rating": 19.93,
+        "year": 2026,
+        "title": "Chicken pizza",
+        "subtitle": "",
+        "club": "Dominos Pizza",
+        "club_legacy": "Dominos Pizza",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/30600f905300a1819cbceda9b0e09fee.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/30600f905300a1819cbceda9b0e09fee.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 980.7533501541911
+      },
+      {
+        "id": "100311",
+        "url": "",
+        "price": 4.35,
+        "rating": 80.07,
+        "year": 2026,
+        "title": "Pizza dog",
+        "subtitle": "",
+        "club": "Dominos Pizza",
+        "club_legacy": "Dominos Pizza",
+        "country": "NED",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/89ff6cd1a21b0743ab5fc11ae10d5845.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/89ff6cd1a21b0743ab5fc11ae10d5845.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1019.2466498458089
+      }
+    ],
+    [
+      {
+        "id": "100316",
+        "url": "",
+        "price": 1.85,
+        "rating": 53.63,
+        "year": 2026,
+        "title": "Burger Banjir\u300cFlooded Burger\u300d",
+        "subtitle": "",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "MAS",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4790277a4f65ffeb5d83dc769cd4fac2.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4790277a4f65ffeb5d83dc769cd4fac2.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1002.3209428830462
+      },
+      {
+        "id": "100317",
+        "url": "",
+        "price": 12.0,
+        "rating": 46.37,
+        "year": 2026,
+        "title": "Kebab pizza",
+        "subtitle": "",
+        "club": "\"ILovePizza\", Visby, Gotland",
+        "club_legacy": "\"ILovePizza\", Visby, Gotland",
+        "country": "SWE",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/34db773fb9531ac59c069f4eb472e37e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/34db773fb9531ac59c069f4eb472e37e.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 997.6790571169538
+      }
+    ],
+    [
+      {
+        "id": "100323",
+        "url": "",
+        "price": null,
+        "rating": 74.79,
+        "year": 2026,
+        "title": "Weetabix 'n' jam",
+        "subtitle": "",
+        "club": "Student Accommodation",
+        "club_legacy": "Student Accommodation",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7733ec32a0b8e78f3fbc6be6c213a2e0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7733ec32a0b8e78f3fbc6be6c213a2e0.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1015.8677685950413
+      },
+      {
+        "id": "100324",
+        "url": "",
+        "price": null,
+        "rating": 25.21,
+        "year": 2026,
+        "title": "Sausage and vegan cheese sandwich",
+        "subtitle": "",
+        "club": "Student Accommodation",
+        "club_legacy": "Student Accommodation",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/88e14de01fc1cbc9adbf6a4c9b2cd493.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/88e14de01fc1cbc9adbf6a4c9b2cd493.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 984.1322314049587
+      }
+    ],
+    [
+      {
+        "id": "100312",
+        "url": "",
+        "price": 5.95,
+        "rating": 80.99,
+        "year": 2026,
+        "title": "Angus beef cheeseburger",
+        "subtitle": "",
+        "club": "Amtrak Train Cafe",
+        "club_legacy": "Amtrak Train Cafe",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/112a91d7fb076425517e547972985976.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/112a91d7fb076425517e547972985976.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1019.8366492146597
+      },
+      {
+        "id": "100319",
+        "url": "",
+        "price": 1.5,
+        "rating": 19.01,
+        "year": 2026,
+        "title": "Ham sandwich",
+        "subtitle": "With a snickers wrapper",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6e791bf59595ac9a366e20de9a82ee79.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6e791bf59595ac9a366e20de9a82ee79.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 980.1633507853403
+      }
+    ],
+    [
+      {
+        "id": "100305",
+        "url": "",
+        "price": null,
+        "rating": 32.13,
+        "year": 2026,
+        "title": "Sweet Potato Fry Hot dog",
+        "subtitle": "",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/76ff4d7e9593180693aca4d002829c68.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/76ff4d7e9593180693aca4d002829c68.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 988.5638849599245
+      },
+      {
+        "id": "100326",
+        "url": "",
+        "price": 1.2,
+        "rating": 67.87,
+        "year": 2026,
+        "title": "\"sandwich\"",
+        "subtitle": "",
+        "club": "Selfoss",
+        "club_legacy": "Selfoss",
+        "country": "ISL",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a479ceda9ed9e27789031b1f745784ab.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a479ceda9ed9e27789031b1f745784ab.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1011.4361150400755
+      }
+    ],
+    [
+      {
+        "id": "100306",
+        "url": "",
+        "price": null,
+        "rating": 42.7,
+        "year": 2026,
+        "title": "Halal Snack Pack",
+        "subtitle": "\"every meat and sauce and cheese [...] too drunk to remember the price\"",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "AUS",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cdbe4e00822f46d6e05e1ba29c466fa0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cdbe4e00822f46d6e05e1ba29c466fa0.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 995.3307984790874
+      },
+      {
+        "id": "100314",
+        "url": "",
+        "price": 3.0,
+        "rating": 57.3,
+        "year": 2026,
+        "title": "Roti chicken curry",
+        "subtitle": "",
+        "club": "Suriname",
+        "club_legacy": "Suriname",
+        "country": "SUR",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b421929ae26b3b0a4ec955ba5aecadb3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b421929ae26b3b0a4ec955ba5aecadb3.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1004.6692015209126
+      }
+    ],
+    [
+      {
+        "id": "100322",
+        "url": "",
+        "price": null,
+        "rating": 31.89,
+        "year": 2026,
+        "title": "Really easy dinner",
+        "subtitle": "Slice of bread, butter, cheese, tomato, onions",
+        "club": "Submitter's grandma's house",
+        "club_legacy": "Submitter's grandma's house",
+        "country": "NED",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/063f78c787ecd5bfb00aff54cb78e532.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/063f78c787ecd5bfb00aff54cb78e532.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 988.411680229775
+      },
+      {
+        "id": "100313",
+        "url": "",
+        "price": 5.45,
+        "rating": 68.11,
+        "year": 2026,
+        "title": "Macaroni and cheese",
+        "subtitle": "With sausages",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "CAN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/10d6d9cdbdba6a63e75a0d2c76583413.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/10d6d9cdbdba6a63e75a0d2c76583413.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1011.588319770225
+      }
+    ],
+    [
+      {
+        "id": "100310",
+        "url": "",
+        "price": 4.5,
+        "rating": 76.55,
+        "year": 2026,
+        "title": "K\u00e4seleberk\u00e4sesemmel",
+        "subtitle": "",
+        "club": "Vienna",
+        "club_legacy": "Vienna",
+        "country": "AUT",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/71ee46142b07968c008f313250c218e7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/71ee46142b07968c008f313250c218e7.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1016.9917436845349
+      },
+      {
+        "id": "100318",
+        "url": "",
+        "price": 8.65,
+        "rating": 23.45,
+        "year": 2026,
+        "title": "Messed-up sandwich",
+        "subtitle": "",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1211019b3e16d672ffb3e5719d2e6a9d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1211019b3e16d672ffb3e5719d2e6a9d.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 983.0082563154651
+      }
+    ],
+    [
+      {
+        "id": "100325",
+        "url": "",
+        "price": 12.0,
+        "rating": 23.02,
+        "year": 2026,
+        "title": "Charcuterie board",
+        "subtitle": "",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "EST",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3069321fb53ad46b4687a8d86356d347.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3069321fb53ad46b4687a8d86356d347.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 982.7318651238024
+      },
+      {
+        "id": "100315",
+        "url": "",
+        "price": 4.4,
+        "rating": 76.98,
+        "year": 2026,
+        "title": "Tasting menu",
+        "subtitle": "",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "CAN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6d1163bd28c7c3342365d41691e020e1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6d1163bd28c7c3342365d41691e020e1.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1017.2681348761976
+      }
+    ]
+  ],
+  "post_game_message": "Thank you for all your user submissions."
+}

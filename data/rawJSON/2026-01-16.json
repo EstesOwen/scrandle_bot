@@ -1,0 +1,545 @@
+{
+  "date_str": "2026-01-16",
+  "data": [
+    [
+      {
+        "id": "100086",
+        "url": "",
+        "price": 3.8,
+        "rating": 38.05,
+        "year": 2025,
+        "title": "Salted pretzel",
+        "subtitle": "With cheese",
+        "club": "University of Toledo",
+        "club_legacy": "University of Toledo",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2b9721cd30fbc6969a25447d84b18095.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2b9721cd30fbc6969a25447d84b18095.webp",
+          "str": "https://scrandle.com/media/o/str/2b9721cd30fbc6969a25447d84b18095.webp",
+          "dex": "https://scrandle.com/media/o/dex/2b9721cd30fbc6969a25447d84b18095.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 951.4670009771006
+      },
+      {
+        "id": "100082",
+        "url": "",
+        "price": 6.5,
+        "rating": 59.93,
+        "year": 2025,
+        "title": "Poutine",
+        "subtitle": "",
+        "club": "Kelowna Rockets HC",
+        "club_legacy": "Kelowna Rockets HC",
+        "country": "CAN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3bb1b969d3bc31baa243744fd80733df.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3bb1b969d3bc31baa243744fd80733df.webp",
+          "str": "https://scrandle.com/media/o/str/3bb1b969d3bc31baa243744fd80733df.webp",
+          "dex": "https://scrandle.com/media/o/dex/3bb1b969d3bc31baa243744fd80733df.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 991.3161150381161
+      }
+    ],
+    [
+      {
+        "id": "100000",
+        "url": "",
+        "price": 10.45,
+        "rating": 44.84,
+        "year": 2025,
+        "title": "Hot dog",
+        "subtitle": "With a medium coke zero",
+        "club": "Liverpool F.C.",
+        "club_legacy": "Liverpool FC",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cb69fa866cd7da2630e4c34f053a9e06.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cb69fa866cd7da2630e4c34f053a9e06.webp",
+          "str": "https://scrandle.com/media/o/str/cb69fa866cd7da2630e4c34f053a9e06.webp",
+          "dex": "https://scrandle.com/media/o/dex/cb69fa866cd7da2630e4c34f053a9e06.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 829.726744508908
+      },
+      {
+        "id": "100019",
+        "url": "",
+        "price": 9.0,
+        "rating": 27.74,
+        "year": 2025,
+        "title": "Chicago-style hot dog",
+        "subtitle": "",
+        "club": "Cubs vs Meta, Chicago, IL",
+        "club_legacy": "Cubs vs Meta, Chicago, IL",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/19a7900bfdaf8413ad78f37bf9c37ce7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/19a7900bfdaf8413ad78f37bf9c37ce7.webp",
+          "str": "https://scrandle.com/media/o/str/19a7900bfdaf8413ad78f37bf9c37ce7.webp",
+          "dex": "https://scrandle.com/media/o/dex/19a7900bfdaf8413ad78f37bf9c37ce7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 866.952581784661
+      }
+    ],
+    [
+      {
+        "id": "100005",
+        "url": "",
+        "price": 12.75,
+        "rating": 57.55,
+        "year": 2025,
+        "title": "Chicken tenders with fries",
+        "subtitle": "With honey mustard and ketchup",
+        "club": "Carolina Hurricanes",
+        "club_legacy": "Carolina Hurricanes",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b058f7925be2837f00928dd6386a098a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b058f7925be2837f00928dd6386a098a.webp",
+          "str": "https://scrandle.com/media/o/str/b058f7925be2837f00928dd6386a098a.webp",
+          "dex": "https://scrandle.com/media/o/dex/b058f7925be2837f00928dd6386a098a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1019.7980563811234
+      },
+      {
+        "id": "100003",
+        "url": "",
+        "price": 16.5,
+        "rating": 73.37,
+        "year": 2025,
+        "title": "Crab sandwich",
+        "subtitle": "With garlic fries",
+        "club": "Oracle Park, CA",
+        "club_legacy": "Oracle Park, CA",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cc36f6a18f142152713517b69e6ec79d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cc36f6a18f142152713517b69e6ec79d.webp",
+          "str": "https://scrandle.com/media/o/str/cc36f6a18f142152713517b69e6ec79d.webp",
+          "dex": "https://scrandle.com/media/o/dex/cc36f6a18f142152713517b69e6ec79d.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 1083.608767280893
+      }
+    ],
+    [
+      {
+        "id": "100013",
+        "url": "",
+        "price": 4.0,
+        "rating": 54.42,
+        "year": 2025,
+        "title": "Skin-on chips",
+        "subtitle": "",
+        "club": "Ipswich Town F.C.",
+        "club_legacy": "Ipswich",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e03406d0e2bdc3874d5f9e8f0dfe4f74.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e03406d0e2bdc3874d5f9e8f0dfe4f74.webp",
+          "str": "https://scrandle.com/media/o/str/e03406d0e2bdc3874d5f9e8f0dfe4f74.webp",
+          "dex": "https://scrandle.com/media/o/dex/e03406d0e2bdc3874d5f9e8f0dfe4f74.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 927.0834692509087
+      },
+      {
+        "id": "100030",
+        "url": "",
+        "price": 5.0,
+        "rating": 62.07,
+        "year": 2025,
+        "title": "Chicken goujons and chips",
+        "subtitle": "",
+        "club": "Derby County, Pride Park",
+        "club_legacy": "Derby County, Pride Park",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5495c7d2a8847177078b118bb9519472.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5495c7d2a8847177078b118bb9519472.webp",
+          "str": "https://scrandle.com/media/o/str/5495c7d2a8847177078b118bb9519472.webp",
+          "dex": "https://scrandle.com/media/o/dex/5495c7d2a8847177078b118bb9519472.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 982.7293493787967
+      }
+    ],
+    [
+      {
+        "id": "100035",
+        "url": "",
+        "price": 13.5,
+        "rating": 42.43,
+        "year": 2025,
+        "title": "Aubergine and mushroom katsu curry",
+        "subtitle": "",
+        "club": "Tottenham Hotspur F.C.",
+        "club_legacy": "Tottenham Hotspurs",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b4b44e523862935e7b85a3459150ad2a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b4b44e523862935e7b85a3459150ad2a.webp",
+          "str": "https://scrandle.com/media/o/str/b4b44e523862935e7b85a3459150ad2a.webp",
+          "dex": "https://scrandle.com/media/o/dex/b4b44e523862935e7b85a3459150ad2a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 995.6062584094938
+      },
+      {
+        "id": "100021",
+        "url": "",
+        "price": 0.0,
+        "rating": 43.98,
+        "year": 2025,
+        "title": "Hot dog with self-serve toppings",
+        "subtitle": "Free with a Norwegian cruise",
+        "club": "The sea",
+        "club_legacy": "The sea",
+        "country": "NOR",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/536394fb4053ab280072a289e388a4e2.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/536394fb4053ab280072a289e388a4e2.webp",
+          "str": "https://scrandle.com/media/o/str/536394fb4053ab280072a289e388a4e2.webp",
+          "dex": "https://scrandle.com/media/o/dex/536394fb4053ab280072a289e388a4e2.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 907.8877941169849
+      }
+    ],
+    [
+      {
+        "id": "100015",
+        "url": "",
+        "price": 19.8,
+        "rating": 59.69,
+        "year": 2025,
+        "title": "Veggie pizza",
+        "subtitle": "With chips and two mojitos",
+        "club": "Medical College Country Club, Santiago",
+        "club_legacy": "Medical College Country Club, Santiago",
+        "country": "CHI",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a9a2f8cfec391b0615bebee1ae083b25.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a9a2f8cfec391b0615bebee1ae083b25.webp",
+          "str": "https://scrandle.com/media/o/str/a9a2f8cfec391b0615bebee1ae083b25.webp",
+          "dex": "https://scrandle.com/media/o/dex/a9a2f8cfec391b0615bebee1ae083b25.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1001.6312389860612
+      },
+      {
+        "id": "100089",
+        "url": "",
+        "price": 6.65,
+        "rating": 57.65,
+        "year": 2025,
+        "title": "Lemon water, sausage and a sandwich",
+        "subtitle": "",
+        "club": "Dong'an Lake Sports Park",
+        "club_legacy": "Dong'an Lake Sports Park",
+        "country": "CHN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/dce38d052f487ba666d1c728ea2233cf.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/dce38d052f487ba666d1c728ea2233cf.webp",
+          "str": "https://scrandle.com/media/o/str/dce38d052f487ba666d1c728ea2233cf.webp",
+          "dex": "https://scrandle.com/media/o/dex/dce38d052f487ba666d1c728ea2233cf.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1043.0713500463914
+      }
+    ],
+    [
+      {
+        "id": "1001",
+        "url": "",
+        "price": 6.35,
+        "rating": 48.84,
+        "year": 2025,
+        "title": "Polish sausage",
+        "subtitle": "One of nine eaten by submitter",
+        "club": "Comerica Park, Detroit",
+        "club_legacy": "Comerica Park, Detroit",
+        "country": "USA",
+        "images": [
+          "/static/b75a760780f4.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ac341954e9ceda39031a659a2ce854ca.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ac341954e9ceda39031a659a2ce854ca.webp",
+          "str": "https://scrandle.com/media/o/str/ac341954e9ceda39031a659a2ce854ca.webp",
+          "dex": "https://scrandle.com/media/o/dex/ac341954e9ceda39031a659a2ce854ca.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 1019.8496405861605
+      },
+      {
+        "id": "100118",
+        "url": "",
+        "price": 6.0,
+        "rating": 36.34,
+        "year": 2025,
+        "title": "Glystarkes and beer",
+        "subtitle": "Cinnamon-flavoured crusty bread rusk",
+        "club": "Limassol Stadium",
+        "club_legacy": "Limassol Stadium",
+        "country": "CYP",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b294d6fc5664902357b7a341771e1fd3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b294d6fc5664902357b7a341771e1fd3.webp",
+          "str": "https://scrandle.com/media/o/str/b294d6fc5664902357b7a341771e1fd3.webp",
+          "dex": "https://scrandle.com/media/o/dex/b294d6fc5664902357b7a341771e1fd3.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 919.8423396005895
+      }
+    ],
+    [
+      {
+        "id": "100011",
+        "url": "",
+        "price": 3.75,
+        "rating": 57.15,
+        "year": 2025,
+        "title": "Ice cream sandwich",
+        "subtitle": "",
+        "club": "Michigan State Spartans",
+        "club_legacy": "Spartan Stadium",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b5abb216b5c7520607a39e3e59daaa1b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b5abb216b5c7520607a39e3e59daaa1b.webp",
+          "str": "https://scrandle.com/media/o/str/b5abb216b5c7520607a39e3e59daaa1b.webp",
+          "dex": "https://scrandle.com/media/o/dex/b5abb216b5c7520607a39e3e59daaa1b.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 1022.3750940183194
+      },
+      {
+        "id": "100080",
+        "url": "",
+        "price": 7.6,
+        "rating": 30.38,
+        "year": 2025,
+        "title": "Smoked turkey leg",
+        "subtitle": "",
+        "club": "Climate Pledge Arena, Seattle",
+        "club_legacy": "Climate Pledge Arena, Seattle",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cc3d716f587f28c89cffb0f5ba48e78e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cc3d716f587f28c89cffb0f5ba48e78e.webp",
+          "str": "https://scrandle.com/media/o/str/cc3d716f587f28c89cffb0f5ba48e78e.webp",
+          "dex": "https://scrandle.com/media/o/dex/cc3d716f587f28c89cffb0f5ba48e78e.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 883.5541092069434
+      }
+    ],
+    [
+      {
+        "id": "100040",
+        "url": "",
+        "price": 5.0,
+        "rating": 9.45,
+        "year": 2025,
+        "title": "Burger",
+        "subtitle": "",
+        "club": "Banbury, Oxfordshire",
+        "club_legacy": "Banbury, Oxfordshire",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c6293ced6a8affbb5cb6cf200e56dd04.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c6293ced6a8affbb5cb6cf200e56dd04.webp",
+          "str": "https://scrandle.com/media/o/str/c6293ced6a8affbb5cb6cf200e56dd04.webp",
+          "dex": "https://scrandle.com/media/o/dex/c6293ced6a8affbb5cb6cf200e56dd04.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 687.323668325406
+      },
+      {
+        "id": "100036",
+        "url": "",
+        "price": 15.75,
+        "rating": 54.29,
+        "year": 2025,
+        "title": "Carne asada nacho helmet",
+        "subtitle": "",
+        "club": "Los Angeles, CA",
+        "club_legacy": "Los Angeles, CA",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4c6baa1f03733874ec230aa2e7e12f42.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4c6baa1f03733874ec230aa2e7e12f42.webp",
+          "str": "https://scrandle.com/media/o/str/4c6baa1f03733874ec230aa2e7e12f42.webp",
+          "dex": "https://scrandle.com/media/o/dex/4c6baa1f03733874ec230aa2e7e12f42.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 985.8256165296038
+      }
+    ],
+    [
+      {
+        "id": "100002",
+        "url": "",
+        "price": 10.5,
+        "rating": 62.88,
+        "year": 2025,
+        "title": "Philly cheesesteak hot dog",
+        "subtitle": "",
+        "club": "UBS Arena, NY",
+        "club_legacy": "UBS Arena, NY",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/46b7e06254d434dc17b123610c87cf7f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/46b7e06254d434dc17b123610c87cf7f.webp",
+          "str": "https://scrandle.com/media/o/str/46b7e06254d434dc17b123610c87cf7f.webp",
+          "dex": "https://scrandle.com/media/o/dex/46b7e06254d434dc17b123610c87cf7f.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1029.9985209195813
+      },
+      {
+        "id": "100064",
+        "url": "https://x.com/ArashMarkazi/status/1982829645352534029/photo/2",
+        "price": 113.0,
+        "rating": 45.62,
+        "year": 2025,
+        "title": "Tomahawk platter",
+        "subtitle": "With chimichurri, horseradish cream and smashed peewee potatoes",
+        "club": "Dodger Stadium",
+        "club_legacy": "Dodger Stadium",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/818c50478e9c871c81de046bcfe32d65.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/818c50478e9c871c81de046bcfe32d65.webp",
+          "str": "https://scrandle.com/media/o/str/818c50478e9c871c81de046bcfe32d65.webp",
+          "dex": "https://scrandle.com/media/o/dex/818c50478e9c871c81de046bcfe32d65.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 983.6084971399259
+      }
+    ]
+  ]
+}

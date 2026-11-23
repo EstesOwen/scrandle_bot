@@ -1,0 +1,545 @@
+{
+  "date_str": "2025-07-25",
+  "data": [
+    [
+      {
+        "id": "1500179050996076544",
+        "url": "https://twitter.com/FootyScran/status/1500179050996076544",
+        "price": 5.0,
+        "rating": 69.8,
+        "year": 2022,
+        "title": "Steak and ale pie",
+        "subtitle": "With mash, mushy peas and gravy",
+        "club": "Lewes F.C.",
+        "club_legacy": "Lewes FC",
+        "country": "ENG",
+        "images": [
+          "/static/FNG05A8XMAQbo4J.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/091be68d38b07160fb039dbfd16a9fe6.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/091be68d38b07160fb039dbfd16a9fe6.webp",
+          "str": "https://scrandle.com/media/o/str/091be68d38b07160fb039dbfd16a9fe6.webp",
+          "dex": "https://scrandle.com/media/o/dex/091be68d38b07160fb039dbfd16a9fe6.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 878.831233562686
+      },
+      {
+        "id": "1518566571513417729",
+        "url": "https://twitter.com/FootyScran/status/1518566571513417729",
+        "price": 5.0,
+        "rating": 62.0,
+        "year": 2022,
+        "title": "Pie and chips",
+        "subtitle": "With mushy peas and curry sauce",
+        "club": "Altrincham F.C.",
+        "club_legacy": "Altrincham FC",
+        "country": "ENG",
+        "images": [
+          "/static/FRMIPmjXEAAOrGV.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/22cb8b89e2a2fd07a8883a02338139fa.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/22cb8b89e2a2fd07a8883a02338139fa.webp",
+          "str": "https://scrandle.com/media/o/str/22cb8b89e2a2fd07a8883a02338139fa.webp",
+          "dex": "https://scrandle.com/media/o/dex/22cb8b89e2a2fd07a8883a02338139fa.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 886.3097805590136
+      }
+    ],
+    [
+      {
+        "id": "1534566612094828544",
+        "url": "https://twitter.com/FootyScran/status/1534566612094828544",
+        "price": 5.0,
+        "rating": 37.9,
+        "year": 2022,
+        "title": "Meat pie",
+        "subtitle": "With mash potato, mushy peas and gravy",
+        "club": "Stockport County F.C.",
+        "club_legacy": "Stockport County",
+        "country": "ENG",
+        "images": [
+          "/static/FUvgMs5WUAMyby2.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2eda03c1726cb0c26e48740e31d68504.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2eda03c1726cb0c26e48740e31d68504.webp",
+          "str": "https://scrandle.com/media/o/str/2eda03c1726cb0c26e48740e31d68504.webp",
+          "dex": "https://scrandle.com/media/o/dex/2eda03c1726cb0c26e48740e31d68504.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 780.8051556950618
+      },
+      {
+        "id": "1598363315176198144",
+        "url": "https://twitter.com/FootyScran/status/1598363315176198144",
+        "price": 5.5,
+        "rating": 67.3,
+        "year": 2022,
+        "title": "Pies, peas and gravy",
+        "subtitle": "With a sausage roll",
+        "club": "Barnoldswick Town",
+        "club_legacy": "Barnoldswick Town",
+        "country": "ENG",
+        "images": [
+          "/static/Fi6G9YDX0AAtlKd.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e2b3806619d989eab1d4dc41ddad3d85.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e2b3806619d989eab1d4dc41ddad3d85.webp",
+          "str": "https://scrandle.com/media/o/str/e2b3806619d989eab1d4dc41ddad3d85.webp",
+          "dex": "https://scrandle.com/media/o/dex/e2b3806619d989eab1d4dc41ddad3d85.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 845.8350348458451
+      }
+    ],
+    [
+      {
+        "id": "1711791644729577764",
+        "url": "https://twitter.com/FootyScran/status/1711791644729577764",
+        "price": 5.0,
+        "rating": 57.6,
+        "year": 2023,
+        "title": "Meatballs, chips, peas and gravy",
+        "subtitle": "",
+        "club": "Dafen AFC",
+        "club_legacy": "Dafen AFC",
+        "country": "WAL",
+        "images": [
+          "/static/F8GBbNqXYAAMlct.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/34ca94e88360978d5c7e53f1e899e128.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/34ca94e88360978d5c7e53f1e899e128.webp",
+          "str": "https://scrandle.com/media/o/str/34ca94e88360978d5c7e53f1e899e128.webp",
+          "dex": "https://scrandle.com/media/o/dex/34ca94e88360978d5c7e53f1e899e128.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 910.3151137823979
+      },
+      {
+        "id": "1519347927164112897",
+        "url": "https://twitter.com/FootyScran/status/1519347927164112897",
+        "price": 9.0,
+        "rating": 69.1,
+        "year": 2022,
+        "title": "Pie, mash, peas and gravy",
+        "subtitle": "",
+        "club": "AFC Wimbledon",
+        "club_legacy": "AFC Wimbledon",
+        "country": "ENG",
+        "images": [
+          "/static/FRXO4psWYAMSoEF.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8b1446f628311cdacc90762f41359bfa.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8b1446f628311cdacc90762f41359bfa.webp",
+          "str": "https://scrandle.com/media/o/str/8b1446f628311cdacc90762f41359bfa.webp",
+          "dex": "https://scrandle.com/media/o/dex/8b1446f628311cdacc90762f41359bfa.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 908.1908520948436
+      }
+    ],
+    [
+      {
+        "id": "1829228640736837887",
+        "url": "https://x.com/FootyScran/status/1829228640736837887",
+        "price": 4.25,
+        "rating": 46.8,
+        "year": 2024,
+        "title": "Wigan kebab",
+        "subtitle": "Pie and mushy peas on a roll",
+        "club": "Congleton Town F.C.",
+        "club_legacy": "Congleton Town",
+        "country": "ENG",
+        "images": [
+          "/static/GWK5wGWXMAADv89.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5e7c685472262b901a547bd1d01957dc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5e7c685472262b901a547bd1d01957dc.webp",
+          "str": "https://scrandle.com/media/o/str/5e7c685472262b901a547bd1d01957dc.webp",
+          "dex": "https://scrandle.com/media/o/dex/5e7c685472262b901a547bd1d01957dc.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 723.9358205745813
+      },
+      {
+        "id": "1703407009805046103",
+        "url": "https://twitter.com/FootyScran/status/1703407009805046103",
+        "price": 6.0,
+        "rating": 44.5,
+        "year": 2023,
+        "title": "Wigan kebab",
+        "subtitle": "With mushy peas and gravy",
+        "club": "Wigan Athletic F.C.",
+        "club_legacy": "Wigan Athletic",
+        "country": "ENG",
+        "images": [
+          "/static/F6O3pWRXoAAof5l.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/38a048d87c9bcb1381e0028370c9e361.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/38a048d87c9bcb1381e0028370c9e361.webp",
+          "str": "https://scrandle.com/media/o/str/38a048d87c9bcb1381e0028370c9e361.webp",
+          "dex": "https://scrandle.com/media/o/dex/38a048d87c9bcb1381e0028370c9e361.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 747.5552693494546
+      }
+    ],
+    [
+      {
+        "id": "1485196112117964806",
+        "url": "https://twitter.com/FootyScran/status/1485196112117964806",
+        "price": 2.8,
+        "rating": 21.1,
+        "year": 2022,
+        "title": "Steak pie, peas and gravy",
+        "subtitle": "With a pint",
+        "club": "F.C. United of Manchester",
+        "club_legacy": "FC United of Manchester",
+        "country": "ENG",
+        "images": [
+          "/static/FJx5_WFWYAI5QcF.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/236049e9186152620ecd36f1425f06c7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/236049e9186152620ecd36f1425f06c7.webp",
+          "str": "https://scrandle.com/media/o/str/236049e9186152620ecd36f1425f06c7.webp",
+          "dex": "https://scrandle.com/media/o/dex/236049e9186152620ecd36f1425f06c7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 764.2870939774768
+      },
+      {
+        "id": "1495846086275215362",
+        "url": "https://twitter.com/FootyScran/status/1495846086275215362",
+        "price": 1.5,
+        "rating": 42.0,
+        "year": 2022,
+        "title": "Cup of mushy peas",
+        "subtitle": "With added mint sauce",
+        "club": "Notts County F.C.",
+        "club_legacy": "Notts County",
+        "country": "ENG",
+        "images": [
+          "/static/FMJQFaAXsAEtqrs.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d31ae18d4ec2ce1136169406e1d8b4e2.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d31ae18d4ec2ce1136169406e1d8b4e2.webp",
+          "str": "https://scrandle.com/media/o/str/d31ae18d4ec2ce1136169406e1d8b4e2.webp",
+          "dex": "https://scrandle.com/media/o/dex/d31ae18d4ec2ce1136169406e1d8b4e2.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 647.6415850347342
+      }
+    ],
+    [
+      {
+        "id": "1622584076589797378",
+        "url": "https://twitter.com/FootyScran/status/1622584076589797378",
+        "price": 6.0,
+        "rating": 66.4,
+        "year": 2023,
+        "title": "Pie, chips, mushy peas and gravy",
+        "subtitle": "",
+        "club": "Altrincham F.C.",
+        "club_legacy": "Altrincham FC",
+        "country": "ENG",
+        "images": [
+          "/static/FoSTnb2XsAAw8iW.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/705904d69e54b584115d8c514f1cb988.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/705904d69e54b584115d8c514f1cb988.webp",
+          "str": "https://scrandle.com/media/o/str/705904d69e54b584115d8c514f1cb988.webp",
+          "dex": "https://scrandle.com/media/o/dex/705904d69e54b584115d8c514f1cb988.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 844.4425222389643
+      },
+      {
+        "id": "1662064343339397123",
+        "url": "https://twitter.com/FootyScran/status/1662064343339397123",
+        "price": 3.0,
+        "rating": 60.5,
+        "year": 2023,
+        "title": "Meat and potato pie",
+        "subtitle": "With mushy peas and gravy",
+        "club": "Chorley F.C.",
+        "club_legacy": "Chorley FC",
+        "country": "ENG",
+        "images": [
+          "/static/FxDWtbAWwAA0szA.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3d99037e525842a465d5c42f89a07f25.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3d99037e525842a465d5c42f89a07f25.webp",
+          "str": "https://scrandle.com/media/o/str/3d99037e525842a465d5c42f89a07f25.webp",
+          "dex": "https://scrandle.com/media/o/dex/3d99037e525842a465d5c42f89a07f25.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 820.7273406715178
+      }
+    ],
+    [
+      {
+        "id": "1756713694136852628",
+        "url": "https://x.com/FootyScran/status/1756713694136852628",
+        "price": 12.0,
+        "rating": 63.1,
+        "year": 2024,
+        "title": "Fish and chips",
+        "subtitle": "With mushy peas and curry sauce",
+        "club": "Brighton & Hove Albion F.C.",
+        "club_legacy": "Brighton and Hove Albion",
+        "country": "ENG",
+        "images": [
+          "/static/GGEZymaXUAAycz-.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ca561bae9e1881d3ba62847ffbe7f1cf.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ca561bae9e1881d3ba62847ffbe7f1cf.webp",
+          "str": "https://scrandle.com/media/o/str/ca561bae9e1881d3ba62847ffbe7f1cf.webp",
+          "dex": "https://scrandle.com/media/o/dex/ca561bae9e1881d3ba62847ffbe7f1cf.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 918.8308875641932
+      },
+      {
+        "id": "1491492031683825664",
+        "url": "https://twitter.com/FootyScran/status/1491492031683825664",
+        "price": 9.0,
+        "rating": 67.8,
+        "year": 2022,
+        "title": "Steak pie, mash, peas and gravy",
+        "subtitle": "",
+        "club": "AFC Wimbledon",
+        "club_legacy": "Wimbledon",
+        "country": "ENG",
+        "images": [
+          "/static/FLLYGFKXoAA7KNo.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/44884ced88179877703e7071829e09e0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/44884ced88179877703e7071829e09e0.webp",
+          "str": "https://scrandle.com/media/o/str/44884ced88179877703e7071829e09e0.webp",
+          "dex": "https://scrandle.com/media/o/dex/44884ced88179877703e7071829e09e0.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 885.0771176715982
+      }
+    ],
+    [
+      {
+        "id": "1487049124310667264",
+        "url": "https://twitter.com/FootyScran/status/1487049124310667264",
+        "price": 4.5,
+        "rating": 44.8,
+        "year": 2022,
+        "title": "Meatballs, chips, peas and gravy",
+        "subtitle": "",
+        "club": "Stourbridge F.C.",
+        "club_legacy": "Stourbridge",
+        "country": "ENG",
+        "images": [
+          "/static/FKMPS0NWQAk42Ur.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/709877c81666622aa73562a3ccf07590.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/709877c81666622aa73562a3ccf07590.webp",
+          "str": "https://scrandle.com/media/o/str/709877c81666622aa73562a3ccf07590.webp",
+          "dex": "https://scrandle.com/media/o/dex/709877c81666622aa73562a3ccf07590.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 952.2876650586561
+      },
+      {
+        "id": "1883247310228136309",
+        "url": "https://x.com/FootyScran/status/1883247310228136309",
+        "price": 5.5,
+        "rating": 65.6,
+        "year": 2025,
+        "title": "Steak pie, gravy and mushy peas",
+        "subtitle": "",
+        "club": "Wigan Athletic F.C.",
+        "club_legacy": "Wigan Athletic",
+        "country": "ENG",
+        "images": [
+          "/static/GiKjcjnWoAAWvYj.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8b8a6873e3c31ca3735e2b607ecd085b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8b8a6873e3c31ca3735e2b607ecd085b.webp",
+          "str": "https://scrandle.com/media/o/str/8b8a6873e3c31ca3735e2b607ecd085b.webp",
+          "dex": "https://scrandle.com/media/o/dex/8b8a6873e3c31ca3735e2b607ecd085b.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 861.7964839224702
+      }
+    ],
+    [
+      {
+        "id": "1520364015309971456",
+        "url": "https://twitter.com/FootyScran/status/1520364015309971456",
+        "price": 3.0,
+        "rating": 22.9,
+        "year": 2022,
+        "title": "Jacket potato",
+        "subtitle": "With beans and mushy peas",
+        "club": "Burton Albion",
+        "club_legacy": "Burton Albion",
+        "country": "ENG",
+        "images": [
+          "/static/FRlrAwrWUAAEsb5.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d4a651a4f7605893b9797785d74b897c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d4a651a4f7605893b9797785d74b897c.webp",
+          "str": "https://scrandle.com/media/o/str/d4a651a4f7605893b9797785d74b897c.webp",
+          "dex": "https://scrandle.com/media/o/dex/d4a651a4f7605893b9797785d74b897c.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 819.8494531945175
+      },
+      {
+        "id": "1507055137000497156",
+        "url": "https://twitter.com/FootyScran/status/1507055137000497156",
+        "price": 4.0,
+        "rating": 24.7,
+        "year": 2022,
+        "title": "Pie, mushy peas and gravy",
+        "subtitle": "",
+        "club": "Bacup Borough",
+        "club_legacy": "Bacup Borough",
+        "country": "ENG",
+        "images": [
+          "/static/FOoiqCxXMAksiUF.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9204c1d68c1fd62a40c7905e75ff3385.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9204c1d68c1fd62a40c7905e75ff3385.webp",
+          "str": "https://scrandle.com/media/o/str/9204c1d68c1fd62a40c7905e75ff3385.webp",
+          "dex": "https://scrandle.com/media/o/dex/9204c1d68c1fd62a40c7905e75ff3385.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 748.9375810744715
+      }
+    ],
+    [
+      {
+        "id": "1702728731981168941",
+        "url": "https://twitter.com/FootyScran/status/1702728731981168941",
+        "price": 4.5,
+        "rating": 35.3,
+        "year": 2023,
+        "title": "Steak and kidney pie",
+        "subtitle": "With mushy peas and gravy",
+        "club": "Rotherham United F.C.",
+        "club_legacy": "Rotherham United",
+        "country": "ENG",
+        "images": [
+          "/static/F6FOwYjW0AAibPe.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/34a03750e20817cb6523cf797ec469e4.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/34a03750e20817cb6523cf797ec469e4.webp",
+          "str": "https://scrandle.com/media/o/str/34a03750e20817cb6523cf797ec469e4.webp",
+          "dex": "https://scrandle.com/media/o/dex/34a03750e20817cb6523cf797ec469e4.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 696.0528385288237
+      },
+      {
+        "id": "1620142740142178307",
+        "url": "https://twitter.com/FootyScran/status/1620142740142178307",
+        "price": 6.5,
+        "rating": 51.5,
+        "year": 2023,
+        "title": "Meatballs, chips, gravy and mushy peas",
+        "subtitle": "",
+        "club": "Coalville Town F.C.",
+        "club_legacy": "Coalville Town",
+        "country": "ENG",
+        "images": [
+          "/static/FnvnNHXWIAYtXde.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d677b4ceecc8849230376fd9cff53b8f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d677b4ceecc8849230376fd9cff53b8f.webp",
+          "str": "https://scrandle.com/media/o/str/d677b4ceecc8849230376fd9cff53b8f.webp",
+          "dex": "https://scrandle.com/media/o/dex/d677b4ceecc8849230376fd9cff53b8f.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 896.9523493605344
+      }
+    ]
+  ]
+}

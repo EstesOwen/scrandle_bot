@@ -1,0 +1,545 @@
+{
+  "date_str": "2026-10-30",
+  "data": [
+    [
+      {
+        "id": "100847",
+        "url": "",
+        "price": null,
+        "rating": 38.58,
+        "year": 2026,
+        "title": "Cheeseburger",
+        "subtitle": "",
+        "club": "Raccoon City outskirts",
+        "club_legacy": "Raccoon City outskirts",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/137b3ffa3ff816a6a118c890ae60315a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/137b3ffa3ff816a6a118c890ae60315a.webp",
+          "str": "https://scrandle.com/media/o/str/137b3ffa3ff816a6a118c890ae60315a.webp",
+          "dex": "https://scrandle.com/media/o/dex/137b3ffa3ff816a6a118c890ae60315a.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 992.6904617111849
+      },
+      {
+        "id": "100848",
+        "url": "",
+        "price": 0.0,
+        "rating": 61.42,
+        "year": 2026,
+        "title": "Ciorba de legume",
+        "subtitle": "Free, from wife",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "ROU",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ee64a4e064baf02cee29c1818e700216.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ee64a4e064baf02cee29c1818e700216.webp",
+          "str": "https://scrandle.com/media/o/str/ee64a4e064baf02cee29c1818e700216.webp",
+          "dex": "https://scrandle.com/media/o/dex/ee64a4e064baf02cee29c1818e700216.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom",
+        "elo": 1007.3095382888151
+      }
+    ],
+    [
+      {
+        "id": "100849",
+        "url": "",
+        "price": null,
+        "rating": 95.75,
+        "year": 2026,
+        "title": "Bread",
+        "subtitle": "",
+        "club": "Central Square Shopping Center",
+        "club_legacy": "Central Square Shopping Center",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/dd68ce4cd6cc389ee5d47553388dfb9f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/dd68ce4cd6cc389ee5d47553388dfb9f.webp",
+          "str": "https://scrandle.com/media/o/str/dd68ce4cd6cc389ee5d47553388dfb9f.webp",
+          "dex": "https://scrandle.com/media/o/dex/dd68ce4cd6cc389ee5d47553388dfb9f.webp"
+        },
+        "rating_source": "live",
+        "image_position": "right",
+        "elo": 1029.2781751401508
+      },
+      {
+        "id": "100850",
+        "url": "",
+        "price": null,
+        "rating": 4.25,
+        "year": 2026,
+        "title": "Bread",
+        "subtitle": "",
+        "club": "Gorkhon area",
+        "club_legacy": "Gorkhon area",
+        "country": "MNG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/873a5029e80d0626c9ae5cdc300d0443.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/873a5029e80d0626c9ae5cdc300d0443.webp",
+          "str": "https://scrandle.com/media/o/str/873a5029e80d0626c9ae5cdc300d0443.webp",
+          "dex": "https://scrandle.com/media/o/dex/873a5029e80d0626c9ae5cdc300d0443.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 970.7218248598492
+      }
+    ],
+    [
+      {
+        "id": "100851",
+        "url": "",
+        "price": null,
+        "rating": 4.69,
+        "year": 2026,
+        "title": "Moldy bread",
+        "subtitle": "",
+        "club": "Prehevil",
+        "club_legacy": "Prehevil",
+        "country": "CZE",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3dbbcf4eaca00a55adc0ee9c61eceb87.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3dbbcf4eaca00a55adc0ee9c61eceb87.webp",
+          "str": "https://scrandle.com/media/o/str/3dbbcf4eaca00a55adc0ee9c61eceb87.webp",
+          "dex": "https://scrandle.com/media/o/dex/3dbbcf4eaca00a55adc0ee9c61eceb87.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 971.0039602992226
+      },
+      {
+        "id": "100852",
+        "url": "",
+        "price": null,
+        "rating": 95.31,
+        "year": 2026,
+        "title": "Grilled radroach",
+        "subtitle": "",
+        "club": "The Commonwealth",
+        "club_legacy": "The Commonwealth",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3c3590e809fd291c489cf3ade1de03b2.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3c3590e809fd291c489cf3ade1de03b2.webp",
+          "str": "https://scrandle.com/media/o/str/3c3590e809fd291c489cf3ade1de03b2.webp",
+          "dex": "https://scrandle.com/media/o/dex/3c3590e809fd291c489cf3ade1de03b2.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1028.9960397007774
+      }
+    ],
+    [
+      {
+        "id": "100853",
+        "url": "",
+        "price": null,
+        "rating": 25.08,
+        "year": 2026,
+        "title": "Chicken Egg",
+        "subtitle": "Restores health by a small degree.",
+        "club": "Valdelobos",
+        "club_legacy": "Valdelobos",
+        "country": "ESP",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e11c36e83badee1bb52abb8a9ac7ad80.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e11c36e83badee1bb52abb8a9ac7ad80.webp",
+          "str": "https://scrandle.com/media/o/str/e11c36e83badee1bb52abb8a9ac7ad80.webp",
+          "dex": "https://scrandle.com/media/o/dex/e11c36e83badee1bb52abb8a9ac7ad80.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 984.048319223724
+      },
+      {
+        "id": "100854",
+        "url": "",
+        "price": null,
+        "rating": 74.92,
+        "year": 2026,
+        "title": "Brown Chicken Egg",
+        "subtitle": "Can be used to restore some health.",
+        "club": "Valdelobos",
+        "club_legacy": "Valdelobos",
+        "country": "ESP",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/715a7f93802b603b1f533ed529315f6a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/715a7f93802b603b1f533ed529315f6a.webp",
+          "str": "https://scrandle.com/media/o/str/715a7f93802b603b1f533ed529315f6a.webp",
+          "dex": "https://scrandle.com/media/o/dex/715a7f93802b603b1f533ed529315f6a.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1015.951680776276
+      }
+    ],
+    [
+      {
+        "id": "100855",
+        "url": "",
+        "price": null,
+        "rating": 28.85,
+        "year": 2026,
+        "title": "Blood Vial",
+        "subtitle": "",
+        "club": "Yharnam",
+        "club_legacy": "Yharnam",
+        "country": "ENG",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1068bb08bd84821ae7f0b8b2228b8f38.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1068bb08bd84821ae7f0b8b2228b8f38.webp",
+          "str": "https://scrandle.com/media/o/str/1068bb08bd84821ae7f0b8b2228b8f38.webp",
+          "dex": "https://scrandle.com/media/o/dex/1068bb08bd84821ae7f0b8b2228b8f38.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 986.4669745031118
+      },
+      {
+        "id": "100856",
+        "url": "",
+        "price": null,
+        "rating": 71.15,
+        "year": 2026,
+        "title": "SoulStorm Brew",
+        "subtitle": "",
+        "club": "SoulStorm Brewery",
+        "club_legacy": "SoulStorm Brewery",
+        "country": "UNK",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cbbdfc678a4536a171fec601e096ae1a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cbbdfc678a4536a171fec601e096ae1a.webp",
+          "str": "https://scrandle.com/media/o/str/cbbdfc678a4536a171fec601e096ae1a.webp",
+          "dex": "https://scrandle.com/media/o/dex/cbbdfc678a4536a171fec601e096ae1a.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1013.5330254968882
+      }
+    ],
+    [
+      {
+        "id": "100857",
+        "url": "",
+        "price": 22.6,
+        "rating": 52.18,
+        "year": 2026,
+        "title": "Small Hassy",
+        "subtitle": "",
+        "club": "Dinosaur Island",
+        "club_legacy": "Dinosaur Island",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f0c18fe539ed6484dd22f50a9fc898c3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f0c18fe539ed6484dd22f50a9fc898c3.webp",
+          "str": "https://scrandle.com/media/o/str/f0c18fe539ed6484dd22f50a9fc898c3.webp",
+          "dex": "https://scrandle.com/media/o/dex/f0c18fe539ed6484dd22f50a9fc898c3.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1001.3962687327964
+      },
+      {
+        "id": "100858",
+        "url": "",
+        "price": null,
+        "rating": 47.82,
+        "year": 2026,
+        "title": "Health drink",
+        "subtitle": "Restores energy by providing nourishment.",
+        "club": "Silent Hill",
+        "club_legacy": "Silent Hill",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ae58326ce4f290f99418d3e9db5517bc.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ae58326ce4f290f99418d3e9db5517bc.webp",
+          "str": "https://scrandle.com/media/o/str/ae58326ce4f290f99418d3e9db5517bc.webp",
+          "dex": "https://scrandle.com/media/o/dex/ae58326ce4f290f99418d3e9db5517bc.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 998.6037312672036
+      }
+    ],
+    [
+      {
+        "id": "100859",
+        "url": "",
+        "price": null,
+        "rating": 48.19,
+        "year": 2026,
+        "title": "Tofu",
+        "subtitle": "Sharer size",
+        "club": "Raccoon City",
+        "club_legacy": "Raccoon City",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d5fc8ec73391c9b0fc956f6685bcf81c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d5fc8ec73391c9b0fc956f6685bcf81c.webp",
+          "str": "https://scrandle.com/media/o/str/d5fc8ec73391c9b0fc956f6685bcf81c.webp",
+          "dex": "https://scrandle.com/media/o/dex/d5fc8ec73391c9b0fc956f6685bcf81c.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 998.8417036196762
+      },
+      {
+        "id": "100860",
+        "url": "",
+        "price": null,
+        "rating": 51.81,
+        "year": 2026,
+        "title": "Sinner's Sandwich",
+        "subtitle": "Turkey, strawberry jam, cereal",
+        "club": "Greenvale",
+        "club_legacy": "Greenvale",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b962e6d54969054945c8bb7153798d27.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b962e6d54969054945c8bb7153798d27.webp",
+          "str": "https://scrandle.com/media/o/str/b962e6d54969054945c8bb7153798d27.webp",
+          "dex": "https://scrandle.com/media/o/dex/b962e6d54969054945c8bb7153798d27.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1001.1582963803238
+      }
+    ],
+    [
+      {
+        "id": "100861",
+        "url": "",
+        "price": null,
+        "rating": 18.65,
+        "year": 2026,
+        "title": "Chicken",
+        "subtitle": "Free, from a wall",
+        "club": "Dracula's castle",
+        "club_legacy": "Dracula's castle",
+        "country": "ROU",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f44093052d2d4896db03ca9a0368ad0b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f44093052d2d4896db03ca9a0368ad0b.webp",
+          "str": "https://scrandle.com/media/o/str/f44093052d2d4896db03ca9a0368ad0b.webp",
+          "dex": "https://scrandle.com/media/o/dex/f44093052d2d4896db03ca9a0368ad0b.webp"
+        },
+        "rating_source": "live",
+        "image_position": "bottom right",
+        "elo": 979.9341743238333
+      },
+      {
+        "id": "100862",
+        "url": "",
+        "price": null,
+        "rating": 81.35,
+        "year": 2026,
+        "title": "Golden Brown Pizza",
+        "subtitle": "",
+        "club": "Willamette Parkview Mall",
+        "club_legacy": "Willamette Parkview Mall",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4af6e381f49542b5ecf187de97c08ca8.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4af6e381f49542b5ecf187de97c08ca8.webp",
+          "str": "https://scrandle.com/media/o/str/4af6e381f49542b5ecf187de97c08ca8.webp",
+          "dex": "https://scrandle.com/media/o/dex/4af6e381f49542b5ecf187de97c08ca8.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1020.0658256761667
+      }
+    ],
+    [
+      {
+        "id": "100863",
+        "url": "",
+        "price": null,
+        "rating": 68.18,
+        "year": 2026,
+        "title": "Diet sausage",
+        "subtitle": "",
+        "club": "Zone of Alienation",
+        "club_legacy": "Zone of Alienation",
+        "country": "UKR",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e7c0460d91097bbe78c02dcf2a0a0e63.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e7c0460d91097bbe78c02dcf2a0a0e63.webp",
+          "str": "https://scrandle.com/media/o/str/e7c0460d91097bbe78c02dcf2a0a0e63.webp",
+          "dex": "https://scrandle.com/media/o/dex/e7c0460d91097bbe78c02dcf2a0a0e63.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1011.6383830832488
+      },
+      {
+        "id": "100864",
+        "url": "",
+        "price": null,
+        "rating": 31.82,
+        "year": 2026,
+        "title": "Jar of DevilDog mayo",
+        "subtitle": "",
+        "club": "Streets of Tarkov",
+        "club_legacy": "Streets of Tarkov",
+        "country": "RUS",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/fd140310a5cb5d76139c5cd071043971.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/fd140310a5cb5d76139c5cd071043971.webp",
+          "str": "https://scrandle.com/media/o/str/fd140310a5cb5d76139c5cd071043971.webp",
+          "dex": "https://scrandle.com/media/o/dex/fd140310a5cb5d76139c5cd071043971.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 988.3616169167512
+      }
+    ],
+    [
+      {
+        "id": "100865",
+        "url": "",
+        "price": null,
+        "rating": 55.83,
+        "year": 2026,
+        "title": "Cooked Human Steak",
+        "subtitle": "",
+        "club": "Chernarus",
+        "club_legacy": "Chernarus",
+        "country": "CZE",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c3cdd8be914acb7eeb528f32ba3cdaff.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c3cdd8be914acb7eeb528f32ba3cdaff.webp",
+          "str": "https://scrandle.com/media/o/str/c3cdd8be914acb7eeb528f32ba3cdaff.webp",
+          "dex": "https://scrandle.com/media/o/dex/c3cdd8be914acb7eeb528f32ba3cdaff.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 1003.7313513222384
+      },
+      {
+        "id": "100866",
+        "url": "",
+        "price": null,
+        "rating": 44.17,
+        "year": 2026,
+        "title": "Meat stew",
+        "subtitle": "",
+        "club": "Dulvey, LA",
+        "club_legacy": "Dulvey, LA",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c1474aaf226a6e04e1a5101fea63180b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c1474aaf226a6e04e1a5101fea63180b.webp",
+          "str": "https://scrandle.com/media/o/str/c1474aaf226a6e04e1a5101fea63180b.webp",
+          "dex": "https://scrandle.com/media/o/dex/c1474aaf226a6e04e1a5101fea63180b.webp"
+        },
+        "rating_source": "live",
+        "image_position": "center",
+        "elo": 996.2686486777616
+      }
+    ]
+  ]
+}

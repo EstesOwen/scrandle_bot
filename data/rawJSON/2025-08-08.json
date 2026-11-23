@@ -1,0 +1,545 @@
+{
+  "date_str": "2025-08-08",
+  "data": [
+    [
+      {
+        "id": "1687856108495335424",
+        "url": "https://twitter.com/FootyScran/status/1687856108495335424",
+        "price": 3.5,
+        "rating": 19.9,
+        "year": 2023,
+        "title": "Cheese panini",
+        "subtitle": "",
+        "club": "Manchester United F.C.",
+        "club_legacy": "Manchester United",
+        "country": "ENG",
+        "images": [
+          "/static/F2x4LyFXwAAVRLS.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/dc187f56440877ddfa2fb2f1e6068b87.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/dc187f56440877ddfa2fb2f1e6068b87.webp",
+          "str": "https://scrandle.com/media/o/str/dc187f56440877ddfa2fb2f1e6068b87.webp",
+          "dex": "https://scrandle.com/media/o/dex/dc187f56440877ddfa2fb2f1e6068b87.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 706.286085688504
+      },
+      {
+        "id": "1686012837167054848",
+        "url": "https://twitter.com/FootyScran/status/1686012837167054848",
+        "price": 7.2,
+        "rating": 10.9,
+        "year": 2023,
+        "title": "Sausage and bread",
+        "subtitle": "",
+        "club": "Servette FC",
+        "club_legacy": "Servette FC",
+        "country": "SUI",
+        "images": [
+          "/static/F2XrvLCWcAArVZO.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/375318da7b0d9593197e9a4756fc8fa7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/375318da7b0d9593197e9a4756fc8fa7.webp",
+          "str": "https://scrandle.com/media/o/str/375318da7b0d9593197e9a4756fc8fa7.webp",
+          "dex": "https://scrandle.com/media/o/dex/375318da7b0d9593197e9a4756fc8fa7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 754.4654083856035
+      }
+    ],
+    [
+      {
+        "id": "1530256742751293440",
+        "url": "https://twitter.com/FootyScran/status/1530256742751293440",
+        "price": 1.6,
+        "rating": 82.0,
+        "year": 2022,
+        "title": "Coxinha",
+        "subtitle": "Chicken croquette",
+        "club": "Club Athletico Paranaense",
+        "club_legacy": "Athletico Paranaense",
+        "country": "BRA",
+        "images": [
+          "/static/FTyQZUBWQAEjluj.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/76cc160d463539f46fd475234538ee1a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/76cc160d463539f46fd475234538ee1a.webp",
+          "str": "https://scrandle.com/media/o/str/76cc160d463539f46fd475234538ee1a.webp",
+          "dex": "https://scrandle.com/media/o/dex/76cc160d463539f46fd475234538ee1a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 971.4563362516076
+      },
+      {
+        "id": "1815485229194187174",
+        "url": "https://x.com/FootyScran/status/1815485229194187174",
+        "price": 1.3,
+        "rating": 83.7,
+        "year": 2024,
+        "title": "Chicken coxinha",
+        "subtitle": "",
+        "club": "Ulrico Mursa Stadium",
+        "club_legacy": "Ulrico Mursa Stadium",
+        "country": "BRA",
+        "images": [
+          "/static/GTHmL-GXcAEkx7Z.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6a8dafab1e3a3b5d67e31efd00c1a9f1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6a8dafab1e3a3b5d67e31efd00c1a9f1.webp",
+          "str": "https://scrandle.com/media/o/str/6a8dafab1e3a3b5d67e31efd00c1a9f1.webp",
+          "dex": "https://scrandle.com/media/o/dex/6a8dafab1e3a3b5d67e31efd00c1a9f1.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 880.739425570147
+      }
+    ],
+    [
+      {
+        "id": "1687856108495335424",
+        "url": "https://twitter.com/FootyScran/status/1687856108495335424",
+        "price": 3.5,
+        "rating": 19.9,
+        "year": 2023,
+        "title": "Cheese panini",
+        "subtitle": "",
+        "club": "Manchester United F.C.",
+        "club_legacy": "Manchester United",
+        "country": "ENG",
+        "images": [
+          "/static/F2x4LyFXwAAVRLS.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/dc187f56440877ddfa2fb2f1e6068b87.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/dc187f56440877ddfa2fb2f1e6068b87.webp",
+          "str": "https://scrandle.com/media/o/str/dc187f56440877ddfa2fb2f1e6068b87.webp",
+          "dex": "https://scrandle.com/media/o/dex/dc187f56440877ddfa2fb2f1e6068b87.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 706.286085688504
+      },
+      {
+        "id": "1557726444796919811",
+        "url": "https://twitter.com/FootyScran/status/1557726444796919811",
+        "price": 4.0,
+        "rating": 17.7,
+        "year": 2022,
+        "title": "Cheese and onion panini",
+        "subtitle": "",
+        "club": "Manchester United F.C.",
+        "club_legacy": "Manchester United",
+        "country": "ENG",
+        "images": [
+          "/static/FZ4n77naAAATShW.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c9fe0a39a6352f1f051d03eb2f319174.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c9fe0a39a6352f1f051d03eb2f319174.webp",
+          "str": "https://scrandle.com/media/o/str/c9fe0a39a6352f1f051d03eb2f319174.webp",
+          "dex": "https://scrandle.com/media/o/dex/c9fe0a39a6352f1f051d03eb2f319174.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 916.7279727887791
+      }
+    ],
+    [
+      {
+        "id": "1502651036607078405",
+        "url": "https://twitter.com/FootyScran/status/1502651036607078405",
+        "price": 3.0,
+        "rating": 44.5,
+        "year": 2022,
+        "title": "Fish finger sandwich",
+        "subtitle": "",
+        "club": "Holyport F.C.",
+        "club_legacy": "Holyport FC",
+        "country": "ENG",
+        "images": [
+          "/static/FNp9JYEXsAA6KDw.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/fbf8c94b520bb69a4c5601b8aaeb516b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/fbf8c94b520bb69a4c5601b8aaeb516b.webp",
+          "str": "https://scrandle.com/media/o/str/fbf8c94b520bb69a4c5601b8aaeb516b.webp",
+          "dex": "https://scrandle.com/media/o/dex/fbf8c94b520bb69a4c5601b8aaeb516b.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 841.8018979005076
+      },
+      {
+        "id": "1488242848461996032",
+        "url": "https://twitter.com/FootyScran/status/1488242848461996032",
+        "price": 4.0,
+        "rating": 51.3,
+        "year": 2022,
+        "title": "Fish finger sandwich",
+        "subtitle": "",
+        "club": "York City F.C.",
+        "club_legacy": "York City",
+        "country": "ENG",
+        "images": [
+          "/static/FKdM-tWWUAAaWzp.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f1c1b8a6e0b640ba2d3f175bc3c6f61b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f1c1b8a6e0b640ba2d3f175bc3c6f61b.webp",
+          "str": "https://scrandle.com/media/o/str/f1c1b8a6e0b640ba2d3f175bc3c6f61b.webp",
+          "dex": "https://scrandle.com/media/o/dex/f1c1b8a6e0b640ba2d3f175bc3c6f61b.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 853.368270350929
+      }
+    ],
+    [
+      {
+        "id": "1687856108495335424",
+        "url": "https://twitter.com/FootyScran/status/1687856108495335424",
+        "price": 3.5,
+        "rating": 19.9,
+        "year": 2023,
+        "title": "Cheese panini",
+        "subtitle": "",
+        "club": "Manchester United F.C.",
+        "club_legacy": "Manchester United",
+        "country": "ENG",
+        "images": [
+          "/static/F2x4LyFXwAAVRLS.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/dc187f56440877ddfa2fb2f1e6068b87.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/dc187f56440877ddfa2fb2f1e6068b87.webp",
+          "str": "https://scrandle.com/media/o/str/dc187f56440877ddfa2fb2f1e6068b87.webp",
+          "dex": "https://scrandle.com/media/o/dex/dc187f56440877ddfa2fb2f1e6068b87.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 706.286085688504
+      },
+      {
+        "id": "1491474006427508741",
+        "url": "https://twitter.com/FootyScran/status/1491474006427508741",
+        "price": 12.0,
+        "rating": 17.3,
+        "year": 2022,
+        "title": "Beef kafta",
+        "subtitle": "",
+        "club": "USA v Honduras",
+        "club_legacy": "USA v Honduras",
+        "country": "USA",
+        "images": [
+          "/static/FLLHrWdXsAAKxxS.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6cf9066e819f29bd9147949bae073c9b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6cf9066e819f29bd9147949bae073c9b.webp",
+          "str": "https://scrandle.com/media/o/str/6cf9066e819f29bd9147949bae073c9b.webp",
+          "dex": "https://scrandle.com/media/o/dex/6cf9066e819f29bd9147949bae073c9b.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 907.639691624797
+      }
+    ],
+    [
+      {
+        "id": "1789227726961881285",
+        "url": "https://x.com/FootyScran/status/1789227726961881285",
+        "price": 2.1,
+        "rating": 29.2,
+        "year": 2024,
+        "title": "Mixed worms and insects",
+        "subtitle": "",
+        "club": "BG Pathum United F.C.",
+        "club_legacy": "Bangkok Glass FC",
+        "country": "THA",
+        "images": [
+          "/static/GNSdIT6XoAAWQUh.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f92d7bd071171cea012f7ca30c471161.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f92d7bd071171cea012f7ca30c471161.webp",
+          "str": "https://scrandle.com/media/o/str/f92d7bd071171cea012f7ca30c471161.webp",
+          "dex": "https://scrandle.com/media/o/dex/f92d7bd071171cea012f7ca30c471161.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 682.3649945626125
+      },
+      {
+        "id": "1727690571857215779",
+        "url": "https://twitter.com/FootyScran/status/1727690571857215779",
+        "price": 2.5,
+        "rating": 52.1,
+        "year": 2023,
+        "title": "Malang Meatball",
+        "subtitle": "",
+        "club": "Jakarta",
+        "club_legacy": "Jakarta",
+        "country": "IDN",
+        "images": [
+          "/static/F_n9akfXkAAPvfX.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f999f5903af1c2bc14ab4dd381a11635.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f999f5903af1c2bc14ab4dd381a11635.webp",
+          "str": "https://scrandle.com/media/o/str/f999f5903af1c2bc14ab4dd381a11635.webp",
+          "dex": "https://scrandle.com/media/o/dex/f999f5903af1c2bc14ab4dd381a11635.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 829.9301884761103
+      }
+    ],
+    [
+      {
+        "id": "1687856108495335424",
+        "url": "https://twitter.com/FootyScran/status/1687856108495335424",
+        "price": 3.5,
+        "rating": 19.9,
+        "year": 2023,
+        "title": "Cheese panini",
+        "subtitle": "",
+        "club": "Manchester United F.C.",
+        "club_legacy": "Manchester United",
+        "country": "ENG",
+        "images": [
+          "/static/F2x4LyFXwAAVRLS.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/dc187f56440877ddfa2fb2f1e6068b87.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/dc187f56440877ddfa2fb2f1e6068b87.webp",
+          "str": "https://scrandle.com/media/o/str/dc187f56440877ddfa2fb2f1e6068b87.webp",
+          "dex": "https://scrandle.com/media/o/dex/dc187f56440877ddfa2fb2f1e6068b87.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 706.286085688504
+      },
+      {
+        "id": "1478055197712826369",
+        "url": "https://twitter.com/FootyScran/status/1478055197712826369",
+        "price": 8.0,
+        "rating": 18.7,
+        "year": 2022,
+        "title": "Pork and stuffing roll",
+        "subtitle": "With crackling",
+        "club": "Reading F.C.",
+        "club_legacy": "Reading FC",
+        "country": "ENG",
+        "images": [
+          "/static/FIMbXfLXsAA44os.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9468734653966a8e1d01a5610edec891.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9468734653966a8e1d01a5610edec891.webp",
+          "str": "https://scrandle.com/media/o/str/9468734653966a8e1d01a5610edec891.webp",
+          "dex": "https://scrandle.com/media/o/dex/9468734653966a8e1d01a5610edec891.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 937.6595456859943
+      }
+    ],
+    [
+      {
+        "id": "1596550519484743681",
+        "url": "https://twitter.com/FootyScran/status/1596550519484743681",
+        "price": 3.5,
+        "rating": 13.8,
+        "year": 2022,
+        "title": "Cheesy chips",
+        "subtitle": "",
+        "club": "Cambridge United F.C.",
+        "club_legacy": "Cambridge United",
+        "country": "ENG",
+        "images": [
+          "/static/FigWO2zWIAIS2D8.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3489f942bcc18a07294e17d886a195c3.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3489f942bcc18a07294e17d886a195c3.webp",
+          "str": "https://scrandle.com/media/o/str/3489f942bcc18a07294e17d886a195c3.webp",
+          "dex": "https://scrandle.com/media/o/dex/3489f942bcc18a07294e17d886a195c3.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 755.3268022280292
+      },
+      {
+        "id": "1513913124184858625",
+        "url": "https://twitter.com/FootyScran/status/1513913124184858625",
+        "price": 3.0,
+        "rating": 26.1,
+        "year": 2022,
+        "title": "Cheesy chips",
+        "subtitle": "",
+        "club": "AFC Telford United",
+        "club_legacy": "Telford United",
+        "country": "ENG",
+        "images": [
+          "/static/FQJ_9cXXoAk9QJO.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1606f98ab7a6d0a19923d1f584633d82.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1606f98ab7a6d0a19923d1f584633d82.webp",
+          "str": "https://scrandle.com/media/o/str/1606f98ab7a6d0a19923d1f584633d82.webp",
+          "dex": "https://scrandle.com/media/o/dex/1606f98ab7a6d0a19923d1f584633d82.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 760.0546401741367
+      }
+    ],
+    [
+      {
+        "id": "1486385470795833345",
+        "url": "https://twitter.com/FootyScran/status/1486385470795833345",
+        "price": 3.0,
+        "rating": 59.2,
+        "year": 2022,
+        "title": "Macaroni pie",
+        "subtitle": "",
+        "club": "St Mirren F.C.",
+        "club_legacy": "St Mirren",
+        "country": "SCO",
+        "images": [
+          "/static/FKCzr9PXsAYX4xa.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8f509ce099f167b28d7c71a847575dc4.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8f509ce099f167b28d7c71a847575dc4.webp",
+          "str": "https://scrandle.com/media/o/str/8f509ce099f167b28d7c71a847575dc4.webp",
+          "dex": "https://scrandle.com/media/o/dex/8f509ce099f167b28d7c71a847575dc4.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 863.4501108641764
+      },
+      {
+        "id": "1747956064287428748",
+        "url": "https://twitter.com/FootyScran/status/1747956064287428748",
+        "price": 2.0,
+        "rating": 74.1,
+        "year": 2024,
+        "title": "Macaroni cheese pie",
+        "subtitle": "",
+        "club": "Annan Athletic F.C.",
+        "club_legacy": "Annan Athletic",
+        "country": "SCO",
+        "images": [
+          "/static/GEH8xKnWYAAK4FQ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/45beb562ec3614014a243e3b15b6d6c0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/45beb562ec3614014a243e3b15b6d6c0.webp",
+          "str": "https://scrandle.com/media/o/str/45beb562ec3614014a243e3b15b6d6c0.webp",
+          "dex": "https://scrandle.com/media/o/dex/45beb562ec3614014a243e3b15b6d6c0.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 928.6806230284576
+      }
+    ],
+    [
+      {
+        "id": "1687856108495335424",
+        "url": "https://twitter.com/FootyScran/status/1687856108495335424",
+        "price": 3.5,
+        "rating": 19.9,
+        "year": 2023,
+        "title": "Cheese panini",
+        "subtitle": "",
+        "club": "Manchester United F.C.",
+        "club_legacy": "Manchester United",
+        "country": "ENG",
+        "images": [
+          "/static/F2x4LyFXwAAVRLS.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/dc187f56440877ddfa2fb2f1e6068b87.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/dc187f56440877ddfa2fb2f1e6068b87.webp",
+          "str": "https://scrandle.com/media/o/str/dc187f56440877ddfa2fb2f1e6068b87.webp",
+          "dex": "https://scrandle.com/media/o/dex/dc187f56440877ddfa2fb2f1e6068b87.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 706.286085688504
+      },
+      {
+        "id": "1898102452383346823",
+        "url": "https://x.com/FootyScran/status/1898102452383346823",
+        "price": 9.8,
+        "rating": 22.3,
+        "year": 2025,
+        "title": "Cheese sandwich",
+        "subtitle": "With a pint",
+        "club": "Grenoble Foot 38",
+        "club_legacy": "Grenoble Foot 38",
+        "country": "FRA",
+        "images": [
+          "/static/GldqGd3WUAAqMIT.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ae346b8a6a0b90b8d5225960bac44c3f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ae346b8a6a0b90b8d5225960bac44c3f.webp",
+          "str": "https://scrandle.com/media/o/str/ae346b8a6a0b90b8d5225960bac44c3f.webp",
+          "dex": "https://scrandle.com/media/o/dex/ae346b8a6a0b90b8d5225960bac44c3f.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 699.1085873467821
+      }
+    ]
+  ]
+}

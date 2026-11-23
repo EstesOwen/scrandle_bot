@@ -1,0 +1,545 @@
+{
+  "date_str": "2025-09-05",
+  "data": [
+    [
+      {
+        "id": "1642940197590515736",
+        "url": "https://twitter.com/FootyScran/status/1642940197590515736",
+        "price": 9.0,
+        "rating": 58.0,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Wembley Stadium",
+        "club_legacy": "Wembley Stadium",
+        "country": "ENG",
+        "images": [
+          "/static/FszlZJOXwBY7FsL.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/40fab00801434ce2fc0edb382825f393.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/40fab00801434ce2fc0edb382825f393.webp",
+          "str": "https://scrandle.com/media/o/str/40fab00801434ce2fc0edb382825f393.webp",
+          "dex": "https://scrandle.com/media/o/dex/40fab00801434ce2fc0edb382825f393.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 928.8448640292937
+      },
+      {
+        "id": "1690433037207511040",
+        "url": "https://twitter.com/FootyScran/status/1690433037207511040",
+        "price": 6.5,
+        "rating": 50.7,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Everton F.C.",
+        "club_legacy": "Everton",
+        "country": "ENG",
+        "images": [
+          "/static/F3Wf4yTW0AAMPtY.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7563c345be1fa5c39dee5f602768ede8.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7563c345be1fa5c39dee5f602768ede8.webp",
+          "str": "https://scrandle.com/media/o/str/7563c345be1fa5c39dee5f602768ede8.webp",
+          "dex": "https://scrandle.com/media/o/dex/7563c345be1fa5c39dee5f602768ede8.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 908.4518115407432
+      }
+    ],
+    [
+      {
+        "id": "1629539403142971395",
+        "url": "https://twitter.com/FootyScran/status/1629539403142971395",
+        "price": 4.0,
+        "rating": 24.7,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Gillingham",
+        "club_legacy": "Gillingham",
+        "country": "ENG",
+        "images": [
+          "/static/Fp1JcyRWYAAWfoa.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5353d6f5a3f1225ad889d8a576759cca.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5353d6f5a3f1225ad889d8a576759cca.webp",
+          "str": "https://scrandle.com/media/o/str/5353d6f5a3f1225ad889d8a576759cca.webp",
+          "dex": "https://scrandle.com/media/o/dex/5353d6f5a3f1225ad889d8a576759cca.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 852.7510419341899
+      },
+      {
+        "id": "1715059635030208920",
+        "url": "https://twitter.com/FootyScran/status/1715059635030208920",
+        "price": 2.5,
+        "rating": 27.1,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Towlaw Town FC",
+        "club_legacy": "Towlaw Town FC",
+        "country": "ENG",
+        "images": [
+          "/static/F80dpTtXMAEZAFS.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2ca6f956b227dadad3a5dfd5fde45524.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2ca6f956b227dadad3a5dfd5fde45524.webp",
+          "str": "https://scrandle.com/media/o/str/2ca6f956b227dadad3a5dfd5fde45524.webp",
+          "dex": "https://scrandle.com/media/o/dex/2ca6f956b227dadad3a5dfd5fde45524.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 812.0580076202227
+      }
+    ],
+    [
+      {
+        "id": "1599830073154359296",
+        "url": "https://twitter.com/FootyScran/status/1599830073154359296",
+        "price": 2.0,
+        "rating": 21.8,
+        "year": 2022,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Evesham United",
+        "club_legacy": "Evesham United",
+        "country": "ENG",
+        "images": [
+          "/static/FjO8961XoAEfeFV.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c5ecedd5343fa0e4cea7c0c2d6fdabc1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c5ecedd5343fa0e4cea7c0c2d6fdabc1.webp",
+          "str": "https://scrandle.com/media/o/str/c5ecedd5343fa0e4cea7c0c2d6fdabc1.webp",
+          "dex": "https://scrandle.com/media/o/dex/c5ecedd5343fa0e4cea7c0c2d6fdabc1.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 792.1214596273101
+      },
+      {
+        "id": "1601304100209332224",
+        "url": "https://twitter.com/FootyScran/status/1601304100209332224",
+        "price": 5.6,
+        "rating": 23.2,
+        "year": 2022,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Qatar World Cup",
+        "club_legacy": "Qatar World Cup",
+        "country": "QAT",
+        "images": [
+          "/static/Fjj5lyqX0AMbzcd.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/51fdd43f48d38910f72760c1683ca7d5.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/51fdd43f48d38910f72760c1683ca7d5.webp",
+          "str": "https://scrandle.com/media/o/str/51fdd43f48d38910f72760c1683ca7d5.webp",
+          "dex": "https://scrandle.com/media/o/dex/51fdd43f48d38910f72760c1683ca7d5.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 834.4649770992728
+      }
+    ],
+    [
+      {
+        "id": "1582051266515329024",
+        "url": "https://twitter.com/FootyScran/status/1582051266515329024",
+        "price": 4.8,
+        "rating": 21.4,
+        "year": 2022,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Manchester United F.C.",
+        "club_legacy": "Manchester United",
+        "country": "ENG",
+        "images": [
+          "/static/FfSTPK0WAAEGqH8.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e1ca5829cf4b35b1be21724b6bdfe9ec.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e1ca5829cf4b35b1be21724b6bdfe9ec.webp",
+          "str": "https://scrandle.com/media/o/str/e1ca5829cf4b35b1be21724b6bdfe9ec.webp",
+          "dex": "https://scrandle.com/media/o/dex/e1ca5829cf4b35b1be21724b6bdfe9ec.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 674.7228955410127
+      },
+      {
+        "id": "1488922798026334212",
+        "url": "https://twitter.com/FootyScran/status/1488922798026334212",
+        "price": 4.0,
+        "rating": 19.4,
+        "year": 2022,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Bradford City AFC",
+        "club_legacy": "Bradford City",
+        "country": "ENG",
+        "images": [
+          "/static/FKm3ZAkXIAE60Ce.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1e534776334a8e84fbd0536e0f276b4c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1e534776334a8e84fbd0536e0f276b4c.webp",
+          "str": "https://scrandle.com/media/o/str/1e534776334a8e84fbd0536e0f276b4c.webp",
+          "dex": "https://scrandle.com/media/o/dex/1e534776334a8e84fbd0536e0f276b4c.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 712.296907305052
+      }
+    ],
+    [
+      {
+        "id": "1717957943709020581",
+        "url": "https://twitter.com/FootyScran/status/1717957943709020581",
+        "price": 4.0,
+        "rating": 18.6,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "AZ Alkmaar",
+        "club_legacy": "AZ Alkmaar",
+        "country": "NED",
+        "images": [
+          "/static/F9dppGpXsAAe5oU.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/db77565c113b106612ebd380aed2eacb.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/db77565c113b106612ebd380aed2eacb.webp",
+          "str": "https://scrandle.com/media/o/str/db77565c113b106612ebd380aed2eacb.webp",
+          "dex": "https://scrandle.com/media/o/dex/db77565c113b106612ebd380aed2eacb.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 753.1343211254155
+      },
+      {
+        "id": "1596451953839509504",
+        "url": "https://twitter.com/FootyScran/status/1596451953839509504",
+        "price": 5.0,
+        "rating": 19.0,
+        "year": 2022,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Newcastle United F.C.",
+        "club_legacy": "Newcastle United",
+        "country": "ENG",
+        "images": [
+          "/static/Fie8lcoWAAImiw5.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e123a7063f28a4f637ac60b1fb6a9fdd.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e123a7063f28a4f637ac60b1fb6a9fdd.webp",
+          "str": "https://scrandle.com/media/o/str/e123a7063f28a4f637ac60b1fb6a9fdd.webp",
+          "dex": "https://scrandle.com/media/o/dex/e123a7063f28a4f637ac60b1fb6a9fdd.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 779.7907916513795
+      }
+    ],
+    [
+      {
+        "id": "1488136473136279559",
+        "url": "https://twitter.com/FootyScran/status/1488136473136279559",
+        "price": 4.0,
+        "rating": 14.6,
+        "year": 2022,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Lancaster City F.C.",
+        "club_legacy": "Lancaster City FC",
+        "country": "ENG",
+        "images": [
+          "/static/FKbsOrSXsAEr8Jw.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1ee9cd709d9ee84f1dd070667b3cd48a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1ee9cd709d9ee84f1dd070667b3cd48a.webp",
+          "str": "https://scrandle.com/media/o/str/1ee9cd709d9ee84f1dd070667b3cd48a.webp",
+          "dex": "https://scrandle.com/media/o/dex/1ee9cd709d9ee84f1dd070667b3cd48a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 787.0823208064602
+      },
+      {
+        "id": "1581683041910411264",
+        "url": "https://twitter.com/FootyScran/status/1581683041910411264",
+        "price": 4.0,
+        "rating": 15.8,
+        "year": 2022,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Barnet F.C.",
+        "club_legacy": "Barnet FC",
+        "country": "ENG",
+        "images": [
+          "/static/FfNEVh8XoAIKnWU.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/49aa20cc206c34676d596e326bc2682a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/49aa20cc206c34676d596e326bc2682a.webp",
+          "str": "https://scrandle.com/media/o/str/49aa20cc206c34676d596e326bc2682a.webp",
+          "dex": "https://scrandle.com/media/o/dex/49aa20cc206c34676d596e326bc2682a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 760.2144310454803
+      }
+    ],
+    [
+      {
+        "id": "1657390358160973826",
+        "url": "https://twitter.com/FootyScran/status/1657390358160973826",
+        "price": 6.0,
+        "rating": 13.1,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Chelsea F.C.",
+        "club_legacy": "Chelsea",
+        "country": "ENG",
+        "images": [
+          "/static/FwA7vqsWYAIP6Td.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/18d71b392002f38530a75e9c0552594c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/18d71b392002f38530a75e9c0552594c.webp",
+          "str": "https://scrandle.com/media/o/str/18d71b392002f38530a75e9c0552594c.webp",
+          "dex": "https://scrandle.com/media/o/dex/18d71b392002f38530a75e9c0552594c.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 722.079633890024
+      },
+      {
+        "id": "1520470338626277376",
+        "url": "https://twitter.com/FootyScran/status/1520470338626277376",
+        "price": 3.5,
+        "rating": 14.1,
+        "year": 2022,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Tranmere Rovers F.C.",
+        "club_legacy": "Tranmere Rovers",
+        "country": "ENG",
+        "images": [
+          "/static/FRnLtjeX0AAbsFp.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/679e9ee37709db9206d34ddebc3674b1.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/679e9ee37709db9206d34ddebc3674b1.webp",
+          "str": "https://scrandle.com/media/o/str/679e9ee37709db9206d34ddebc3674b1.webp",
+          "dex": "https://scrandle.com/media/o/dex/679e9ee37709db9206d34ddebc3674b1.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 788.7861791169057
+      }
+    ],
+    [
+      {
+        "id": "1633151831709741067",
+        "url": "https://twitter.com/FootyScran/status/1633151831709741067",
+        "price": 3.0,
+        "rating": 12.7,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Blyth Spartans F.C.",
+        "club_legacy": "Blyth Spartans",
+        "country": "ENG",
+        "images": [
+          "/static/Fqoe7j3WYAESMug.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/31023bef2684c17f0f9ca6ece552776b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/31023bef2684c17f0f9ca6ece552776b.webp",
+          "str": "https://scrandle.com/media/o/str/31023bef2684c17f0f9ca6ece552776b.webp",
+          "dex": "https://scrandle.com/media/o/dex/31023bef2684c17f0f9ca6ece552776b.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 691.3432689259935
+      },
+      {
+        "id": "1623039893357137925",
+        "url": "https://twitter.com/FootyScran/status/1623039893357137925",
+        "price": 5.5,
+        "rating": 10.3,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Sheffield United F.C.",
+        "club_legacy": "Sheffield United",
+        "country": "ENG",
+        "images": [
+          "/static/FoYyLawWYAA9Jsw.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cb1c4f2c60fc2e906950a1a2d0bdb9fe.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cb1c4f2c60fc2e906950a1a2d0bdb9fe.webp",
+          "str": "https://scrandle.com/media/o/str/cb1c4f2c60fc2e906950a1a2d0bdb9fe.webp",
+          "dex": "https://scrandle.com/media/o/dex/cb1c4f2c60fc2e906950a1a2d0bdb9fe.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 755.1826616448681
+      }
+    ],
+    [
+      {
+        "id": "1670895617432748032",
+        "url": "https://twitter.com/FootyScran/status/1670895617432748032",
+        "price": 7.0,
+        "rating": 9.7,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Aviva Stadium",
+        "club_legacy": "Aviva Stadium",
+        "country": "IRL",
+        "images": [
+          "/static/FzA2tOsWYAMieTQ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6d36c9a08aff8389362882c4cfa04634.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6d36c9a08aff8389362882c4cfa04634.webp",
+          "str": "https://scrandle.com/media/o/str/6d36c9a08aff8389362882c4cfa04634.webp",
+          "dex": "https://scrandle.com/media/o/dex/6d36c9a08aff8389362882c4cfa04634.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 730.171187003471
+      },
+      {
+        "id": "1661062176461799426",
+        "url": "https://twitter.com/FootyScran/status/1661062176461799426",
+        "price": 5.3,
+        "rating": 9.3,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Olympique de Marseille",
+        "club_legacy": "Marseille",
+        "country": "FRA",
+        "images": [
+          "/static/Fw1HPpaXgAAOjbd.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f815315e0c8f5de44b934f09d245b153.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f815315e0c8f5de44b934f09d245b153.webp",
+          "str": "https://scrandle.com/media/o/str/f815315e0c8f5de44b934f09d245b153.webp",
+          "dex": "https://scrandle.com/media/o/dex/f815315e0c8f5de44b934f09d245b153.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 753.6894386708765
+      }
+    ],
+    [
+      {
+        "id": "1717210280457834836",
+        "url": "https://twitter.com/FootyScran/status/1717210280457834836",
+        "price": 6.5,
+        "rating": 6.2,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Wycombe Wanderers F.C.",
+        "club_legacy": "Wycombe Wanderers",
+        "country": "ENG",
+        "images": [
+          "/static/F9TBj-TXoAAVMcE.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f682ee7589ddd131fb6e460f4da30641.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f682ee7589ddd131fb6e460f4da30641.webp",
+          "str": "https://scrandle.com/media/o/str/f682ee7589ddd131fb6e460f4da30641.webp",
+          "dex": "https://scrandle.com/media/o/dex/f682ee7589ddd131fb6e460f4da30641.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 671.9886384553262
+      },
+      {
+        "id": "1835271096246956416",
+        "url": "https://x.com/FootyScran/status/1835271096246956416",
+        "price": 4.5,
+        "rating": 5.4,
+        "year": 2024,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Northampton Town F.C.",
+        "club_legacy": "Northampton Town",
+        "country": "ENG",
+        "images": [
+          "/static/GXgxVXfWsAA3oMH.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5f25017654fd0f4aaed91de8099f4ff8.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5f25017654fd0f4aaed91de8099f4ff8.webp",
+          "str": "https://scrandle.com/media/o/str/5f25017654fd0f4aaed91de8099f4ff8.webp",
+          "dex": "https://scrandle.com/media/o/dex/5f25017654fd0f4aaed91de8099f4ff8.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 670.819440975763
+      }
+    ]
+  ]
+}

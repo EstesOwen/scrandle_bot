@@ -1,0 +1,545 @@
+{
+  "date_str": "2026-02-13",
+  "data": [
+    [
+      {
+        "id": "1835721848392134969",
+        "url": "https://x.com/FootyScran/status/1835721848392134969",
+        "price": 8.2,
+        "rating": 28.58,
+        "year": 2024,
+        "title": "Beer and sausages",
+        "subtitle": "",
+        "club": "FC Tokyo",
+        "club_legacy": "FC Tokyo",
+        "country": "JPN",
+        "images": [
+          "/static/GXnLSe8XIAAkSpC.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/02ff928531c3027154b6b960481d6c23.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/02ff928531c3027154b6b960481d6c23.webp",
+          "str": "https://scrandle.com/media/o/str/02ff928531c3027154b6b960481d6c23.webp",
+          "dex": "https://scrandle.com/media/o/dex/02ff928531c3027154b6b960481d6c23.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 937.3704454181532
+      },
+      {
+        "id": "1966094776652148907",
+        "url": "https://x.com/cyucyulovely39/status/1966094776652148907",
+        "price": 0.0,
+        "rating": 38.52,
+        "year": 2025,
+        "title": "A red-necked phalarope",
+        "subtitle": "Free, from the air",
+        "club": "Zozo Marine Stadium",
+        "club_legacy": "Zozo Marine Stadium",
+        "country": "JPN",
+        "images": [
+          "/static/G0j4xTjaQAABnOo.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bb18834f3f2198d877a559327c9ec253.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bb18834f3f2198d877a559327c9ec253.webp",
+          "str": "https://scrandle.com/media/o/str/bb18834f3f2198d877a559327c9ec253.webp",
+          "dex": "https://scrandle.com/media/o/dex/bb18834f3f2198d877a559327c9ec253.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 867.2805852654229
+      }
+    ],
+    [
+      {
+        "id": "100090",
+        "url": "",
+        "price": 2.5,
+        "rating": 19.59,
+        "year": 2025,
+        "title": "Fries",
+        "subtitle": "With ketchup and mustard",
+        "club": "FC Machida Zelvia",
+        "club_legacy": "FC Machida Zelvia",
+        "country": "JPN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7c98e180655e8dd76ef6996a9886e55f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7c98e180655e8dd76ef6996a9886e55f.webp",
+          "str": "https://scrandle.com/media/o/str/7c98e180655e8dd76ef6996a9886e55f.webp",
+          "dex": "https://scrandle.com/media/o/dex/7c98e180655e8dd76ef6996a9886e55f.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 862.3018890392998
+      },
+      {
+        "id": "1936707131551383552",
+        "url": "https://x.com/FootyScran/status/1936707131551383552",
+        "price": 4.55,
+        "rating": 62.41,
+        "year": 2025,
+        "title": "Hotdog",
+        "subtitle": "",
+        "club": "Yokohama FC",
+        "club_legacy": "Yokohama FC",
+        "country": "JPN",
+        "images": [
+          "/static/GuCOfUxbQAAiIR1.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1f1ae1dc964e81fc48d173e74e077dd5.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1f1ae1dc964e81fc48d173e74e077dd5.webp",
+          "str": "https://scrandle.com/media/o/str/1f1ae1dc964e81fc48d173e74e077dd5.webp",
+          "dex": "https://scrandle.com/media/o/dex/1f1ae1dc964e81fc48d173e74e077dd5.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1102.5375470071954
+      }
+    ],
+    [
+      {
+        "id": "1540266057180536833",
+        "url": "https://twitter.com/FootyScran/status/1540266057180536833",
+        "price": 6.0,
+        "rating": 63.7,
+        "year": 2022,
+        "title": "Spaghetti and french toast",
+        "subtitle": "",
+        "club": "JEF United Chiba",
+        "club_legacy": "JEF United",
+        "country": "JPN",
+        "images": [
+          "/static/FWAfzgAXoAEBC_D.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/ee7cac22972cfb06081e2655d8c86a44.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/ee7cac22972cfb06081e2655d8c86a44.webp",
+          "str": "https://scrandle.com/media/o/str/ee7cac22972cfb06081e2655d8c86a44.webp",
+          "dex": "https://scrandle.com/media/o/dex/ee7cac22972cfb06081e2655d8c86a44.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1061.146297996438
+      },
+      {
+        "id": "1589574962700242944",
+        "url": "https://twitter.com/FootyScran/status/1589574962700242944",
+        "price": 4.8,
+        "rating": 83.9,
+        "year": 2022,
+        "title": "Beef makunouchi bento",
+        "subtitle": "Beef lunch box with egg fried rice",
+        "club": "Vegalta Sendai",
+        "club_legacy": "Vegalta Sendai",
+        "country": "JPN",
+        "images": [
+          "/static/Fg9N_zHWYAIDnUP.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/f4f2f53b82e52f1004f47a088a68a1b9.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/f4f2f53b82e52f1004f47a088a68a1b9.webp",
+          "str": "https://scrandle.com/media/o/str/f4f2f53b82e52f1004f47a088a68a1b9.webp",
+          "dex": "https://scrandle.com/media/o/dex/f4f2f53b82e52f1004f47a088a68a1b9.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1177.1496047748863
+      }
+    ],
+    [
+      {
+        "id": "1511635413768757252",
+        "url": "https://twitter.com/FootyScran/status/1511635413768757252",
+        "price": 4.5,
+        "rating": 91.1,
+        "year": 2022,
+        "title": "Katsu chicken curry",
+        "subtitle": "",
+        "club": "FC Tokyo",
+        "club_legacy": "FC Tokyo",
+        "country": "JPN",
+        "images": [
+          "/static/FPpoZWZXoAQIW8g.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b1693dc15c078154821785e103d5a8ca.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b1693dc15c078154821785e103d5a8ca.webp",
+          "str": "https://scrandle.com/media/o/str/b1693dc15c078154821785e103d5a8ca.webp",
+          "dex": "https://scrandle.com/media/o/dex/b1693dc15c078154821785e103d5a8ca.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1201.3640796255756
+      },
+      {
+        "id": "1510902229577998339",
+        "url": "https://twitter.com/FootyScran/status/1510902229577998339",
+        "price": 8.0,
+        "rating": 93.2,
+        "year": 2022,
+        "title": "Double cheeseburger",
+        "subtitle": "",
+        "club": "Tochigi SC",
+        "club_legacy": "Tochigi SC",
+        "country": "JPN",
+        "images": [
+          "/static/FPfF-1lWUA4iGS4.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/762ac99ccc80cd21491b7e9ecb7a03f6.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/762ac99ccc80cd21491b7e9ecb7a03f6.webp",
+          "str": "https://scrandle.com/media/o/str/762ac99ccc80cd21491b7e9ecb7a03f6.webp",
+          "dex": "https://scrandle.com/media/o/dex/762ac99ccc80cd21491b7e9ecb7a03f6.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1158.2612111109138
+      }
+    ],
+    [
+      {
+        "id": "1918658253891715081",
+        "url": "https://x.com/FootyScran/status/1918658253891715081",
+        "price": 7.05,
+        "rating": 71.07,
+        "year": 2025,
+        "title": "Meat buns",
+        "subtitle": "With beer",
+        "club": "Vissel Kobe",
+        "club_legacy": "Vissel Kobe",
+        "country": "JPN",
+        "images": [
+          "/static/GqAM0UzbUAAQLtu.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/926a07c7fa50bbbf286c54855fe6c039.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/926a07c7fa50bbbf286c54855fe6c039.webp",
+          "str": "https://scrandle.com/media/o/str/926a07c7fa50bbbf286c54855fe6c039.webp",
+          "dex": "https://scrandle.com/media/o/dex/926a07c7fa50bbbf286c54855fe6c039.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1099.9891566246902
+      },
+      {
+        "id": "1538442071471693830",
+        "url": "https://x.com/FootyScran/status/1538442071471693830",
+        "price": 2.4,
+        "rating": 52.52,
+        "year": 2022,
+        "title": "Fruit topped shaved ice",
+        "subtitle": "",
+        "club": "Cerezo Osaka",
+        "club_legacy": "Cerezo Osaka",
+        "country": "JPN",
+        "images": [
+          "/static/A-r-2hAExCbCO87H.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/922d141709b702bcdb0e7fbedf3a0da9.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/922d141709b702bcdb0e7fbedf3a0da9.webp",
+          "str": "https://scrandle.com/media/o/str/922d141709b702bcdb0e7fbedf3a0da9.webp",
+          "dex": "https://scrandle.com/media/o/dex/922d141709b702bcdb0e7fbedf3a0da9.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 984.1071668910548
+      }
+    ],
+    [
+      {
+        "id": "1774087719926517796",
+        "url": "https://x.com/bigear23052001/status/1774087719926517796",
+        "price": 5.5,
+        "rating": 53.12,
+        "year": 2024,
+        "title": "Buffalo chicken over rice",
+        "subtitle": "",
+        "club": "Shimizu S-Pulse",
+        "club_legacy": "Shimizu S-Pulse",
+        "country": "JPN",
+        "images": [
+          "/static/GJ7TKrYbMAEVB4H.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b4dc32544f1fe4047a26bbc8959251ba.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b4dc32544f1fe4047a26bbc8959251ba.webp",
+          "str": "https://scrandle.com/media/o/str/b4dc32544f1fe4047a26bbc8959251ba.webp",
+          "dex": "https://scrandle.com/media/o/dex/b4dc32544f1fe4047a26bbc8959251ba.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1098.3497380351623
+      },
+      {
+        "id": "1928811922134282745",
+        "url": "https://x.com/centrometodista/status/1928811922134282745",
+        "price": null,
+        "rating": 45.86,
+        "year": 2025,
+        "title": "Slowcooked beef and rice",
+        "subtitle": "",
+        "club": "Gamba Osaka",
+        "club_legacy": "Gamba Osaka",
+        "country": "JPN",
+        "images": [
+          "/static/GsSEN9raMAgYTmK.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/4eb75a27d4ef244ad4419f5caffa9479.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/4eb75a27d4ef244ad4419f5caffa9479.webp",
+          "str": "https://scrandle.com/media/o/str/4eb75a27d4ef244ad4419f5caffa9479.webp",
+          "dex": "https://scrandle.com/media/o/dex/4eb75a27d4ef244ad4419f5caffa9479.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom left",
+        "elo": 1079.6978098976556
+      }
+    ],
+    [
+      {
+        "id": "1542043513008816132",
+        "url": "https://x.com/FootyScran/status/1542043513008816132",
+        "price": null,
+        "rating": 86.2,
+        "year": 2022,
+        "title": "Chicken katsu curry",
+        "subtitle": "",
+        "club": "FC Tokyo",
+        "club_legacy": "FC Tokyo",
+        "country": "JPN",
+        "images": [
+          "/static/FWZwZqOXgAAY8ud.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/654a08e7e74ad458c056c21ef243675c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/654a08e7e74ad458c056c21ef243675c.webp",
+          "str": "https://scrandle.com/media/o/str/654a08e7e74ad458c056c21ef243675c.webp",
+          "dex": "https://scrandle.com/media/o/dex/654a08e7e74ad458c056c21ef243675c.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1162.3835731542565
+      },
+      {
+        "id": "1817134094376980978",
+        "url": "https://x.com/FootyScran/status/1817134094376980978",
+        "price": 3.0,
+        "rating": 58.0,
+        "year": 2024,
+        "title": "Sausage on a stick",
+        "subtitle": "",
+        "club": "YSCC Yokohama",
+        "club_legacy": "Yokohama YSCC",
+        "country": "JPN",
+        "images": [
+          "/static/GTe_dBeWcAAOQS9.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bc9795a8bfaf0fdb03710130815844bb.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bc9795a8bfaf0fdb03710130815844bb.webp",
+          "str": "https://scrandle.com/media/o/str/bc9795a8bfaf0fdb03710130815844bb.webp",
+          "dex": "https://scrandle.com/media/o/dex/bc9795a8bfaf0fdb03710130815844bb.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 915.478266355515
+      }
+    ],
+    [
+      {
+        "id": "1647144188557897728",
+        "url": "https://twitter.com/FootyScran/status/1647144188557897728",
+        "price": 3.0,
+        "rating": 72.3,
+        "year": 2023,
+        "title": "Takoyaki",
+        "subtitle": "Grilled octopus in batter",
+        "club": "NGU Nagoya Women",
+        "club_legacy": "NGU Nagoya Women",
+        "country": "JPN",
+        "images": [
+          "/static/FtvU6KsXgAIdedK.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e5b0b782cfccfe53ebded1961558ca51.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e5b0b782cfccfe53ebded1961558ca51.webp",
+          "str": "https://scrandle.com/media/o/str/e5b0b782cfccfe53ebded1961558ca51.webp",
+          "dex": "https://scrandle.com/media/o/dex/e5b0b782cfccfe53ebded1961558ca51.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1087.2411156439393
+      },
+      {
+        "id": "1673272669456695297",
+        "url": "https://twitter.com/FootyScran/status/1673272669456695297",
+        "price": 7.5,
+        "rating": 92.4,
+        "year": 2023,
+        "title": "Yangnyeom chicken",
+        "subtitle": "With rice, kimchi and a triple whiskey highball",
+        "club": "Omiya Ardija",
+        "club_legacy": "Omiya Ardija",
+        "country": "JPN",
+        "images": [
+          "/static/FzionhbXsAAG08i.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a7720bc88c29e501b926af3cb08b64cb.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a7720bc88c29e501b926af3cb08b64cb.webp",
+          "str": "https://scrandle.com/media/o/str/a7720bc88c29e501b926af3cb08b64cb.webp",
+          "dex": "https://scrandle.com/media/o/dex/a7720bc88c29e501b926af3cb08b64cb.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1189.742814750116
+      }
+    ],
+    [
+      {
+        "id": "1512033748321288203",
+        "url": "https://twitter.com/FootyScran/status/1512033748321288203",
+        "price": 4.3,
+        "rating": 82.9,
+        "year": 2022,
+        "title": "Strawberry bubble waffle",
+        "subtitle": "",
+        "club": "YSCC Yokohama",
+        "club_legacy": "TSCC Yokohama",
+        "country": "JPN",
+        "images": [
+          "/static/FPvSrOlXsAIHlpt.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0ce805bacd35710b4772392d18b3d997.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0ce805bacd35710b4772392d18b3d997.webp",
+          "str": "https://scrandle.com/media/o/str/0ce805bacd35710b4772392d18b3d997.webp",
+          "dex": "https://scrandle.com/media/o/dex/0ce805bacd35710b4772392d18b3d997.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1149.709600863966
+      },
+      {
+        "id": "1967260124936089710",
+        "url": "https://x.com/FootyScran/status/1967260124936089710",
+        "price": 5.4,
+        "rating": 79.2,
+        "year": 2025,
+        "title": "Beef noodles",
+        "subtitle": "With a pint of Asahi",
+        "club": "FC Machida Zelvia",
+        "club_legacy": "FC Machida Zelvia",
+        "country": "JPN",
+        "images": [
+          "/static/G00cp7KWIAAbgtJ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8863bdc91f12d0e83c8e398e946536f6.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8863bdc91f12d0e83c8e398e946536f6.webp",
+          "str": "https://scrandle.com/media/o/str/8863bdc91f12d0e83c8e398e946536f6.webp",
+          "dex": "https://scrandle.com/media/o/dex/8863bdc91f12d0e83c8e398e946536f6.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 993.1198281067533
+      }
+    ],
+    [
+      {
+        "id": "1793940357249425546",
+        "url": "https://x.com/FootyScran/status/1793940357249425546",
+        "price": 11.5,
+        "rating": 61.9,
+        "year": 2024,
+        "title": "Steak and rice",
+        "subtitle": "With a pint",
+        "club": "Urawa Red Diamonds",
+        "club_legacy": "Urawa Red Diamonds",
+        "country": "JPN",
+        "images": [
+          "/static/GOVbPp4XEAApFkW.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cd2d5aa7c33d33f8779139dbc87e6688.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cd2d5aa7c33d33f8779139dbc87e6688.webp",
+          "str": "https://scrandle.com/media/o/str/cd2d5aa7c33d33f8779139dbc87e6688.webp",
+          "dex": "https://scrandle.com/media/o/dex/cd2d5aa7c33d33f8779139dbc87e6688.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1101.2058038913474
+      },
+      {
+        "id": "1923673211167801751",
+        "url": "https://x.com/FootyScran/status/1923673211167801751",
+        "price": 6.05,
+        "rating": 72.01,
+        "year": 2025,
+        "title": "Pizza",
+        "subtitle": "",
+        "club": "FC Machida Zelvia",
+        "club_legacy": "FC Machida Zelvia",
+        "country": "JPN",
+        "images": [
+          "/static/GrIBMnqXMAAShmn.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6d6c0f3167b46e7e69f2781b4e94f54a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6d6c0f3167b46e7e69f2781b4e94f54a.webp",
+          "str": "https://scrandle.com/media/o/str/6d6c0f3167b46e7e69f2781b4e94f54a.webp",
+          "dex": "https://scrandle.com/media/o/dex/6d6c0f3167b46e7e69f2781b4e94f54a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 1128.3929276283154
+      }
+    ]
+  ]
+}

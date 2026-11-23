@@ -1,0 +1,545 @@
+{
+  "date_str": "2025-08-22",
+  "data": [
+    [
+      {
+        "id": "1609634265041436676",
+        "url": "https://twitter.com/FootyScran/status/1609634265041436676",
+        "price": 3.0,
+        "rating": 86.1,
+        "year": 2023,
+        "title": "Pulled pork sandwich",
+        "subtitle": "",
+        "club": "S\u00e3o Paulo FC",
+        "club_legacy": "S\u00e3o Paulo FC",
+        "country": "BRA",
+        "images": [
+          "/static/FlaR1LlXEAIcSlx.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bb7028e0058725e02308dcd79067817e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bb7028e0058725e02308dcd79067817e.webp",
+          "str": "https://scrandle.com/media/o/str/bb7028e0058725e02308dcd79067817e.webp",
+          "dex": "https://scrandle.com/media/o/dex/bb7028e0058725e02308dcd79067817e.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1073.1095743888343
+      },
+      {
+        "id": "1523393928333987840",
+        "url": "https://twitter.com/FootyScran/status/1523393928333987840",
+        "price": 1.0,
+        "rating": 65.7,
+        "year": 2022,
+        "title": "Fried banana",
+        "subtitle": "",
+        "club": "Manaus Futebol Clube",
+        "club_legacy": "Manaus FC",
+        "country": "BRA",
+        "images": [
+          "/static/FSQusofXsAAdSf8.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/88f7d8402cd59104a1241c30d9c6a73a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/88f7d8402cd59104a1241c30d9c6a73a.webp",
+          "str": "https://scrandle.com/media/o/str/88f7d8402cd59104a1241c30d9c6a73a.webp",
+          "dex": "https://scrandle.com/media/o/dex/88f7d8402cd59104a1241c30d9c6a73a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 958.3144238464037
+      }
+    ],
+    [
+      {
+        "id": "1522337652296540161",
+        "url": "https://twitter.com/FootyScran/status/1522337652296540161",
+        "price": 3.0,
+        "rating": 92.6,
+        "year": 2022,
+        "title": "Cheesy bacon fries",
+        "subtitle": "",
+        "club": "S\u00e3o Paulo FC",
+        "club_legacy": "S\u00e3o Paulo FC",
+        "country": "BRA",
+        "images": [
+          "/static/FSBt_9_XwAAC1-S.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7d5bd464d995625aa23e78b082a2cc4e.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7d5bd464d995625aa23e78b082a2cc4e.webp",
+          "str": "https://scrandle.com/media/o/str/7d5bd464d995625aa23e78b082a2cc4e.webp",
+          "dex": "https://scrandle.com/media/o/dex/7d5bd464d995625aa23e78b082a2cc4e.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1142.5489183876546
+      },
+      {
+        "id": "1697754535769330037",
+        "url": "https://twitter.com/FootyScran/status/1697754535769330037",
+        "price": 4.0,
+        "rating": 88.7,
+        "year": 2023,
+        "title": "Tropeiro",
+        "subtitle": "Rice, beans, pork, egg and crackling",
+        "club": "Clube Atl\u00e9tico Mineiro",
+        "club_legacy": "Atletico MG",
+        "country": "BRA",
+        "images": [
+          "/static/F4-ivb1XgAA1D7Z.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a47162d3d88e73e146928e3a5c5d9f6c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a47162d3d88e73e146928e3a5c5d9f6c.webp",
+          "str": "https://scrandle.com/media/o/str/a47162d3d88e73e146928e3a5c5d9f6c.webp",
+          "dex": "https://scrandle.com/media/o/dex/a47162d3d88e73e146928e3a5c5d9f6c.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1129.244156798239
+      }
+    ],
+    [
+      {
+        "id": "1521249326592372739",
+        "url": "https://twitter.com/FootyScran/status/1521249326592372739",
+        "price": 0.75,
+        "rating": 73.8,
+        "year": 2022,
+        "title": "Ice cream",
+        "subtitle": "Pineapple, cashew and coconut",
+        "club": "Esporte Clube Bahia",
+        "club_legacy": "EC Bahia",
+        "country": "BRA",
+        "images": [
+          "/static/FRyQMKbWQAEaV2y.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/97dd76fe86dc562002b006839f32d52d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/97dd76fe86dc562002b006839f32d52d.webp",
+          "str": "https://scrandle.com/media/o/str/97dd76fe86dc562002b006839f32d52d.webp",
+          "dex": "https://scrandle.com/media/o/dex/97dd76fe86dc562002b006839f32d52d.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 976.0345517184982
+      },
+      {
+        "id": "1745593820593414319",
+        "url": "https://twitter.com/FootyScran/status/1745593820593414319",
+        "price": 1.6,
+        "rating": 79.7,
+        "year": 2024,
+        "title": "Cannolli",
+        "subtitle": "Ricotta filled pastry",
+        "club": "C.A Juventus",
+        "club_legacy": "C.A Juventus",
+        "country": "BRA",
+        "images": [
+          "/static/GDmYUvAWgAAOVhC.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/6ac91a9ebf21736461ce58ddd1c74914.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/6ac91a9ebf21736461ce58ddd1c74914.webp",
+          "str": "https://scrandle.com/media/o/str/6ac91a9ebf21736461ce58ddd1c74914.webp",
+          "dex": "https://scrandle.com/media/o/dex/6ac91a9ebf21736461ce58ddd1c74914.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 989.1891086350053
+      }
+    ],
+    [
+      {
+        "id": "1668369434732265474",
+        "url": "https://twitter.com/FootyScran/status/1668369434732265474",
+        "price": 4.2,
+        "rating": 70.9,
+        "year": 2023,
+        "title": "Mozzarella pizza",
+        "subtitle": "",
+        "club": "Neo-Quimica Arena",
+        "club_legacy": "Neo-Quimica Arena",
+        "country": "BRA",
+        "images": [
+          "/static/Fyc9KC6XgAMFHVD.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/773da4c04d09823f9da49c1c94624d02.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/773da4c04d09823f9da49c1c94624d02.webp",
+          "str": "https://scrandle.com/media/o/str/773da4c04d09823f9da49c1c94624d02.webp",
+          "dex": "https://scrandle.com/media/o/dex/773da4c04d09823f9da49c1c94624d02.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 971.2068286865823
+      },
+      {
+        "id": "1622409276223266817",
+        "url": "https://twitter.com/FootyScran/status/1622409276223266817",
+        "price": 3.0,
+        "rating": 65.5,
+        "year": 2023,
+        "title": "Hot dog",
+        "subtitle": "3 sausages, onion, corn, peas, mustard, mayo, ketchup, parsley and chives",
+        "club": "Gr\u00eamio FBPA",
+        "club_legacy": "Gremio",
+        "country": "BRA",
+        "images": [
+          "/static/FoP0oc-WIAAfRCL.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/2fe57091a670301c581252efd8ebd6f9.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/2fe57091a670301c581252efd8ebd6f9.webp",
+          "str": "https://scrandle.com/media/o/str/2fe57091a670301c581252efd8ebd6f9.webp",
+          "dex": "https://scrandle.com/media/o/dex/2fe57091a670301c581252efd8ebd6f9.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1031.324052923375
+      }
+    ],
+    [
+      {
+        "id": "1519061197542367233",
+        "url": "https://twitter.com/FootyScran/status/1519061197542367233",
+        "price": 0.35,
+        "rating": 72.5,
+        "year": 2022,
+        "title": "Cremosinn",
+        "subtitle": "Yogurt ice cream",
+        "club": "Botafogo de Futebol e Regatas",
+        "club_legacy": "Botafogo PB",
+        "country": "BRA",
+        "images": [
+          "/static/FRTKG1mXoAAXC3B.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8774e96096ff6350a859ad5706092c45.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8774e96096ff6350a859ad5706092c45.webp",
+          "str": "https://scrandle.com/media/o/str/8774e96096ff6350a859ad5706092c45.webp",
+          "dex": "https://scrandle.com/media/o/dex/8774e96096ff6350a859ad5706092c45.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 946.6667799763545
+      },
+      {
+        "id": "1714340318168883698",
+        "url": "https://twitter.com/FootyScran/status/1714340318168883698",
+        "price": 1.6,
+        "rating": 91.5,
+        "year": 2023,
+        "title": "Fried chicken on a stick",
+        "subtitle": "",
+        "club": "S\u00e3o Crist\u00f3v\u00e3o FR",
+        "club_legacy": "S\u00e3o Crist\u00f3v\u00e3o FR",
+        "country": "BRA",
+        "images": [
+          "/static/F8qPbXWXIAAArNO.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/19847351db274e613a1f8a0e02425991.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/19847351db274e613a1f8a0e02425991.webp",
+          "str": "https://scrandle.com/media/o/str/19847351db274e613a1f8a0e02425991.webp",
+          "dex": "https://scrandle.com/media/o/dex/19847351db274e613a1f8a0e02425991.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1005.2313155336175
+      }
+    ],
+    [
+      {
+        "id": "1654269389330325505",
+        "url": "https://twitter.com/FootyScran/status/1654269389330325505",
+        "price": 2.3,
+        "rating": 65.0,
+        "year": 2023,
+        "title": "Pizza",
+        "subtitle": "",
+        "club": "Botafogo de Futebol e Regatas",
+        "club_legacy": "Botafogo",
+        "country": "BRA",
+        "images": [
+          "/static/FvUlPVHXwAEOuhM.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/fa7674b553bd45334f72bdb3d5a61239.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/fa7674b553bd45334f72bdb3d5a61239.webp",
+          "str": "https://scrandle.com/media/o/str/fa7674b553bd45334f72bdb3d5a61239.webp",
+          "dex": "https://scrandle.com/media/o/dex/fa7674b553bd45334f72bdb3d5a61239.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 933.8927774967702
+      },
+      {
+        "id": "1696865430629982607",
+        "url": "https://twitter.com/FootyScran/status/1696865430629982607",
+        "price": 1.6,
+        "rating": 92.0,
+        "year": 2023,
+        "title": "Cheese bread and sausage",
+        "subtitle": "With a beer",
+        "club": "Clube Atl\u00e9tico Mineiro",
+        "club_legacy": "Atletico Mineiro",
+        "country": "BRA",
+        "images": [
+          "/static/F4x6HRjWUAA7oSw.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cad174e9c21de0edaf1068ed5167b07c.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cad174e9c21de0edaf1068ed5167b07c.webp",
+          "str": "https://scrandle.com/media/o/str/cad174e9c21de0edaf1068ed5167b07c.webp",
+          "dex": "https://scrandle.com/media/o/dex/cad174e9c21de0edaf1068ed5167b07c.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1055.6123323407337
+      }
+    ],
+    [
+      {
+        "id": "1530256742751293440",
+        "url": "https://twitter.com/FootyScran/status/1530256742751293440",
+        "price": 1.6,
+        "rating": 82.0,
+        "year": 2022,
+        "title": "Coxinha",
+        "subtitle": "Chicken croquette",
+        "club": "Club Athletico Paranaense",
+        "club_legacy": "Athletico Paranaense",
+        "country": "BRA",
+        "images": [
+          "/static/FTyQZUBWQAEjluj.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/76cc160d463539f46fd475234538ee1a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/76cc160d463539f46fd475234538ee1a.webp",
+          "str": "https://scrandle.com/media/o/str/76cc160d463539f46fd475234538ee1a.webp",
+          "dex": "https://scrandle.com/media/o/dex/76cc160d463539f46fd475234538ee1a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 971.4563362516076
+      },
+      {
+        "id": "1616595745481658370",
+        "url": "https://twitter.com/FootyScran/status/1616595745481658370",
+        "price": 3.0,
+        "rating": 87.5,
+        "year": 2023,
+        "title": "Tropeiro",
+        "subtitle": "Pork, beans, rice, egg and collard greens",
+        "club": "Cruzeiro Esporte Clube",
+        "club_legacy": "Cruzeiro",
+        "country": "BRA",
+        "images": [
+          "/static/Fm9NQbrXEAYdtBG.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/0195a8c3585c08665a08e2c39e5f1d25.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/0195a8c3585c08665a08e2c39e5f1d25.webp",
+          "str": "https://scrandle.com/media/o/str/0195a8c3585c08665a08e2c39e5f1d25.webp",
+          "dex": "https://scrandle.com/media/o/dex/0195a8c3585c08665a08e2c39e5f1d25.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1040.825234933986
+      }
+    ],
+    [
+      {
+        "id": "1529562033506623489",
+        "url": "https://twitter.com/FootyScran/status/1529562033506623489",
+        "price": 3.0,
+        "rating": 81.7,
+        "year": 2022,
+        "title": "Tropeiro",
+        "subtitle": "Rice, beans, pork loin, fried egg, collard greens and tomato",
+        "club": "Cruzeiro Esporte Clube",
+        "club_legacy": "Cruzeiro",
+        "country": "BRA",
+        "images": [
+          "/static/FToYj5DXwAAs0e_.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e0c1d2d79da5a712248c20c4fdd92034.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e0c1d2d79da5a712248c20c4fdd92034.webp",
+          "str": "https://scrandle.com/media/o/str/e0c1d2d79da5a712248c20c4fdd92034.webp",
+          "dex": "https://scrandle.com/media/o/dex/e0c1d2d79da5a712248c20c4fdd92034.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1076.393668612613
+      },
+      {
+        "id": "1533916087024246784",
+        "url": "https://twitter.com/FootyScran/status/1533916087024246784",
+        "price": 3.0,
+        "rating": 80.0,
+        "year": 2022,
+        "title": "Cachorro do Ros\u00e1rio",
+        "subtitle": "3 hot dogs in one bun",
+        "club": "Gr\u00eamio FBPA",
+        "club_legacy": "Gremio",
+        "country": "BRA",
+        "images": [
+          "/static/FUmQitVWAAIBv2x.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d02f8cdf223cf9f29714834e754812f6.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d02f8cdf223cf9f29714834e754812f6.webp",
+          "str": "https://scrandle.com/media/o/str/d02f8cdf223cf9f29714834e754812f6.webp",
+          "dex": "https://scrandle.com/media/o/dex/d02f8cdf223cf9f29714834e754812f6.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1058.6900218214103
+      }
+    ],
+    [
+      {
+        "id": "1757921100741177658",
+        "url": "https://x.com/FootyScran/status/1757921100741177658",
+        "price": 1.2,
+        "rating": 88.3,
+        "year": 2024,
+        "title": "Churro filled with caramel",
+        "subtitle": "",
+        "club": "Uni\u00e3o Mogi",
+        "club_legacy": "Uni\u00e3o Mogi",
+        "country": "BRA",
+        "images": [
+          "/static/GGVj69_b0AAEdNu.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/736532f876e078e62d161e5c78353099.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/736532f876e078e62d161e5c78353099.webp",
+          "str": "https://scrandle.com/media/o/str/736532f876e078e62d161e5c78353099.webp",
+          "dex": "https://scrandle.com/media/o/dex/736532f876e078e62d161e5c78353099.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1107.160404915538
+      },
+      {
+        "id": "1520521479972167680",
+        "url": "https://twitter.com/FootyScran/status/1520521479972167680",
+        "price": 2.4,
+        "rating": 82.7,
+        "year": 2022,
+        "title": "Tropeiro",
+        "subtitle": "Pork, crackling, fried egg and rice",
+        "club": "Clube Atl\u00e9tico Mineiro",
+        "club_legacy": "Atl\u00e9tico-MG",
+        "country": "BRA",
+        "images": [
+          "/static/FRn6OU-XsAAargv.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/77e2a9adb039a7f256f4a54187dabcb0.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/77e2a9adb039a7f256f4a54187dabcb0.webp",
+          "str": "https://scrandle.com/media/o/str/77e2a9adb039a7f256f4a54187dabcb0.webp",
+          "dex": "https://scrandle.com/media/o/dex/77e2a9adb039a7f256f4a54187dabcb0.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1102.1118083007375
+      }
+    ],
+    [
+      {
+        "id": "1531748887333154817",
+        "url": "https://twitter.com/FootyScran/status/1531748887333154817",
+        "price": 4.0,
+        "rating": 84.1,
+        "year": 2022,
+        "title": "Feij\u00e3o tropeiro",
+        "subtitle": "With a beer",
+        "club": "Cruzeiro Esporte Clube",
+        "club_legacy": "Cruzeiro",
+        "country": "BRA",
+        "images": [
+          "/static/FUHdey6WUAIqriW.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/bdeb87c922654fd9ca94c9fc325eee44.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/bdeb87c922654fd9ca94c9fc325eee44.webp",
+          "str": "https://scrandle.com/media/o/str/bdeb87c922654fd9ca94c9fc325eee44.webp",
+          "dex": "https://scrandle.com/media/o/dex/bdeb87c922654fd9ca94c9fc325eee44.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1097.3567010604108
+      },
+      {
+        "id": "1509200786403831813",
+        "url": "https://twitter.com/FootyScran/status/1509200786403831813",
+        "price": 3.0,
+        "rating": 36.7,
+        "year": 2022,
+        "title": "Seasoned chicken hearts on a stick",
+        "subtitle": "",
+        "club": "Club Athletico Paranaense",
+        "club_legacy": "Athletico Paranaense",
+        "country": "BRA",
+        "images": [
+          "/static/FPHCHPOWYAAk_7v.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/026bcb1fb270119aa7c3ac98c29c1606.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/026bcb1fb270119aa7c3ac98c29c1606.webp",
+          "str": "https://scrandle.com/media/o/str/026bcb1fb270119aa7c3ac98c29c1606.webp",
+          "dex": "https://scrandle.com/media/o/dex/026bcb1fb270119aa7c3ac98c29c1606.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 763.9380296069439
+      }
+    ]
+  ]
+}

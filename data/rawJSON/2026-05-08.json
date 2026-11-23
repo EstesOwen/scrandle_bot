@@ -1,0 +1,545 @@
+{
+  "date_str": "2026-05-08",
+  "data": [
+    [
+      {
+        "id": "1511787025984364545",
+        "url": "https://x.com/FootyScran/status/1511787025984364545",
+        "price": 3.0,
+        "rating": 26.17,
+        "year": 2022,
+        "title": "Hot dog",
+        "subtitle": "With mayo",
+        "club": "Gr\u00eamio FBPA",
+        "club_legacy": "Gremio",
+        "country": "BRA",
+        "images": [
+          "/static/FPrySPzXIAcW974.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d35651d6fe0dac6041add803a70f4469.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d35651d6fe0dac6041add803a70f4469.webp",
+          "str": "https://scrandle.com/media/o/str/d35651d6fe0dac6041add803a70f4469.webp",
+          "dex": "https://scrandle.com/media/o/dex/d35651d6fe0dac6041add803a70f4469.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 824.2298820858218
+      },
+      {
+        "id": "100017",
+        "url": "",
+        "price": 6.5,
+        "rating": 36.01,
+        "year": 2025,
+        "title": "Hot dog",
+        "subtitle": "German sausage, pickles, ketchup",
+        "club": "Bulgarian National Stadium",
+        "club_legacy": "Bulgarian National Stadium",
+        "country": "BUL",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/cca884120d3903460fabe5c8a944a320.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/cca884120d3903460fabe5c8a944a320.webp",
+          "str": "https://scrandle.com/media/o/str/cca884120d3903460fabe5c8a944a320.webp",
+          "dex": "https://scrandle.com/media/o/dex/cca884120d3903460fabe5c8a944a320.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 942.5398877917197
+      }
+    ],
+    [
+      {
+        "id": "1554822533878140928",
+        "url": "https://x.com/FootyScran/status/1554822533878140928",
+        "price": 3.0,
+        "rating": 53.71,
+        "year": 2022,
+        "title": "Spicy sausage hot dog",
+        "subtitle": "",
+        "club": "AC Sparta Praha",
+        "club_legacy": "Sparta Prague",
+        "country": "CZE",
+        "images": [
+          "/static/FZPW2GwVEAExvJN.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/b5f74193842a04e21cf1feb45d697375.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/b5f74193842a04e21cf1feb45d697375.webp",
+          "str": "https://scrandle.com/media/o/str/b5f74193842a04e21cf1feb45d697375.webp",
+          "dex": "https://scrandle.com/media/o/dex/b5f74193842a04e21cf1feb45d697375.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1038.7946669758778
+      },
+      {
+        "id": "1856029957320835345",
+        "url": "https://x.com/SportScran/status/1856029957320835345",
+        "price": 9.3,
+        "rating": 17.11,
+        "year": 2024,
+        "title": "Foot long hot dog",
+        "subtitle": "",
+        "club": "Ole Miss Rebels",
+        "club_legacy": "Ole Miss Rebels",
+        "country": "USA",
+        "images": [
+          "/static/GcHxaIZXUAAlYrk.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/9cb6f0e85e751846333d014df8548f9f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/9cb6f0e85e751846333d014df8548f9f.webp",
+          "str": "https://scrandle.com/media/o/str/9cb6f0e85e751846333d014df8548f9f.webp",
+          "dex": "https://scrandle.com/media/o/dex/9cb6f0e85e751846333d014df8548f9f.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom right",
+        "elo": 837.1852881751093
+      }
+    ],
+    [
+      {
+        "id": "1826260863139152069",
+        "url": "https://x.com/OzzyPatlar/status/1826260863139152069",
+        "price": 6.95,
+        "rating": 13.48,
+        "year": 2024,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Leicester City F.C.",
+        "club_legacy": "Leicester City",
+        "country": "ENG",
+        "images": [
+          "/static/GVguaPYXYAAIKl7.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/340519c33268335361c74d9c0621ff97.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/340519c33268335361c74d9c0621ff97.webp",
+          "str": "https://scrandle.com/media/o/str/340519c33268335361c74d9c0621ff97.webp",
+          "dex": "https://scrandle.com/media/o/dex/340519c33268335361c74d9c0621ff97.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 846.4806938567017
+      },
+      {
+        "id": "100237",
+        "url": "",
+        "price": 5.5,
+        "rating": 6.88,
+        "year": 2026,
+        "title": "Witches Cat hot dog",
+        "subtitle": "Bun shaped like cat's paw",
+        "club": "Studio Ghibli Park, Nagakute",
+        "club_legacy": "Studio Ghibli Park, Nagakute",
+        "country": "JPN",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e6f62d3fc31b75f67983a023caf5e50d.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e6f62d3fc31b75f67983a023caf5e50d.webp",
+          "str": "https://scrandle.com/media/o/str/e6f62d3fc31b75f67983a023caf5e50d.webp",
+          "dex": "https://scrandle.com/media/o/dex/e6f62d3fc31b75f67983a023caf5e50d.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 740.1578414011835
+      }
+    ],
+    [
+      {
+        "id": "100469",
+        "url": "",
+        "price": 2.65,
+        "rating": 11.46,
+        "year": 2026,
+        "title": "Hot dog with onion",
+        "subtitle": "",
+        "club": "Perth Soccer Club",
+        "club_legacy": "Perth Soccer Club",
+        "country": "AUS",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/470a24ea6eeed77075e37e716fe63584.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/470a24ea6eeed77075e37e716fe63584.webp",
+          "str": "https://scrandle.com/media/o/str/470a24ea6eeed77075e37e716fe63584.webp",
+          "dex": "https://scrandle.com/media/o/dex/470a24ea6eeed77075e37e716fe63584.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 751.065176187161
+      },
+      {
+        "id": "100452",
+        "url": "",
+        "price": 16.3,
+        "rating": 36.31,
+        "year": 2026,
+        "title": "Hot dog, popcorn and coke",
+        "subtitle": "",
+        "club": "Boston Red Sox",
+        "club_legacy": "Fenway Park, Boston",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/d346717a00d593947a939e465393e5b7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/d346717a00d593947a939e465393e5b7.webp",
+          "str": "https://scrandle.com/media/o/str/d346717a00d593947a939e465393e5b7.webp",
+          "dex": "https://scrandle.com/media/o/dex/d346717a00d593947a939e465393e5b7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 923.0086490191887
+      }
+    ],
+    [
+      {
+        "id": "1507341033474084889",
+        "url": "https://x.com/FootyScran/status/1507341033474084889",
+        "price": 4.2,
+        "rating": 30.1,
+        "year": 2022,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Inter",
+        "club_legacy": "Inter",
+        "country": "ITA",
+        "images": [
+          "/static/FOsmrc5X0AQW76p.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/a304efa4035ecd3d123cb3fce8a66008.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/a304efa4035ecd3d123cb3fce8a66008.webp",
+          "str": "https://scrandle.com/media/o/str/a304efa4035ecd3d123cb3fce8a66008.webp",
+          "dex": "https://scrandle.com/media/o/dex/a304efa4035ecd3d123cb3fce8a66008.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 842.6196309154102
+      },
+      {
+        "id": "1514942167525072908",
+        "url": "https://x.com/FootyScran/status/1514942167525072908",
+        "price": 6.5,
+        "rating": 34.81,
+        "year": 2022,
+        "title": "Two sausage hot dog",
+        "subtitle": "With teriyaki sauce, seaweed and scrambled egg",
+        "club": "Yokohama FC",
+        "club_legacy": "Yokohama FC",
+        "country": "JPN",
+        "images": [
+          "/static/FQYn3muX0AUHI3-.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/7089c50930f82ef080dc263f33117cd7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/7089c50930f82ef080dc263f33117cd7.webp",
+          "str": "https://scrandle.com/media/o/str/7089c50930f82ef080dc263f33117cd7.webp",
+          "dex": "https://scrandle.com/media/o/dex/7089c50930f82ef080dc263f33117cd7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 934.2035187535855
+      }
+    ],
+    [
+      {
+        "id": "100303",
+        "url": "",
+        "price": 24.0,
+        "rating": 26.84,
+        "year": 2026,
+        "title": "The Anti-Hero",
+        "subtitle": "2ft long hot dog inside 11 powdered donuts, mustard-ketchup drizzle",
+        "club": "Hartford Yard Goats",
+        "club_legacy": "Hartford Yard Goats",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/c03d81f8f5708957da6def6543425da7.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/c03d81f8f5708957da6def6543425da7.webp",
+          "str": "https://scrandle.com/media/o/str/c03d81f8f5708957da6def6543425da7.webp",
+          "dex": "https://scrandle.com/media/o/dex/c03d81f8f5708957da6def6543425da7.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 826.4309752999939
+      },
+      {
+        "id": "100468",
+        "url": "",
+        "price": 5.9,
+        "rating": 32.12,
+        "year": 2026,
+        "title": "Hotdog",
+        "subtitle": "",
+        "club": "The Sphere, Las Vegas",
+        "club_legacy": "The Sphere, Las Vegas",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/1bd79cfc03c90d6d88eafc149322bc3a.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/1bd79cfc03c90d6d88eafc149322bc3a.webp",
+          "str": "https://scrandle.com/media/o/str/1bd79cfc03c90d6d88eafc149322bc3a.webp",
+          "dex": "https://scrandle.com/media/o/dex/1bd79cfc03c90d6d88eafc149322bc3a.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom",
+        "elo": 867.2460926275957
+      }
+    ],
+    [
+      {
+        "id": "100359",
+        "url": "",
+        "price": null,
+        "rating": 58.3,
+        "year": 2026,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/e3e875480f9de60e271e93faddb8835f.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/e3e875480f9de60e271e93faddb8835f.webp",
+          "str": "https://scrandle.com/media/o/str/e3e875480f9de60e271e93faddb8835f.webp",
+          "dex": "https://scrandle.com/media/o/dex/e3e875480f9de60e271e93faddb8835f.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1036.4344350330784
+      },
+      {
+        "id": "100418",
+        "url": "",
+        "price": 0.0,
+        "rating": 22.8,
+        "year": 2026,
+        "title": "Hot dog",
+        "subtitle": "Free with admission",
+        "club": "Unknown Location",
+        "club_legacy": "Unknown Location",
+        "country": "USA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/714d4a6ea89bec40527f49a14db34993.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/714d4a6ea89bec40527f49a14db34993.webp",
+          "str": "https://scrandle.com/media/o/str/714d4a6ea89bec40527f49a14db34993.webp",
+          "dex": "https://scrandle.com/media/o/dex/714d4a6ea89bec40527f49a14db34993.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 819.870596188094
+      }
+    ],
+    [
+      {
+        "id": "1522372265970737152",
+        "url": "https://x.com/FootyScran/status/1522372265970737152",
+        "price": 8.5,
+        "rating": 49.07,
+        "year": 2022,
+        "title": "Spicy \"taco style\" hot dog",
+        "subtitle": "",
+        "club": "Austin FC",
+        "club_legacy": "Austin FC",
+        "country": "USA",
+        "images": [
+          "/static/FSCNgHtWUAEm9Ci.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/3d3bc02373db1e12b259139eb8a1cdea.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/3d3bc02373db1e12b259139eb8a1cdea.webp",
+          "str": "https://scrandle.com/media/o/str/3d3bc02373db1e12b259139eb8a1cdea.webp",
+          "dex": "https://scrandle.com/media/o/dex/3d3bc02373db1e12b259139eb8a1cdea.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 1058.3657756395644
+      },
+      {
+        "id": "1923743624094777763",
+        "url": "https://x.com/_DeclanJC/status/1923743624094777763",
+        "price": 4.75,
+        "rating": 17.98,
+        "year": 2025,
+        "title": "Taco hotdog",
+        "subtitle": "With a coke",
+        "club": "V\u00e5lerenga Fotball",
+        "club_legacy": "Valerenga Oslo",
+        "country": "NOR",
+        "images": [
+          "/static/GrKCn5hW8AAK-d2.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/accb1c756ac509f7bfe044759563e957.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/accb1c756ac509f7bfe044759563e957.webp",
+          "str": "https://scrandle.com/media/o/str/accb1c756ac509f7bfe044759563e957.webp",
+          "dex": "https://scrandle.com/media/o/dex/accb1c756ac509f7bfe044759563e957.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "bottom left",
+        "elo": 851.9851741472156
+      }
+    ],
+    [
+      {
+        "id": "1941179808551141380",
+        "url": "https://x.com/DanAllen100/status/1941179808551141380",
+        "price": 3.45,
+        "rating": 46.67,
+        "year": 2025,
+        "title": "Hot dog",
+        "subtitle": "",
+        "club": "LNK Sporta Parks",
+        "club_legacy": "LNK Sporta Parks",
+        "country": "LVA",
+        "images": [
+          "/static/GvB0vlJWUAAGtjQ.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/679b28acdd3b08a6a8787514b7c0799b.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/679b28acdd3b08a6a8787514b7c0799b.webp",
+          "str": "https://scrandle.com/media/o/str/679b28acdd3b08a6a8787514b7c0799b.webp",
+          "dex": "https://scrandle.com/media/o/dex/679b28acdd3b08a6a8787514b7c0799b.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 919.4687529289157
+      },
+      {
+        "id": "100041",
+        "url": "",
+        "price": 3.3,
+        "rating": 51.1,
+        "year": 2025,
+        "title": "Hot dog",
+        "subtitle": "With mustard and ketchup",
+        "club": "Gazprom Arena",
+        "club_legacy": "Gazprom Arena",
+        "country": "RUS",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/8237fdfb6194e7feba584d198dbfc580.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/8237fdfb6194e7feba584d198dbfc580.webp",
+          "str": "https://scrandle.com/media/o/str/8237fdfb6194e7feba584d198dbfc580.webp",
+          "dex": "https://scrandle.com/media/o/dex/8237fdfb6194e7feba584d198dbfc580.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 971.3119518840272
+      }
+    ],
+    [
+      {
+        "id": "100028",
+        "url": "",
+        "price": 1.4,
+        "rating": 42.76,
+        "year": 2024,
+        "title": "Open hotdog",
+        "subtitle": "",
+        "club": "Engenh\u00e3o-RJ Botafogo FC",
+        "club_legacy": "Engenh\u00e3o-RJ Botafogo FC",
+        "country": "BRA",
+        "images": [
+          "/static/"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/171045b3450a53d06bf126ae49dbd432.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/171045b3450a53d06bf126ae49dbd432.webp",
+          "str": "https://scrandle.com/media/o/str/171045b3450a53d06bf126ae49dbd432.webp",
+          "dex": "https://scrandle.com/media/o/dex/171045b3450a53d06bf126ae49dbd432.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 796.7221870798186
+      },
+      {
+        "id": "1850525294571950418",
+        "url": "https://x.com/SportScran/status/1850525294571950418",
+        "price": 6.5,
+        "rating": 34.73,
+        "year": 2024,
+        "title": "Hotdog",
+        "subtitle": "",
+        "club": "Everton F.C.",
+        "club_legacy": "Everton FC",
+        "country": "ENG",
+        "images": [
+          "/static/Ga5i8mRWQAA4DIH.webp"
+        ],
+        "images_new": [
+          "https://scrandle.com/media/o/5c865d7c97378940f7e966b4a49064a8.webp"
+        ],
+        "image_variants": {
+          "toty": "https://scrandle.com/media/o/toty/5c865d7c97378940f7e966b4a49064a8.webp",
+          "str": "https://scrandle.com/media/o/str/5c865d7c97378940f7e966b4a49064a8.webp",
+          "dex": "https://scrandle.com/media/o/dex/5c865d7c97378940f7e966b4a49064a8.webp"
+        },
+        "rating_source": "scrandle",
+        "image_position": "center",
+        "elo": 868.0276946779604
+      }
+    ]
+  ]
+}
