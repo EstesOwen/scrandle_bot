@@ -21,4 +21,4 @@ for path in sorted(Path("../rawJSON").glob("*.json")):
                 "imagePath": f"images/{date_str}/{date_str}_{scroundex}_{index}",
             })
 df = pd.DataFrame(rows)
-df.to_csv("output.csv", index=False)
+df.to_csv("../dataframes/baseDataframe.csv", index=False)
